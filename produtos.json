@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:57:42.739503+00:00",
+  "updated_at": "2026-12-05T06:18:40.029368+00:00",
   "total": 1099,
   "products": [
     {
@@ -2806,7 +2806,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262c-mjdfru8xdds140",
         "productLink": "https://shopee.com.br/product/919532827/22594793578",
         "offerLink": "https://s.shopee.com.br/9fMyIqCMxC"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "54261362044",
@@ -14472,7 +14473,7 @@
       "original_price": 24.34,
       "discount": 47.0,
       "commission": 16.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mthnwa4e48w28d",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mwci2y3c43r512",
       "link": "https://s.shopee.com.br/8VB0vmP0qT",
       "rating": "4.9",
       "sales": 2632,
@@ -14488,7 +14489,7 @@
         "sales": 2632,
         "ratingStar": "4.9",
         "shopName": "3DMarkante",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mthnwa4e48w28d",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mwci2y3c43r512",
         "productLink": "https://shopee.com.br/product/503429164/58268774122",
         "offerLink": "https://s.shopee.com.br/8VB0vmP0qT"
       },
@@ -25923,8 +25924,8 @@
     {
       "id": "28957970918",
       "name": "Bobber De Pesca Rolha De Borracha Transparente Equipamento Cilíndrico Oval 300 Unidades/Pacote Flutuador",
-      "price": 12.34,
-      "original_price": 17.14,
+      "price": 12.35,
+      "original_price": 17.15,
       "discount": 28.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-81zuh-mn4h4pyllqtd06",
@@ -25937,7 +25938,7 @@
       "_item": {
         "itemId": 28957970918,
         "productName": "Bobber De Pesca Rolha De Borracha Transparente Equipamento Cilíndrico Oval 300 Unidades/Pacote Flutuador",
-        "price": "12.34",
+        "price": "12.35",
         "priceDiscountRate": 28,
         "commissionRate": "0.03",
         "sales": 18,
@@ -31694,8 +31695,8 @@
     {
       "id": "22794275350",
       "name": "Adaptador Cápsulas Três Corações Para Dolce Gusto",
-      "price": 10.22,
-      "original_price": 12.02,
+      "price": 10.33,
+      "original_price": 12.15,
       "discount": 15.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdz6bf1lrd3668",
@@ -31708,7 +31709,7 @@
       "_item": {
         "itemId": 22794275350,
         "productName": "Adaptador Cápsulas Três Corações Para Dolce Gusto",
-        "price": "10.22",
+        "price": "10.33",
         "priceDiscountRate": 15,
         "commissionRate": "0.03",
         "sales": 1755,
