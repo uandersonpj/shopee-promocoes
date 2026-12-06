@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:00:02.527679+00:00",
+  "updated_at": "2026-12-06T07:20:59.212848+00:00",
   "total": 1103,
   "products": [
     {
@@ -260,7 +260,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkhdddqhzytd1d",
         "productLink": "https://shopee.com.br/product/1226352173/58254860002",
         "offerLink": "https://s.shopee.com.br/qlZrBAOyl"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "23497594302",
@@ -16209,6 +16210,35 @@
       "_last_price": null
     },
     {
+      "id": "22298591472",
+      "name": "Ração Quatree Gourmet Gatos 10,1Kg",
+      "price": 114.99,
+      "original_price": 209.07,
+      "discount": 45.0,
+      "commission": 12.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7ratw-mao7j6757dvnee",
+      "link": "https://s.shopee.com.br/3LSukwTKaY",
+      "rating": "4.9",
+      "sales": 3310,
+      "shop": "mypetone",
+      "category": "racao gato",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22298591472,
+        "productName": "Ração Quatree Gourmet Gatos 10,1Kg",
+        "price": "114.99",
+        "priceDiscountRate": 45,
+        "commissionRate": "0.12",
+        "sales": 3310,
+        "ratingStar": "4.9",
+        "shopName": "mypetone",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratw-mao7j6757dvnee",
+        "productLink": "https://shopee.com.br/product/290073877/22298591472",
+        "offerLink": "https://s.shopee.com.br/3LSukwTKaY"
+      },
+      "_last_price": null
+    },
+    {
       "id": "52115007524",
       "name": "Ração Úmida Gatos Castrados Salmão Frango GranPlus 18 Sachês",
       "price": 43.94,
@@ -23198,35 +23228,6 @@
       "_last_price": null
     },
     {
-      "id": "22298591472",
-      "name": "Ração Quatree Gourmet Gatos 10,1Kg",
-      "price": 148.97,
-      "original_price": 219.07,
-      "discount": 32.0,
-      "commission": 12.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7ratw-mao7j6757dvnee",
-      "link": "https://s.shopee.com.br/3LSukwTKaY",
-      "rating": "4.9",
-      "sales": 3310,
-      "shop": "mypetone",
-      "category": "racao gato",
-      "source": "shopee",
-      "_item": {
-        "itemId": 22298591472,
-        "productName": "Ração Quatree Gourmet Gatos 10,1Kg",
-        "price": "148.97",
-        "priceDiscountRate": 32,
-        "commissionRate": "0.12",
-        "sales": 3310,
-        "ratingStar": "4.9",
-        "shopName": "mypetone",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratw-mao7j6757dvnee",
-        "productLink": "https://shopee.com.br/product/290073877/22298591472",
-        "offerLink": "https://s.shopee.com.br/3LSukwTKaY"
-      },
-      "_last_price": null
-    },
-    {
       "id": "20599359513",
       "name": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
       "price": 29.98,
@@ -28978,7 +28979,7 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvuf5rkwe94lc5",
       "link": "https://s.shopee.com.br/9pgOV6UXsy",
       "rating": "4.8",
-      "sales": 18,
+      "sales": 16,
       "shop": "CASA DE PESCA BORBOREMA",
       "category": "flutuador pesca",
       "source": "shopee",
@@ -28988,7 +28989,7 @@
         "price": "48.29",
         "priceDiscountRate": 22,
         "commissionRate": "0.03",
-        "sales": 18,
+        "sales": 16,
         "ratingStar": "4.8",
         "shopName": "CASA DE PESCA BORBOREMA",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvuf5rkwe94lc5",
