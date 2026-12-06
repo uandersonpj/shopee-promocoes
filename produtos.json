@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:18:40.040050+00:00",
+  "updated_at": "2026-12-06T06:39:29.894427+00:00",
   "total": 1103,
   "products": [
     {
@@ -548,7 +548,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-mmgdbanf22gw2b",
         "productLink": "https://shopee.com.br/product/1647418767/58207521088",
         "offerLink": "https://s.shopee.com.br/5LE0rWJra5"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "22699874858",
@@ -1335,8 +1336,8 @@
     {
       "id": "51250897834",
       "name": " Óculos de sol redondos pequenos para homens e mulheres, proteção UV, proteção solar, moda ao ar livre, óculos para",
-      "price": 15.66,
-      "original_price": 65.25,
+      "price": 15.58,
+      "original_price": 64.92,
       "discount": 76.0,
       "commission": 13.0,
       "image": "https://cf.shopee.com.br/file/sg-11134301-825a2-mgdcr60zrwgcdc",
@@ -1349,7 +1350,7 @@
       "_item": {
         "itemId": 51250897834,
         "productName": " Óculos de sol redondos pequenos para homens e mulheres, proteção UV, proteção solar, moda ao ar livre, óculos para",
-        "price": "15.66",
+        "price": "15.58",
         "priceDiscountRate": 76,
         "commissionRate": "0.13",
         "sales": 1975,
@@ -11693,7 +11694,7 @@
       "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mbevxeo3rlq134",
       "link": "https://s.shopee.com.br/1LhqQW8YaN",
       "rating": "4.8",
-      "sales": 175,
+      "sales": 184,
       "shop": "YJ Fishing Tackle Shop",
       "category": "carretilha pesca",
       "source": "shopee",
@@ -11703,7 +11704,7 @@
         "price": "45.7",
         "priceDiscountRate": 51,
         "commissionRate": "0.11",
-        "sales": 175,
+        "sales": 184,
         "ratingStar": "4.8",
         "shopName": "YJ Fishing Tackle Shop",
         "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mbevxeo3rlq134",
