@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:29:54.612435+00:00",
+  "updated_at": "2026-12-06T03:51:17.428971+00:00",
   "total": 1105,
   "products": [
     {
@@ -115,7 +115,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257y-mszkik6mlwxw3d",
         "productLink": "https://shopee.com.br/product/1918891654/48267750550",
         "offerLink": "https://s.shopee.com.br/2VtnlZXHBU"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "22294726823",
@@ -1332,8 +1333,8 @@
     {
       "id": "51250897834",
       "name": " Óculos de sol redondos pequenos para homens e mulheres, proteção UV, proteção solar, moda ao ar livre, óculos para",
-      "price": 15.66,
-      "original_price": 65.25,
+      "price": 15.58,
+      "original_price": 64.92,
       "discount": 76.0,
       "commission": 13.0,
       "image": "https://cf.shopee.com.br/file/sg-11134301-825a2-mgdcr60zrwgcdc",
@@ -1346,7 +1347,7 @@
       "_item": {
         "itemId": 51250897834,
         "productName": " Óculos de sol redondos pequenos para homens e mulheres, proteção UV, proteção solar, moda ao ar livre, óculos para",
-        "price": "15.66",
+        "price": "15.58",
         "priceDiscountRate": 76,
         "commissionRate": "0.13",
         "sales": 1975,
@@ -14991,7 +14992,7 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-824h8-mpe2wtjqkn4c6c",
       "link": "https://s.shopee.com.br/BVt3xCwKZ",
       "rating": "4.8",
-      "sales": 1558,
+      "sales": 1530,
       "shop": "T.R. Imports Brasil",
       "category": "oculos sol",
       "source": "shopee",
@@ -15001,7 +15002,7 @@
         "price": "18.97",
         "priceDiscountRate": 47,
         "commissionRate": "0.14",
-        "sales": 1558,
+        "sales": 1530,
         "ratingStar": "4.8",
         "shopName": "T.R. Imports Brasil",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824h8-mpe2wtjqkn4c6c",
@@ -16432,6 +16433,35 @@
       "_last_price": null
     },
     {
+      "id": "58266849614",
+      "name": "Canivete Automatico Saque Rapido Com Travar Clipe Aço Inox 7Cr17mov Preto Pesca Camping Trilha Sobrevivência",
+      "price": 24.95,
+      "original_price": 45.36,
+      "discount": 45.0,
+      "commission": 10.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mvmzrbim33sw39",
+      "link": "https://s.shopee.com.br/1gKjOCE27y",
+      "rating": "4.9",
+      "sales": 628,
+      "shop": "Tudosim Brasil",
+      "category": "kit pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58266849614,
+        "productName": "Canivete Automatico Saque Rapido Com Travar Clipe Aço Inox 7Cr17mov Preto Pesca Camping Trilha Sobrevivência",
+        "price": "24.95",
+        "priceDiscountRate": 45,
+        "commissionRate": "0.1",
+        "sales": 628,
+        "ratingStar": "4.9",
+        "shopName": "Tudosim Brasil",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mvmzrbim33sw39",
+        "productLink": "https://shopee.com.br/product/1749720624/58266849614",
+        "offerLink": "https://s.shopee.com.br/1gKjOCE27y"
+      },
+      "_last_price": null
+    },
+    {
       "id": "25976014318",
       "name": "Flutuadores De Pesca Bobbers 7g-80g EVA Espuma , Para Crappie Pike Perch Carp Bass",
       "price": 2.42,
@@ -16718,35 +16748,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mty47rry8a9u70",
         "productLink": "https://shopee.com.br/product/1690167301/58219239421",
         "offerLink": "https://s.shopee.com.br/3qPBLogJt0"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "22594221605",
-      "name": "Cafeteira Elétrica Programavel Mallory 1,5 Litros Easy Coffee Preto e Inox - 127V/220V",
-      "price": 188.9,
-      "original_price": 337.32,
-      "discount": 44.0,
-      "commission": 12.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rdyn-mc2jt0zn8a7i98",
-      "link": "https://s.shopee.com.br/6An8IAJTQ6",
-      "rating": "4.9",
-      "sales": 1011,
-      "shop": "Tudão Tech  Ltda",
-      "category": "cafeteira",
-      "source": "shopee",
-      "_item": {
-        "itemId": 22594221605,
-        "productName": "Cafeteira Elétrica Programavel Mallory 1,5 Litros Easy Coffee Preto e Inox - 127V/220V",
-        "price": "188.9",
-        "priceDiscountRate": 44,
-        "commissionRate": "0.12",
-        "sales": 1011,
-        "ratingStar": "4.9",
-        "shopName": "Tudão Tech  Ltda",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyn-mc2jt0zn8a7i98",
-        "productLink": "https://shopee.com.br/product/1051446617/22594221605",
-        "offerLink": "https://s.shopee.com.br/6An8IAJTQ6"
       },
       "_last_price": null
     },
@@ -21219,8 +21220,8 @@
     {
       "id": "23593551607",
       "name": "Guarda Chuva Automático Portátil À Prova Vento UV Resistente e Protetor Solar Grande Dobrável",
-      "price": 44.92,
-      "original_price": 69.11,
+      "price": 37.56,
+      "original_price": 57.78,
       "discount": 35.0,
       "commission": 10.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820ls-mp241zogbfnl20",
@@ -21233,7 +21234,7 @@
       "_item": {
         "itemId": 23593551607,
         "productName": "Guarda Chuva Automático Portátil À Prova Vento UV Resistente e Protetor Solar Grande Dobrável",
-        "price": "44.92",
+        "price": "37.56",
         "priceDiscountRate": 35,
         "commissionRate": "0.1",
         "sales": 3510,
@@ -27280,8 +27281,8 @@
     {
       "id": "23599134541",
       "name": "Casinha de Cachorro n8 ou n9 Para Cachorros De Grande Porte",
-      "price": 164.9,
-      "original_price": 219.87,
+      "price": 224.9,
+      "original_price": 299.87,
       "discount": 25.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8258a-munnanjd11q915",
@@ -27294,7 +27295,7 @@
       "_item": {
         "itemId": 23599134541,
         "productName": "Casinha de Cachorro n8 ou n9 Para Cachorros De Grande Porte",
-        "price": "164.9",
+        "price": "224.9",
         "priceDiscountRate": 25,
         "commissionRate": "0.03",
         "sales": 576,
