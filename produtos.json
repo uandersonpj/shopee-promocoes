@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:14:26.844329+00:00",
+  "updated_at": "2026-12-07T05:35:23.084648+00:00",
   "total": 1101,
   "products": [
     {
@@ -722,7 +722,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mtuu145upvyad4",
         "productLink": "https://shopee.com.br/product/1917760353/58269663685",
         "offerLink": "https://s.shopee.com.br/3B9UaBMOgZ"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "58218879879",
@@ -8522,35 +8523,6 @@
       "_last_price": null
     },
     {
-      "id": "20298322054",
-      "name": "Kit Creatina Monohidratada + Pré Treino Evolution 300g  Aminoácidos Essenciais - Soldiers Nutrition",
-      "price": 65.9,
-      "original_price": 149.77,
-      "discount": 56.0,
-      "commission": 15.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259i-msnhbjh1yio59f",
-      "link": "https://s.shopee.com.br/6VPy36diQ9",
-      "rating": "4.9",
-      "sales": 1137,
-      "shop": "Soldiers Nutrition",
-      "category": "creatina",
-      "source": "shopee",
-      "_item": {
-        "itemId": 20298322054,
-        "productName": "Kit Creatina Monohidratada + Pré Treino Evolution 300g  Aminoácidos Essenciais - Soldiers Nutrition",
-        "price": "65.9",
-        "priceDiscountRate": 56,
-        "commissionRate": "0.15",
-        "sales": 1137,
-        "ratingStar": "4.9",
-        "shopName": "Soldiers Nutrition",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259i-msnhbjh1yio59f",
-        "productLink": "https://shopee.com.br/product/347988064/20298322054",
-        "offerLink": "https://s.shopee.com.br/6VPy36diQ9"
-      },
-      "_last_price": null
-    },
-    {
       "id": "20299894951",
       "name": "Coleira de Cachorro Peitoral Trela Para Cães Cão Cachorros e Gatos Pet Colete Com Guia Malha de Náilon",
       "price": 21.9,
@@ -9966,6 +9938,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rccl-ltfjisspmlrbad",
         "productLink": "https://shopee.com.br/product/378105312/20997656316",
         "offerLink": "https://s.shopee.com.br/6L6WKOFXUX"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "20298322054",
+      "name": "Kit Creatina Monohidratada + Pré Treino Evolution 300g  Aminoácidos Essenciais - Soldiers Nutrition",
+      "price": 69.9,
+      "original_price": 148.72,
+      "discount": 53.0,
+      "commission": 15.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259i-msnhbjh1yio59f",
+      "link": "https://s.shopee.com.br/6VPy36diQ9",
+      "rating": "4.9",
+      "sales": 1137,
+      "shop": "Soldiers Nutrition",
+      "category": "creatina",
+      "source": "shopee",
+      "_item": {
+        "itemId": 20298322054,
+        "productName": "Kit Creatina Monohidratada + Pré Treino Evolution 300g  Aminoácidos Essenciais - Soldiers Nutrition",
+        "price": "69.9",
+        "priceDiscountRate": 53,
+        "commissionRate": "0.15",
+        "sales": 1137,
+        "ratingStar": "4.9",
+        "shopName": "Soldiers Nutrition",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259i-msnhbjh1yio59f",
+        "productLink": "https://shopee.com.br/product/347988064/20298322054",
+        "offerLink": "https://s.shopee.com.br/6VPy36diQ9"
       },
       "_last_price": null
     },
@@ -19085,7 +19086,7 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-8262v-ml553cw9skjkb5",
       "link": "https://s.shopee.com.br/6fjMishy6T",
       "rating": "5",
-      "sales": 107,
+      "sales": 101,
       "shop": "TNTinfoLoja",
       "category": "fonte atx",
       "source": "shopee",
@@ -19095,7 +19096,7 @@
         "price": "324.9",
         "priceDiscountRate": 39,
         "commissionRate": "0.03",
-        "sales": 107,
+        "sales": 101,
         "ratingStar": "5",
         "shopName": "TNTinfoLoja",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262v-ml553cw9skjkb5",
@@ -20303,7 +20304,7 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-825aj-mscxbfig2gi125",
       "link": "https://s.shopee.com.br/BVvwlVMMP",
       "rating": "4.9",
-      "sales": 36,
+      "sales": 34,
       "shop": "Planeta Dig",
       "category": "fonte atx",
       "source": "shopee",
@@ -20313,7 +20314,7 @@
         "price": "56.9",
         "priceDiscountRate": 36,
         "commissionRate": "0.18",
-        "sales": 36,
+        "sales": 34,
         "ratingStar": "4.9",
         "shopName": "Planeta Dig",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aj-mscxbfig2gi125",
