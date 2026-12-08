@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T05:33:06.684886+00:00",
-  "total": 1099,
+  "updated_at": "2026-12-08T05:53:57.327463+00:00",
+  "total": 1098,
   "products": [
     {
       "id": "21099546181",
@@ -3618,7 +3618,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825al-mqbji63qqhajdf",
         "productLink": "https://shopee.com.br/product/378105312/21597173435",
         "offerLink": "https://s.shopee.com.br/1gKlbechvf"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "23198953531",
@@ -10463,6 +10464,35 @@
       "_last_price": null
     },
     {
+      "id": "22898541224",
+      "name": "Carrinho De Bebê EasyGo Com Cesto 3 Rodas Passeio Até 15kgs - KaBaby",
+      "price": 387.86,
+      "original_price": 808.04,
+      "discount": 52.0,
+      "commission": 10.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7rdyu-mcku783el48n7e",
+      "link": "https://s.shopee.com.br/9pgTJ5Y0R8",
+      "rating": "4.9",
+      "sales": 1033,
+      "shop": "Kababy_Oficial",
+      "category": "carrinho bebe",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22898541224,
+        "productName": "Carrinho De Bebê EasyGo Com Cesto 3 Rodas Passeio Até 15kgs - KaBaby",
+        "price": "387.86",
+        "priceDiscountRate": 52,
+        "commissionRate": "0.1",
+        "sales": 1033,
+        "ratingStar": "4.9",
+        "shopName": "Kababy_Oficial",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyu-mcku783el48n7e",
+        "productLink": "https://shopee.com.br/product/1009324389/22898541224",
+        "offerLink": "https://s.shopee.com.br/9pgTJ5Y0R8"
+      },
+      "_last_price": null
+    },
+    {
       "id": "58265448506",
       "name": "Carrinho de Boneca Infantil Rosa Bebê Reborn Dobrável Leve Brinquedo Menina Passeio Divertido",
       "price": 23.99,
@@ -12518,35 +12548,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6xary0bcyfb71",
         "productLink": "https://shopee.com.br/product/1452530060/19299611725",
         "offerLink": "https://s.shopee.com.br/6L6b8elKXP"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "22898541224",
-      "name": "Carrinho De Bebê EasyGo Com Cesto 3 Rodas Passeio Até 15kgs - KaBaby",
-      "price": 399.92,
-      "original_price": 799.84,
-      "discount": 50.0,
-      "commission": 10.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rdyu-mcku783el48n7e",
-      "link": "https://s.shopee.com.br/9pgTJ5Y0R8",
-      "rating": "4.9",
-      "sales": 1033,
-      "shop": "Kababy_Oficial",
-      "category": "carrinho bebe",
-      "source": "shopee",
-      "_item": {
-        "itemId": 22898541224,
-        "productName": "Carrinho De Bebê EasyGo Com Cesto 3 Rodas Passeio Até 15kgs - KaBaby",
-        "price": "399.92",
-        "priceDiscountRate": 50,
-        "commissionRate": "0.1",
-        "sales": 1033,
-        "ratingStar": "4.9",
-        "shopName": "Kababy_Oficial",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyu-mcku783el48n7e",
-        "productLink": "https://shopee.com.br/product/1009324389/22898541224",
-        "offerLink": "https://s.shopee.com.br/9pgTJ5Y0R8"
       },
       "_last_price": null
     },
@@ -19772,35 +19773,6 @@
       "_last_price": null
     },
     {
-      "id": "18775453273",
-      "name": "Liquidificador Britânia 2,6L 900W 4 Lâminas BLQ970P Turbo",
-      "price": 99.9,
-      "original_price": 161.13,
-      "discount": 38.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825aq-mudijsd4uf47d4",
-      "link": "https://s.shopee.com.br/8KrfmCGCxN",
-      "rating": "4.9",
-      "sales": 2872,
-      "shop": "Britânia Oficial",
-      "category": "liquidificador",
-      "source": "shopee",
-      "_item": {
-        "itemId": 18775453273,
-        "productName": "Liquidificador Britânia 2,6L 900W 4 Lâminas BLQ970P Turbo",
-        "price": "99.9",
-        "priceDiscountRate": 38,
-        "commissionRate": "0.03",
-        "sales": 2872,
-        "ratingStar": "4.9",
-        "shopName": "Britânia Oficial",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mudijsd4uf47d4",
-        "productLink": "https://shopee.com.br/product/811879342/18775453273",
-        "offerLink": "https://s.shopee.com.br/8KrfmCGCxN"
-      },
-      "_last_price": null
-    },
-    {
       "id": "10764754425",
       "name": "Liquidificador 3 velocidades 550W Power Turbo Power - L-99-FR - Mondial",
       "price": 109.29,
@@ -21164,35 +21136,6 @@
       "_last_price": null
     },
     {
-      "id": "20030133399",
-      "name": "Ração Golden para Gatos Castrados – Sabor Salmão – 10,1kg",
-      "price": 154.9,
-      "original_price": 238.31,
-      "discount": 35.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1ybjv489gm76a",
-      "link": "https://s.shopee.com.br/4qHnYZlmPE",
-      "rating": "4.9",
-      "sales": 2180,
-      "shop": "LeluPets",
-      "category": "racao gato",
-      "source": "shopee",
-      "_item": {
-        "itemId": 20030133399,
-        "productName": "Ração Golden para Gatos Castrados – Sabor Salmão – 10,1kg",
-        "price": "154.9",
-        "priceDiscountRate": 35,
-        "commissionRate": "0.03",
-        "sales": 2180,
-        "ratingStar": "4.9",
-        "shopName": "LeluPets",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1ybjv489gm76a",
-        "productLink": "https://shopee.com.br/product/293152127/20030133399",
-        "offerLink": "https://s.shopee.com.br/4qHnYZlmPE"
-      },
-      "_last_price": null
-    },
-    {
       "id": "22492622493",
       "name": "Coleira Antiparasitária Natural Repelente Mosquito Carrapato Pulga Leishmaniose Sarna Piolho 62cm",
       "price": 35.72,
@@ -21653,6 +21596,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mszvu2e6ymfa09",
         "productLink": "https://shopee.com.br/product/413194339/16216726904",
         "offerLink": "https://s.shopee.com.br/907MJartuL"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "22894277342",
+      "name": "Racao Seca Special Cat Premium Gatos Castrados e Castrado Sabor Mix de Carnes 10kg",
+      "price": 124.99,
+      "original_price": 189.38,
+      "discount": 34.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mob6pbcc87ib12",
+      "link": "https://s.shopee.com.br/60Tkk6OqZd",
+      "rating": "4.9",
+      "sales": 1150,
+      "shop": "animalzecommerce",
+      "category": "racao gato",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22894277342,
+        "productName": "Racao Seca Special Cat Premium Gatos Castrados e Castrado Sabor Mix de Carnes 10kg",
+        "price": "124.99",
+        "priceDiscountRate": 34,
+        "commissionRate": "0.03",
+        "sales": 1150,
+        "ratingStar": "4.9",
+        "shopName": "animalzecommerce",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mob6pbcc87ib12",
+        "productLink": "https://shopee.com.br/product/1509105042/22894277342",
+        "offerLink": "https://s.shopee.com.br/60Tkk6OqZd"
       },
       "_last_price": null
     },
