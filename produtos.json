@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:58:38.414859+00:00",
+  "updated_at": "2026-12-08T07:19:56.636136+00:00",
   "total": 1099,
   "products": [
     {
@@ -954,7 +954,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-mr1vaho31o90f0",
         "productLink": "https://shopee.com.br/product/1246081278/45364806848",
         "offerLink": "https://s.shopee.com.br/1W1LNeoozC"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "18622911027",
@@ -2000,35 +2001,6 @@
       "_last_price": null
     },
     {
-      "id": "47100924313",
-      "name": "[baipestoner] Chaveiro Com Halteres Para Academia Moda 3D PVC Haltere Chave De Carro Carteira Mochila Pingente Presentes",
-      "price": 10.14,
-      "original_price": 36.21,
-      "discount": 72.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-821cz-mgq3slrsdqmh67",
-      "link": "https://s.shopee.com.br/7Kz8KWTRng",
-      "rating": "5",
-      "sales": 24,
-      "shop": "baipestoner.br",
-      "category": "haltere",
-      "source": "shopee",
-      "_item": {
-        "itemId": 47100924313,
-        "productName": "[baipestoner] Chaveiro Com Halteres Para Academia Moda 3D PVC Haltere Chave De Carro Carteira Mochila Pingente Presentes",
-        "price": "10.14",
-        "priceDiscountRate": 72,
-        "commissionRate": "0.03",
-        "sales": 24,
-        "ratingStar": "5",
-        "shopName": "baipestoner.br",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-821cz-mgq3slrsdqmh67",
-        "productLink": "https://shopee.com.br/product/589726853/47100924313",
-        "offerLink": "https://s.shopee.com.br/7Kz8KWTRng"
-      },
-      "_last_price": null
-    },
-    {
       "id": "54850610196",
       "name": "Caneca Magnética Com Mistura Automática 380ml",
       "price": 33.98,
@@ -2257,6 +2229,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3njv00ndrugd2",
         "productLink": "https://shopee.com.br/product/429888215/22993575936",
         "offerLink": "https://s.shopee.com.br/3LSzZ4PAYS"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "47100924313",
+      "name": "[baipestoner] Chaveiro Com Halteres Para Academia Moda 3D PVC Haltere Chave De Carro Carteira Mochila Pingente Presentes",
+      "price": 10.43,
+      "original_price": 35.97,
+      "discount": 71.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-821cz-mgq3slrsdqmh67",
+      "link": "https://s.shopee.com.br/7Kz8KWTRng",
+      "rating": "5",
+      "sales": 24,
+      "shop": "baipestoner.br",
+      "category": "haltere",
+      "source": "shopee",
+      "_item": {
+        "itemId": 47100924313,
+        "productName": "[baipestoner] Chaveiro Com Halteres Para Academia Moda 3D PVC Haltere Chave De Carro Carteira Mochila Pingente Presentes",
+        "price": "10.43",
+        "priceDiscountRate": 71,
+        "commissionRate": "0.03",
+        "sales": 24,
+        "ratingStar": "5",
+        "shopName": "baipestoner.br",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-821cz-mgq3slrsdqmh67",
+        "productLink": "https://shopee.com.br/product/589726853/47100924313",
+        "offerLink": "https://s.shopee.com.br/7Kz8KWTRng"
       },
       "_last_price": null
     },
@@ -14353,35 +14354,6 @@
       "_last_price": null
     },
     {
-      "id": "22198950257",
-      "name": "Boia infantil de natação colete flutuante de 1 a 6 anos Nova Promoção Com Trave De Segurança",
-      "price": 27.56,
-      "original_price": 53.0,
-      "discount": 48.0,
-      "commission": 20.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820le-mm1x29cyrxfkc5",
-      "link": "https://s.shopee.com.br/4VewvwUVFD",
-      "rating": "4.8",
-      "sales": 506,
-      "shop": "LOJA Celt 05",
-      "category": "colete salva vidas",
-      "source": "shopee",
-      "_item": {
-        "itemId": 22198950257,
-        "productName": "Boia infantil de natação colete flutuante de 1 a 6 anos Nova Promoção Com Trave De Segurança",
-        "price": "27.56",
-        "priceDiscountRate": 48,
-        "commissionRate": "0.2",
-        "sales": 506,
-        "ratingStar": "4.8",
-        "shopName": "LOJA Celt 05",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mm1x29cyrxfkc5",
-        "productLink": "https://shopee.com.br/product/1619868980/22198950257",
-        "offerLink": "https://s.shopee.com.br/4VewvwUVFD"
-      },
-      "_last_price": null
-    },
-    {
       "id": "58268774122",
       "name": "Mini Jesus Cristo Sentado 5cm Boneco Decorativo Presente Religioso para Monitor de Computador Notebook Mesa Nicho",
       "price": 12.9,
@@ -15683,6 +15655,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7azorh5y4i4dd",
         "productLink": "https://shopee.com.br/product/1619868980/22294439852",
         "offerLink": "https://s.shopee.com.br/3qPG8iX2b1"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "22198950257",
+      "name": "Boia infantil de natação colete flutuante de 1 a 6 anos Nova Promoção Com Trave De Segurança",
+      "price": 28.62,
+      "original_price": 53.0,
+      "discount": 46.0,
+      "commission": 20.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820le-mm1x29cyrxfkc5",
+      "link": "https://s.shopee.com.br/4VewvwUVFD",
+      "rating": "4.8",
+      "sales": 506,
+      "shop": "LOJA Celt 05",
+      "category": "colete salva vidas",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22198950257,
+        "productName": "Boia infantil de natação colete flutuante de 1 a 6 anos Nova Promoção Com Trave De Segurança",
+        "price": "28.62",
+        "priceDiscountRate": 46,
+        "commissionRate": "0.2",
+        "sales": 506,
+        "ratingStar": "4.8",
+        "shopName": "LOJA Celt 05",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mm1x29cyrxfkc5",
+        "productLink": "https://shopee.com.br/product/1619868980/22198950257",
+        "offerLink": "https://s.shopee.com.br/4VewvwUVFD"
       },
       "_last_price": null
     },
