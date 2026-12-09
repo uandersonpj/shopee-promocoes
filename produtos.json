@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T05:58:43.327051+00:00",
-  "total": 1105,
+  "updated_at": "2026-12-09T06:20:06.649769+00:00",
+  "total": 1104,
   "products": [
     {
       "id": "21099546181",
@@ -2112,7 +2112,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/38f05806d01ed654d61cc598c39391ee",
         "productLink": "https://shopee.com.br/product/769957349/17370976709",
         "offerLink": "https://s.shopee.com.br/50bDWpgfxH"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "23192646152",
@@ -15545,7 +15546,7 @@
       "original_price": 17.76,
       "discount": 46.0,
       "commission": 23.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mow9w3y378xx01",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259s-mwe0zz4wfz7zbf",
       "link": "https://s.shopee.com.br/3g5sS8ViEQ",
       "rating": "4.8",
       "sales": 681,
@@ -15561,7 +15562,7 @@
         "sales": 681,
         "ratingStar": "4.8",
         "shopName": "P&H  Oficial",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-mow9w3y378xx01",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259s-mwe0zz4wfz7zbf",
         "productLink": "https://shopee.com.br/product/832040275/18098490209",
         "offerLink": "https://s.shopee.com.br/3g5sS8ViEQ"
       },
@@ -17826,35 +17827,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mst8d0jzsw09e4",
         "productLink": "https://shopee.com.br/product/992814391/41165421078",
         "offerLink": "https://s.shopee.com.br/5AudluPI25"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "23099236763",
-      "name": "Placa de Vídeo AITEK RX 580 2048SP 8GB GDDR5 256 Bits Recondicionada PCIe 3.0 6 Pinos Dual Fan",
-      "price": 949.99,
-      "original_price": 1610.15,
-      "discount": 41.0,
-      "commission": 9.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mw8lnwp49fr771",
-      "link": "https://s.shopee.com.br/1BOXWQ3mEK",
-      "rating": "4.9",
-      "sales": 39,
-      "shop": "Junwei Select",
-      "category": "placa de video",
-      "source": "shopee",
-      "_item": {
-        "itemId": 23099236763,
-        "productName": "Placa de Vídeo AITEK RX 580 2048SP 8GB GDDR5 256 Bits Recondicionada PCIe 3.0 6 Pinos Dual Fan",
-        "price": "949.99",
-        "priceDiscountRate": 41,
-        "commissionRate": "0.09",
-        "sales": 39,
-        "ratingStar": "4.9",
-        "shopName": "Junwei Select",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mw8lnwp49fr771",
-        "productLink": "https://shopee.com.br/product/1147822326/23099236763",
-        "offerLink": "https://s.shopee.com.br/1BOXWQ3mEK"
       },
       "_last_price": null
     },
@@ -26675,35 +26647,6 @@
       "_last_price": null
     },
     {
-      "id": "58217712040",
-      "name": "LEMIKKLE - Acessórios de Pesca 185 Peças  Anzóis, Chumbadas, Giratórias, Paradas, Completo Para Pesca no Costão",
-      "price": 44.55,
-      "original_price": 60.2,
-      "discount": 26.0,
-      "commission": 7.000000000000001,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820la-mwi17l8y914y23",
-      "link": "https://s.shopee.com.br/4fyN9s6KDZ",
-      "rating": "4.6",
-      "sales": 214,
-      "shop": "LEMIKKLE-2",
-      "category": "chumbada",
-      "source": "shopee",
-      "_item": {
-        "itemId": 58217712040,
-        "productName": "LEMIKKLE - Acessórios de Pesca 185 Peças  Anzóis, Chumbadas, Giratórias, Paradas, Completo Para Pesca no Costão",
-        "price": "44.55",
-        "priceDiscountRate": 26,
-        "commissionRate": "0.07",
-        "sales": 214,
-        "ratingStar": "4.6",
-        "shopName": "LEMIKKLE-2",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mwi17l8y914y23",
-        "productLink": "https://shopee.com.br/product/1923473594/58217712040",
-        "offerLink": "https://s.shopee.com.br/4fyN9s6KDZ"
-      },
-      "_last_price": null
-    },
-    {
       "id": "23293247246",
       "name": "Estojo Caixa Pesca Organizador Tralha Compacto Resistente 2 Lados Guarda Pescaria Anzol Isca Boias",
       "price": 16.9,
@@ -27396,6 +27339,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxq-mcknjtool2mr2d",
         "productLink": "https://shopee.com.br/product/954428278/41360062714",
         "offerLink": "https://s.shopee.com.br/9fN35SsUoj"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58217712040",
+      "name": "LEMIKKLE - Acessórios de Pesca 185 Peças  Anzóis, Chumbadas, Giratórias, Paradas, Completo Para Pesca no Costão",
+      "price": 45.0,
+      "original_price": 60.0,
+      "discount": 25.0,
+      "commission": 7.000000000000001,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820la-mwi17l8y914y23",
+      "link": "https://s.shopee.com.br/4fyN9s6KDZ",
+      "rating": "4.6",
+      "sales": 214,
+      "shop": "LEMIKKLE-2",
+      "category": "chumbada",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58217712040,
+        "productName": "LEMIKKLE - Acessórios de Pesca 185 Peças  Anzóis, Chumbadas, Giratórias, Paradas, Completo Para Pesca no Costão",
+        "price": "45",
+        "priceDiscountRate": 25,
+        "commissionRate": "0.07",
+        "sales": 214,
+        "ratingStar": "4.6",
+        "shopName": "LEMIKKLE-2",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mwi17l8y914y23",
+        "productLink": "https://shopee.com.br/product/1923473594/58217712040",
+        "offerLink": "https://s.shopee.com.br/4fyN9s6KDZ"
       },
       "_last_price": null
     },
