@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:38:23.046126+00:00",
+  "updated_at": "2026-12-09T05:58:43.327051+00:00",
   "total": 1105,
   "products": [
     {
@@ -460,7 +460,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-murrvh9gbri925",
         "productLink": "https://shopee.com.br/product/427457955/49466540071",
         "offerLink": "https://s.shopee.com.br/W8oBs95Gz"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "55508691646",
@@ -23600,6 +23601,35 @@
       "_last_price": null
     },
     {
+      "id": "3991806184",
+      "name": "Relógio Retrô Vintagem Unissex metal digital feminino e masculino",
+      "price": 14.98,
+      "original_price": 21.71,
+      "discount": 31.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/d2f3abd2f6970938a308ae7eb1dced3a",
+      "link": "https://s.shopee.com.br/1LhvA1aFe6",
+      "rating": "4.6",
+      "sales": 4260,
+      "shop": "T&TBem_vindo.br",
+      "category": "relogio masculino",
+      "source": "shopee",
+      "_item": {
+        "itemId": 3991806184,
+        "productName": "Relógio Retrô Vintagem Unissex metal digital feminino e masculino",
+        "price": "14.98",
+        "priceDiscountRate": 31,
+        "commissionRate": "0.03",
+        "sales": 4260,
+        "ratingStar": "4.6",
+        "shopName": "T&TBem_vindo.br",
+        "imageUrl": "https://cf.shopee.com.br/file/d2f3abd2f6970938a308ae7eb1dced3a",
+        "productLink": "https://shopee.com.br/product/465639879/3991806184",
+        "offerLink": "https://s.shopee.com.br/1LhvA1aFe6"
+      },
+      "_last_price": null
+    },
+    {
       "id": "23998144743",
       "name": "Relógio Digital LED Para Homens Relógios De Luxo Em Metal Prata Dourada Mulheres Eletrônicos De Pulso De Aço Completo",
       "price": 16.59,
@@ -29309,35 +29339,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260t-mm21ntv48iko9c",
         "productLink": "https://shopee.com.br/product/1386797050/51007468236",
         "offerLink": "https://s.shopee.com.br/1LhwhmZnBT"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "3991806184",
-      "name": "Relógio Retrô Vintagem Unissex metal digital feminino e masculino",
-      "price": 14.98,
-      "original_price": 18.96,
-      "discount": 21.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/d2f3abd2f6970938a308ae7eb1dced3a",
-      "link": "https://s.shopee.com.br/1LhvA1aFe6",
-      "rating": "4.6",
-      "sales": 4260,
-      "shop": "T&TBem_vindo.br",
-      "category": "relogio masculino",
-      "source": "shopee",
-      "_item": {
-        "itemId": 3991806184,
-        "productName": "Relógio Retrô Vintagem Unissex metal digital feminino e masculino",
-        "price": "14.98",
-        "priceDiscountRate": 21,
-        "commissionRate": "0.03",
-        "sales": 4260,
-        "ratingStar": "4.6",
-        "shopName": "T&TBem_vindo.br",
-        "imageUrl": "https://cf.shopee.com.br/file/d2f3abd2f6970938a308ae7eb1dced3a",
-        "productLink": "https://shopee.com.br/product/465639879/3991806184",
-        "offerLink": "https://s.shopee.com.br/1LhvA1aFe6"
       },
       "_last_price": null
     },
