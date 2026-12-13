@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:18:16.576561+00:00",
+  "updated_at": "2026-12-13T05:39:42.018811+00:00",
   "total": 1118,
   "products": [
     {
@@ -5417,7 +5417,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820m1-mvx4f7si6ebm47",
         "productLink": "https://shopee.com.br/product/1254143605/58266415865",
         "offerLink": "https://s.shopee.com.br/4qHwIWhTD9"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "23694958324",
@@ -22673,8 +22674,8 @@
     {
       "id": "18698662638",
       "name": "Liquidificador Britânia Turbo 900W 2,6L Vermelho BLQ970V",
-      "price": 99.9,
-      "original_price": 149.1,
+      "price": 100.0,
+      "original_price": 149.25,
       "discount": 33.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259z-mudijzb9slc5f7",
@@ -22687,7 +22688,7 @@
       "_item": {
         "itemId": 18698662638,
         "productName": "Liquidificador Britânia Turbo 900W 2,6L Vermelho BLQ970V",
-        "price": "99.9",
+        "price": "100",
         "priceDiscountRate": 33,
         "commissionRate": "0.03",
         "sales": 1675,
