@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T03:35:26.883807+00:00",
-  "total": 1108,
+  "updated_at": "2026-12-15T03:56:44.163634+00:00",
+  "total": 1107,
   "products": [
     {
       "id": "21099546181",
@@ -778,7 +778,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qver-lfhqcavm3rt8b8",
         "productLink": "https://shopee.com.br/product/233660920/23038150953",
         "offerLink": "https://s.shopee.com.br/AUwJ36Z77G"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "29379615929",
@@ -1535,8 +1536,8 @@
     {
       "id": "23294309688",
       "name": "🎁 Super Kit 48 Carrinhos de Fricção + Pista 🚗 | Presente para Menino | Container Colecionável🎄",
-      "price": 65.24,
-      "original_price": 250.92,
+      "price": 65.25,
+      "original_price": 250.96,
       "discount": 74.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-micol4p8wyrl81",
@@ -1549,7 +1550,7 @@
       "_item": {
         "itemId": 23294309688,
         "productName": "🎁 Super Kit 48 Carrinhos de Fricção + Pista 🚗 | Presente para Menino | Container Colecionável🎄",
-        "price": "65.24",
+        "price": "65.25",
         "priceDiscountRate": 74,
         "commissionRate": "0.03",
         "sales": 3092,
@@ -7676,8 +7677,8 @@
     {
       "id": "58217898609",
       "name": "Base Amaciante Concentrada Cheiroso 250ml 100ml 50ml Rende até 10 20 50 litros Tipo Perfumado Rendimento Cheiroso",
-      "price": 12.98,
-      "original_price": 30.19,
+      "price": 12.99,
+      "original_price": 30.21,
       "discount": 57.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-82588-msykfh91143qa6",
@@ -7690,7 +7691,7 @@
       "_item": {
         "itemId": 58217898609,
         "productName": "Base Amaciante Concentrada Cheiroso 250ml 100ml 50ml Rende até 10 20 50 litros Tipo Perfumado Rendimento Cheiroso",
-        "price": "12.98",
+        "price": "12.99",
         "priceDiscountRate": 57,
         "commissionRate": "0.03",
         "sales": 2401,
@@ -22785,8 +22786,8 @@
     {
       "id": "18698662638",
       "name": "Liquidificador Britânia Turbo 900W 2,6L Vermelho BLQ970V",
-      "price": 100.0,
-      "original_price": 149.25,
+      "price": 99.9,
+      "original_price": 149.1,
       "discount": 33.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259z-mudijzb9slc5f7",
@@ -22799,7 +22800,7 @@
       "_item": {
         "itemId": 18698662638,
         "productName": "Liquidificador Britânia Turbo 900W 2,6L Vermelho BLQ970V",
-        "price": "100",
+        "price": "99.9",
         "priceDiscountRate": 33,
         "commissionRate": "0.03",
         "sales": 1587,
@@ -23736,6 +23737,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a5-ms1hp9h7xkaqf0",
         "productLink": "https://shopee.com.br/product/1834953019/58216440995",
         "offerLink": "https://s.shopee.com.br/1qeLKwWns7"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "3991806184",
+      "name": "Relógio Retrô Vintagem Unissex metal digital feminino e masculino",
+      "price": 14.98,
+      "original_price": 21.71,
+      "discount": 31.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/d2f3abd2f6970938a308ae7eb1dced3a",
+      "link": "https://s.shopee.com.br/1Li48BsVaE",
+      "rating": "4.6",
+      "sales": 4574,
+      "shop": "T&TBem_vindo.br",
+      "category": "relogio masculino",
+      "source": "shopee",
+      "_item": {
+        "itemId": 3991806184,
+        "productName": "Relógio Retrô Vintagem Unissex metal digital feminino e masculino",
+        "price": "14.98",
+        "priceDiscountRate": 31,
+        "commissionRate": "0.03",
+        "sales": 4574,
+        "ratingStar": "4.6",
+        "shopName": "T&TBem_vindo.br",
+        "imageUrl": "https://cf.shopee.com.br/file/d2f3abd2f6970938a308ae7eb1dced3a",
+        "productLink": "https://shopee.com.br/product/465639879/3991806184",
+        "offerLink": "https://s.shopee.com.br/1Li48BsVaE"
       },
       "_last_price": null
     },
@@ -25248,35 +25278,6 @@
       "_last_price": null
     },
     {
-      "id": "55856870820",
-      "name": "Kit 24 Sachê Pedigree 100g Cachorro Adulto Raças Pequenas Ração Úmida 8Carne + 8Frango +8Cordeiro",
-      "price": 51.98,
-      "original_price": 73.21,
-      "discount": 29.0,
-      "commission": 19.3,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mlmcoyim6cqud4",
-      "link": "https://s.shopee.com.br/5Aumh9FT52",
-      "rating": "5",
-      "sales": 1318,
-      "shop": "Marcinho PET",
-      "category": "racao cachorro",
-      "source": "shopee",
-      "_item": {
-        "itemId": 55856870820,
-        "productName": "Kit 24 Sachê Pedigree 100g Cachorro Adulto Raças Pequenas Ração Úmida 8Carne + 8Frango +8Cordeiro",
-        "price": "51.98",
-        "priceDiscountRate": 29,
-        "commissionRate": "0.193",
-        "sales": 1318,
-        "ratingStar": "5",
-        "shopName": "Marcinho PET",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mlmcoyim6cqud4",
-        "productLink": "https://shopee.com.br/product/1194006916/55856870820",
-        "offerLink": "https://s.shopee.com.br/5Aumh9FT52"
-      },
-      "_last_price": null
-    },
-    {
       "id": "29392573808",
       "name": "Whiskas Sachê 85g – 16 Unid +4 Grátis Leve 20",
       "price": 55.9,
@@ -26700,8 +26701,8 @@
     {
       "id": "12237278339",
       "name": "Liquidificador 3 velocidades 550W Turbo Power - L-99-FB - Mondial",
-      "price": 116.92,
-      "original_price": 158.0,
+      "price": 129.9,
+      "original_price": 175.54,
       "discount": 26.0,
       "commission": 7.000000000000001,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259e-muwhbdhd4s1v8b",
@@ -26714,7 +26715,7 @@
       "_item": {
         "itemId": 12237278339,
         "productName": "Liquidificador 3 velocidades 550W Turbo Power - L-99-FB - Mondial",
-        "price": "116.92",
+        "price": "129.9",
         "priceDiscountRate": 26,
         "commissionRate": "0.07",
         "sales": 4006,
@@ -29362,35 +29363,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260t-mm21ntv48iko9c",
         "productLink": "https://shopee.com.br/product/1386797050/51007468236",
         "offerLink": "https://s.shopee.com.br/8VBFKLye79"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "3991806184",
-      "name": "Relógio Retrô Vintagem Unissex metal digital feminino e masculino",
-      "price": 14.98,
-      "original_price": 18.96,
-      "discount": 21.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/d2f3abd2f6970938a308ae7eb1dced3a",
-      "link": "https://s.shopee.com.br/1Li48BsVaE",
-      "rating": "4.6",
-      "sales": 4574,
-      "shop": "T&TBem_vindo.br",
-      "category": "relogio masculino",
-      "source": "shopee",
-      "_item": {
-        "itemId": 3991806184,
-        "productName": "Relógio Retrô Vintagem Unissex metal digital feminino e masculino",
-        "price": "14.98",
-        "priceDiscountRate": 21,
-        "commissionRate": "0.03",
-        "sales": 4574,
-        "ratingStar": "4.6",
-        "shopName": "T&TBem_vindo.br",
-        "imageUrl": "https://cf.shopee.com.br/file/d2f3abd2f6970938a308ae7eb1dced3a",
-        "productLink": "https://shopee.com.br/product/465639879/3991806184",
-        "offerLink": "https://s.shopee.com.br/1Li48BsVaE"
       },
       "_last_price": null
     },
