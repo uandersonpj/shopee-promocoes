@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:38:36.727832+00:00",
+  "updated_at": "2026-12-16T06:59:52.171955+00:00",
   "total": 1099,
   "products": [
     {
@@ -9651,7 +9651,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259r-mtxv7ho7670m45",
         "productLink": "https://shopee.com.br/product/1179518791/23994933674",
         "offerLink": "https://s.shopee.com.br/6AnK9XAmfp"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "58255737985",
@@ -17167,8 +17168,8 @@
     {
       "id": "58272324311",
       "name": "Passaguá para Pesca Retrátil e Dobrável 2,4 Metros, Cabo de Alumínio, Rede Triangular Portátil para Pescaria",
-      "price": 45.9,
-      "original_price": 80.53,
+      "price": 29.9,
+      "original_price": 52.46,
       "discount": 43.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mv5iu0dza22rdb",
@@ -17181,7 +17182,7 @@
       "_item": {
         "itemId": 58272324311,
         "productName": "Passaguá para Pesca Retrátil e Dobrável 2,4 Metros, Cabo de Alumínio, Rede Triangular Portátil para Pescaria",
-        "price": "45.9",
+        "price": "29.9",
         "priceDiscountRate": 43,
         "commissionRate": "0.03",
         "sales": 639,
