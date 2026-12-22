@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T06:19:36.294308+00:00",
-  "total": 1042,
+  "updated_at": "2026-12-22T06:41:21.768640+00:00",
+  "total": 1080,
   "products": [
     {
       "id": "21099546181",
@@ -433,7 +433,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwoh850dygu797",
         "productLink": "https://shopee.com.br/product/883941882/22293104065",
         "offerLink": "https://s.shopee.com.br/BWHsjBrbV"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "23593588164",
@@ -606,6 +607,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-mmgdbanf22gw2b",
         "productLink": "https://shopee.com.br/product/1647418767/58207521088",
         "offerLink": "https://s.shopee.com.br/4fyhI7HxpI"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58218879571",
+      "name": "Kit Pesca Carretilha JOYFOX Vara + Molinete Baitcasting + Linha + Bolsa",
+      "price": 115.0,
+      "original_price": 605.26,
+      "discount": 81.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259g-mti3d8e2xqtgd1",
+      "link": "https://s.shopee.com.br/907gPFxV3M",
+      "rating": "4.9",
+      "sales": 73,
+      "shop": "JOYFOX Loja Oficial",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58218879571,
+        "productName": "Kit Pesca Carretilha JOYFOX Vara + Molinete Baitcasting + Linha + Bolsa",
+        "price": "115",
+        "priceDiscountRate": 81,
+        "commissionRate": "0.03",
+        "sales": 73,
+        "ratingStar": "4.9",
+        "shopName": "JOYFOX Loja Oficial",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259g-mti3d8e2xqtgd1",
+        "productLink": "https://shopee.com.br/product/1932427736/58218879571",
+        "offerLink": "https://s.shopee.com.br/907gPFxV3M"
       },
       "_last_price": null
     },
@@ -809,7 +839,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-825aq-mv5lwbhuyj9ld9",
         "productLink": "https://shopee.com.br/product/457864097/29379615929",
         "offerLink": "https://s.shopee.com.br/6fjlcmftGP"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "23897691943",
@@ -837,7 +868,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyp5enbirpg574",
         "productLink": "https://shopee.com.br/product/443105265/23897691943",
         "offerLink": "https://s.shopee.com.br/2BHMGeXO56"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "22492388439",
@@ -1333,6 +1365,35 @@
       "_last_price": null
     },
     {
+      "id": "20399896346",
+      "name": "High Quality Non-Toxic Reusable Pour Over Coffee Filter Stainless Steel Coffee Tea Filter--Immediate",
+      "price": 19.99,
+      "original_price": 79.96,
+      "discount": 75.0,
+      "commission": 13.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-824i9-mfra08dv9dl91a",
+      "link": "https://s.shopee.com.br/6VQLQar2BF",
+      "rating": "4.7",
+      "sales": 6287,
+      "shop": "FLMAX",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 20399896346,
+        "productName": "High Quality Non-Toxic Reusable Pour Over Coffee Filter Stainless Steel Coffee Tea Filter--Immediate",
+        "price": "19.99",
+        "priceDiscountRate": 75,
+        "commissionRate": "0.13",
+        "sales": 6287,
+        "ratingStar": "4.7",
+        "shopName": "FLMAX",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824i9-mfra08dv9dl91a",
+        "productLink": "https://shopee.com.br/product/1643589827/20399896346",
+        "offerLink": "https://s.shopee.com.br/6VQLQar2BF"
+      },
+      "_last_price": null
+    },
+    {
       "id": "23097615562",
       "name": "Elásticos de Cabelo Pequenos para Penteados Infantil Feminino Preto e Colorido",
       "price": 4.99,
@@ -1822,7 +1883,37 @@
         "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-moov381auozz7b",
         "productLink": "https://shopee.com.br/product/1613783173/50052384985",
         "offerLink": "https://s.shopee.com.br/5qAfATvkHw"
-      }
+      },
+      "_last_price": null
+    },
+    {
+      "id": "54850610196",
+      "name": "Caneca Magnética Com Mistura Automática 380ml",
+      "price": 33.98,
+      "original_price": 121.36,
+      "discount": 72.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mlffathukzr9f4",
+      "link": "https://s.shopee.com.br/6fjlctqOqE",
+      "rating": "4.8",
+      "sales": 1323,
+      "shop": "Belin Life ",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 54850610196,
+        "productName": "Caneca Magnética Com Mistura Automática 380ml",
+        "price": "33.98",
+        "priceDiscountRate": 72,
+        "commissionRate": "0.03",
+        "sales": 1323,
+        "ratingStar": "4.8",
+        "shopName": "Belin Life ",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mlffathukzr9f4",
+        "productLink": "https://shopee.com.br/product/1232299933/54850610196",
+        "offerLink": "https://s.shopee.com.br/6fjlctqOqE"
+      },
+      "_last_price": null
     },
     {
       "id": "53312814680",
@@ -2370,6 +2461,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-ms76a0fhlddzb1",
         "productLink": "https://shopee.com.br/product/1384046689/58266741003",
         "offerLink": "https://s.shopee.com.br/3g6A4xAxzC"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58268559860",
+      "name": "Vara de Pesca 1,80m Carbono Leve e Resistente Para Carretilha 2 Partes 20-50lb JOYFOX",
+      "price": 59.0,
+      "original_price": 196.67,
+      "discount": 70.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mtdinsxoh91e6d",
+      "link": "https://s.shopee.com.br/qlygFSacY",
+      "rating": "4.9",
+      "sales": 44,
+      "shop": "JOYFOX FIT ",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58268559860,
+        "productName": "Vara de Pesca 1,80m Carbono Leve e Resistente Para Carretilha 2 Partes 20-50lb JOYFOX",
+        "price": "59",
+        "priceDiscountRate": 70,
+        "commissionRate": "0.03",
+        "sales": 44,
+        "ratingStar": "4.9",
+        "shopName": "JOYFOX FIT ",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mtdinsxoh91e6d",
+        "productLink": "https://shopee.com.br/product/1702440321/58268559860",
+        "offerLink": "https://s.shopee.com.br/qlygFSacY"
       },
       "_last_price": null
     },
@@ -3765,6 +3885,35 @@
       "_last_price": null
     },
     {
+      "id": "58215445241",
+      "name": "Cafeteira Italiana Moka Inox 600ml 12 Xícaras para Fogão Café Expresso Tradicional",
+      "price": 45.8,
+      "original_price": 134.71,
+      "discount": 66.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825zm-mlfp4kjlbsw55f",
+      "link": "https://s.shopee.com.br/4B2QeIzuv1",
+      "rating": "4.9",
+      "sales": 1188,
+      "shop": "DomusVida",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58215445241,
+        "productName": "Cafeteira Italiana Moka Inox 600ml 12 Xícaras para Fogão Café Expresso Tradicional",
+        "price": "45.8",
+        "priceDiscountRate": 66,
+        "commissionRate": "0.03",
+        "sales": 1188,
+        "ratingStar": "4.9",
+        "shopName": "DomusVida",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zm-mlfp4kjlbsw55f",
+        "productLink": "https://shopee.com.br/product/574679875/58215445241",
+        "offerLink": "https://s.shopee.com.br/4B2QeIzuv1"
+      },
+      "_last_price": null
+    },
+    {
       "id": "3958758961",
       "name": "óculos de sol hexagonal masculino feminino com lente preta escura armação metal geométrico blogueira",
       "price": 16.9,
@@ -3819,6 +3968,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyk-mch7z6c4ouee89",
         "productLink": "https://shopee.com.br/product/1489659102/42806494664",
         "offerLink": "https://s.shopee.com.br/3LTJepawCc"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "43156498472",
+      "name": "Carretilha Moinho de Pesca HE 1000-7000 Metal EVA 10kg Máximo Água Salada Oceano Carretel Metálico",
+      "price": 26.97,
+      "original_price": 79.32,
+      "discount": 66.0,
+      "commission": 9.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7ra2c-mbjbdak57b6edb",
+      "link": "https://s.shopee.com.br/BWHt1V7yM",
+      "rating": "4.7",
+      "sales": 207,
+      "shop": "Luxo Acessível Shop",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 43156498472,
+        "productName": "Carretilha Moinho de Pesca HE 1000-7000 Metal EVA 10kg Máximo Água Salada Oceano Carretel Metálico",
+        "price": "26.97",
+        "priceDiscountRate": 66,
+        "commissionRate": "0.09",
+        "sales": 207,
+        "ratingStar": "4.7",
+        "shopName": "Luxo Acessível Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra2c-mbjbdak57b6edb",
+        "productLink": "https://shopee.com.br/product/1259156762/43156498472",
+        "offerLink": "https://s.shopee.com.br/BWHt1V7yM"
       },
       "_last_price": null
     },
@@ -3939,6 +4117,35 @@
       "_last_price": null
     },
     {
+      "id": "55306746122",
+      "name": "Cafeteira Italiana Inox Premium Expressa Fogão Gás e Elétrico 4 Xicaras 200ml 6 Xicaras 300ml 9 Xicaras 450 ml",
+      "price": 34.99,
+      "original_price": 99.97,
+      "discount": 65.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825b6-mqt5iql7joxsf2",
+      "link": "https://s.shopee.com.br/3Vmjr52SGx",
+      "rating": "4.8",
+      "sales": 256,
+      "shop": "Link&LinkShop_Brasil",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 55306746122,
+        "productName": "Cafeteira Italiana Inox Premium Expressa Fogão Gás e Elétrico 4 Xicaras 200ml 6 Xicaras 300ml 9 Xicaras 450 ml",
+        "price": "34.99",
+        "priceDiscountRate": 65,
+        "commissionRate": "0.03",
+        "sales": 256,
+        "ratingStar": "4.8",
+        "shopName": "Link&LinkShop_Brasil",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b6-mqt5iql7joxsf2",
+        "productLink": "https://shopee.com.br/product/1459307687/55306746122",
+        "offerLink": "https://s.shopee.com.br/3Vmjr52SGx"
+      },
+      "_last_price": null
+    },
+    {
       "id": "58258275867",
       "name": "Relógio De Pulso Digital Masculino SPORT Esportivo a Prova d 'Água",
       "price": 13.99,
@@ -4022,6 +4229,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reou-m80vsbj1delye7",
         "productLink": "https://shopee.com.br/product/1446868970/23198363091",
         "offerLink": "https://s.shopee.com.br/9fNNDyo7og"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "29789318659",
+      "name": "100kg Max Metal Carretilha De Pesca Com 5.2 : 1 HK1000-7000 Alta 10kg Max Molinete De Pesca Molinete Sports Pitching Pes",
+      "price": 21.89,
+      "original_price": 62.54,
+      "discount": 65.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mcsy0v96251c40",
+      "link": "https://s.shopee.com.br/gSYTwTDxX",
+      "rating": "4.8",
+      "sales": 395,
+      "shop": "YJ Fishing Tackle Shop",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 29789318659,
+        "productName": "100kg Max Metal Carretilha De Pesca Com 5.2 : 1 HK1000-7000 Alta 10kg Max Molinete De Pesca Molinete Sports Pitching Pes",
+        "price": "21.89",
+        "priceDiscountRate": 65,
+        "commissionRate": "0.03",
+        "sales": 395,
+        "ratingStar": "4.8",
+        "shopName": "YJ Fishing Tackle Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mcsy0v96251c40",
+        "productLink": "https://shopee.com.br/product/1550289846/29789318659",
+        "offerLink": "https://s.shopee.com.br/gSYTwTDxX"
       },
       "_last_price": null
     },
@@ -4896,6 +5132,35 @@
       "_last_price": null
     },
     {
+      "id": "58206269989",
+      "name": "Cafeteira Italiana Moka 12 Xícaras 600ml em Inox para Café Tipo Expresso",
+      "price": 36.99,
+      "original_price": 99.97,
+      "discount": 63.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82585-mvvzjtl000sl83",
+      "link": "https://s.shopee.com.br/6q3BpCplVH",
+      "rating": "4.8",
+      "sales": 1901,
+      "shop": "Dong Sheng Presente LTDA",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58206269989,
+        "productName": "Cafeteira Italiana Moka 12 Xícaras 600ml em Inox para Café Tipo Expresso",
+        "price": "36.99",
+        "priceDiscountRate": 63,
+        "commissionRate": "0.03",
+        "sales": 1901,
+        "ratingStar": "4.8",
+        "shopName": "Dong Sheng Presente LTDA",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82585-mvvzjtl000sl83",
+        "productLink": "https://shopee.com.br/product/794850458/58206269989",
+        "offerLink": "https://s.shopee.com.br/6q3BpCplVH"
+      },
+      "_last_price": null
+    },
+    {
       "id": "47855423393",
       "name": "Tênis Feminino Esportivo  Lançamento Caminha Academia Corrida Trabalho Dia a dia",
       "price": 36.9,
@@ -5273,6 +5538,35 @@
       "_last_price": null
     },
     {
+      "id": "54517868699",
+      "name": "Kit 6 Suportes Organizador de Cabos Adesivo Enrolador de Fio p/ Air Fryer Liquidificador Batedeira Cafeteira",
+      "price": 7.79,
+      "original_price": 20.5,
+      "discount": 62.0,
+      "commission": 11.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mv7uyd6nelmpe6",
+      "link": "https://s.shopee.com.br/2qX33r4zct",
+      "rating": "4.6",
+      "sales": 504,
+      "shop": "VAI, PEDE!",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 54517868699,
+        "productName": "Kit 6 Suportes Organizador de Cabos Adesivo Enrolador de Fio p/ Air Fryer Liquidificador Batedeira Cafeteira",
+        "price": "7.79",
+        "priceDiscountRate": 62,
+        "commissionRate": "0.11",
+        "sales": 504,
+        "ratingStar": "4.6",
+        "shopName": "VAI, PEDE!",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mv7uyd6nelmpe6",
+        "productLink": "https://shopee.com.br/product/1078530468/54517868699",
+        "offerLink": "https://s.shopee.com.br/2qX33r4zct"
+      },
+      "_last_price": null
+    },
+    {
       "id": "58250273322",
       "name": "Panela de Pressão Inox 304 100kPa Cozinha Rápida para Indução e Gás com",
       "price": 298.26,
@@ -5559,6 +5853,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfhf-m9vzh4l2nnaae8",
         "productLink": "https://shopee.com.br/product/1510947962/28040999242",
         "offerLink": "https://s.shopee.com.br/907gPEBVTu"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58216643949",
+      "name": "HANVIK Carretilha de Pesca 240Kg com Relação de Engrenagem 7.2:1",
+      "price": 45.99,
+      "original_price": 117.92,
+      "discount": 61.0,
+      "commission": 7.000000000000001,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82586-ms503v52p2pwda",
+      "link": "https://s.shopee.com.br/4fyhFIDzqB",
+      "rating": "4.7",
+      "sales": 28,
+      "shop": "Bebeseg",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58216643949,
+        "productName": "HANVIK Carretilha de Pesca 240Kg com Relação de Engrenagem 7.2:1",
+        "price": "45.99",
+        "priceDiscountRate": 61,
+        "commissionRate": "0.07",
+        "sales": 28,
+        "ratingStar": "4.7",
+        "shopName": "Bebeseg",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82586-ms503v52p2pwda",
+        "productLink": "https://shopee.com.br/product/1871034381/58216643949",
+        "offerLink": "https://s.shopee.com.br/4fyhFIDzqB"
       },
       "_last_price": null
     },
@@ -7998,6 +8321,35 @@
       "_last_price": null
     },
     {
+      "id": "22797770364",
+      "name": "Vara de Pesca Telescópica 1,8-3,6m, Suave e Durável, Cabo Antiderrapante, Praia, Mar, Rio e Lago, Molinete",
+      "price": 31.9,
+      "original_price": 72.5,
+      "discount": 56.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvyfm8j10bnk8c",
+      "link": "https://s.shopee.com.br/1W1fTTQ3Gk",
+      "rating": "4.9",
+      "sales": 74,
+      "shop": "warm11.br",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22797770364,
+        "productName": "Vara de Pesca Telescópica 1,8-3,6m, Suave e Durável, Cabo Antiderrapante, Praia, Mar, Rio e Lago, Molinete",
+        "price": "31.9",
+        "priceDiscountRate": 56,
+        "commissionRate": "0.03",
+        "sales": 74,
+        "ratingStar": "4.9",
+        "shopName": "warm11.br",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvyfm8j10bnk8c",
+        "productLink": "https://shopee.com.br/product/1171921876/22797770364",
+        "offerLink": "https://s.shopee.com.br/1W1fTTQ3Gk"
+      },
+      "_last_price": null
+    },
+    {
       "id": "19894088143",
       "name": "1PC Vib Lure 6 Cores Iscas De Pesca Em Metal Rotativo 3D Olhos Crankbait Sequin Isca Dura Biônica Afundando Giratório Com Anzol Triplo",
       "price": 6.79,
@@ -8444,7 +8796,7 @@
       "rating": "4.8",
       "sales": 86,
       "shop": "GYO COMERCIO LTDA",
-      "category": "molinete pesca",
+      "category": "carretilha pesca",
       "source": "shopee",
       "_item": {
         "itemId": 20797619594,
@@ -10202,6 +10554,35 @@
       "_last_price": null
     },
     {
+      "id": "22494499643",
+      "name": "Descalcificante P/ Máquina de Café Pronto pra uso - Philips Saeco e outras 250ml",
+      "price": 29.8,
+      "original_price": 62.08,
+      "discount": 52.0,
+      "commission": 19.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfk692w7qbk442",
+      "link": "https://s.shopee.com.br/30qTGA4MHs",
+      "rating": "4.9",
+      "sales": 534,
+      "shop": "LM Produtos de Casa",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22494499643,
+        "productName": "Descalcificante P/ Máquina de Café Pronto pra uso - Philips Saeco e outras 250ml",
+        "price": "29.8",
+        "priceDiscountRate": 52,
+        "commissionRate": "0.19",
+        "sales": 534,
+        "ratingStar": "4.9",
+        "shopName": "LM Produtos de Casa",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfk692w7qbk442",
+        "productLink": "https://shopee.com.br/product/1542901362/22494499643",
+        "offerLink": "https://s.shopee.com.br/30qTGA4MHs"
+      },
+      "_last_price": null
+    },
+    {
       "id": "58208798751",
       "name": "TOMI MITO Bolsa Transversal Feminina Vintage Couro PU Compacta e Organizada para Uso Diário TM9176 ",
       "price": 62.36,
@@ -10285,6 +10666,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rasz-malhwjljk9cy5f",
         "productLink": "https://shopee.com.br/product/1550915634/23494069000",
         "offerLink": "https://s.shopee.com.br/7Ag2FNxdsx"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "42105987016",
+      "name": "Carretilha De Pesca Com Marine Sports Pitching 7.2 : 1 Alta 10kg Max Molinete De Pesca Molinete Pesca Mulinete",
+      "price": 45.7,
+      "original_price": 95.21,
+      "discount": 52.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mbevxeo3rlq134",
+      "link": "https://s.shopee.com.br/1CrgiVlJL",
+      "rating": "4.8",
+      "sales": 156,
+      "shop": "YJ Fishing Tackle Shop",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 42105987016,
+        "productName": "Carretilha De Pesca Com Marine Sports Pitching 7.2 : 1 Alta 10kg Max Molinete De Pesca Molinete Pesca Mulinete",
+        "price": "45.7",
+        "priceDiscountRate": 52,
+        "commissionRate": "0.03",
+        "sales": 156,
+        "ratingStar": "4.8",
+        "shopName": "YJ Fishing Tackle Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mbevxeo3rlq134",
+        "productLink": "https://shopee.com.br/product/1550289846/42105987016",
+        "offerLink": "https://s.shopee.com.br/1CrgiVlJL"
       },
       "_last_price": null
     },
@@ -10865,6 +11275,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-820o0-mny8r876yeipf3",
         "productLink": "https://shopee.com.br/product/988543100/18396954115",
         "offerLink": "https://s.shopee.com.br/8fUq23xwF8"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "22894848502",
+      "name": "Coador de Café Aço Inox P/M/G Reutilizável Filtro Permanente Sem Papel (Camada Dupla)",
+      "price": 20.88,
+      "original_price": 42.61,
+      "discount": 51.0,
+      "commission": 12.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8262r-mkl2wjyyx9flf8",
+      "link": "https://s.shopee.com.br/2LamSw6tdo",
+      "rating": "4.9",
+      "sales": 562,
+      "shop": "Lecmor store",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22894848502,
+        "productName": "Coador de Café Aço Inox P/M/G Reutilizável Filtro Permanente Sem Papel (Camada Dupla)",
+        "price": "20.88",
+        "priceDiscountRate": 51,
+        "commissionRate": "0.12",
+        "sales": 562,
+        "ratingStar": "4.9",
+        "shopName": "Lecmor store",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262r-mkl2wjyyx9flf8",
+        "productLink": "https://shopee.com.br/product/1406964673/22894848502",
+        "offerLink": "https://s.shopee.com.br/2LamSw6tdo"
       },
       "_last_price": null
     },
@@ -12000,6 +12439,35 @@
       "_last_price": null
     },
     {
+      "id": "19196929714",
+      "name": "2 Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectivo Promoção",
+      "price": 11.99,
+      "original_price": 23.98,
+      "discount": 50.0,
+      "commission": 15.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82588-mwjpra0fwkqu2d",
+      "link": "https://s.shopee.com.br/3LTJem35bu",
+      "rating": "4.8",
+      "sales": 1304,
+      "shop": "MAX MO (Atacado & Varejo)",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 19196929714,
+        "productName": "2 Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectivo Promoção",
+        "price": "11.99",
+        "priceDiscountRate": 50,
+        "commissionRate": "0.15",
+        "sales": 1304,
+        "ratingStar": "4.8",
+        "shopName": "MAX MO (Atacado & Varejo)",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82588-mwjpra0fwkqu2d",
+        "productLink": "https://shopee.com.br/product/461633669/19196929714",
+        "offerLink": "https://s.shopee.com.br/3LTJem35bu"
+      },
+      "_last_price": null
+    },
+    {
       "id": "22293698148",
       "name": "Panela de Pressão Panelux 4,5 Litros Antiaderente Teflon Magnific Preta OU POLIDA de 4.5 Litros",
       "price": 59.9,
@@ -13102,6 +13570,35 @@
       "_last_price": null
     },
     {
+      "id": "43961714345",
+      "name": "Vara de pesca com carretilha 1.8M Vara De Pesca Carretel Kit Completo Com Alta Velocidade Max Drag 30KG",
+      "price": 79.63,
+      "original_price": 156.14,
+      "discount": 49.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md2wloua845nb8",
+      "link": "https://s.shopee.com.br/2VuCfJMFEy",
+      "rating": "4.8",
+      "sales": 166,
+      "shop": "YJ Fishing Tackle Shop",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 43961714345,
+        "productName": "Vara de pesca com carretilha 1.8M Vara De Pesca Carretel Kit Completo Com Alta Velocidade Max Drag 30KG",
+        "price": "79.63",
+        "priceDiscountRate": 49,
+        "commissionRate": "0.03",
+        "sales": 166,
+        "ratingStar": "4.8",
+        "shopName": "YJ Fishing Tackle Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md2wloua845nb8",
+        "productLink": "https://shopee.com.br/product/1550289846/43961714345",
+        "offerLink": "https://s.shopee.com.br/2VuCfJMFEy"
+      },
+      "_last_price": null
+    },
+    {
       "id": "43160422406",
       "name": "Molinete De Pesca De Metal EVA HD 200-7000 Max Arraste 10kg + linha de pesca Cana Em Água Salgada",
       "price": 29.0,
@@ -13450,6 +13947,35 @@
       "_last_price": null
     },
     {
+      "id": "22493277109",
+      "name": "2 Cápsula Café Reutilizável Dolce Gusto Preto/Transparente/Castanho Recarregável Refrescante Efectivo Promoção",
+      "price": 12.41,
+      "original_price": 23.87,
+      "discount": 48.0,
+      "commission": 23.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82596-mwe269k1x05g4c",
+      "link": "https://s.shopee.com.br/3B9tST3iwv",
+      "rating": "4.8",
+      "sales": 472,
+      "shop": "mrecearia",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22493277109,
+        "productName": "2 Cápsula Café Reutilizável Dolce Gusto Preto/Transparente/Castanho Recarregável Refrescante Efectivo Promoção",
+        "price": "12.41",
+        "priceDiscountRate": 48,
+        "commissionRate": "0.23",
+        "sales": 472,
+        "ratingStar": "4.8",
+        "shopName": "mrecearia",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82596-mwe269k1x05g4c",
+        "productLink": "https://shopee.com.br/product/593088966/22493277109",
+        "offerLink": "https://s.shopee.com.br/3B9tST3iwv"
+      },
+      "_last_price": null
+    },
+    {
       "id": "22998383507",
       "name": "Panela De Pressão 4,5litros Panelux Linha Classic Alto Brilho A Mais Vendida Do Brasil",
       "price": 59.9,
@@ -13504,6 +14030,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/f9ef4adba7d0bcfcfa9f6fd7e2d48af2",
         "productLink": "https://shopee.com.br/product/387517673/19044723152",
         "offerLink": "https://s.shopee.com.br/1Crggjljw"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "28642994952",
+      "name": "KIT 2 Carretel Molinete Dc 7000/4000/2000 Pesca Pesada 10kg Grande 5.2:1 carretilha de pesca.",
+      "price": 93.8,
+      "original_price": 180.38,
+      "discount": 48.0,
+      "commission": 8.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8262u-mld5a49ibgun9e",
+      "link": "https://s.shopee.com.br/9fNNCTuxhY",
+      "rating": "4.9",
+      "sales": 51,
+      "shop": "Loja Deepl",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 28642994952,
+        "productName": "KIT 2 Carretel Molinete Dc 7000/4000/2000 Pesca Pesada 10kg Grande 5.2:1 carretilha de pesca.",
+        "price": "93.8",
+        "priceDiscountRate": 48,
+        "commissionRate": "0.08",
+        "sales": 51,
+        "ratingStar": "4.9",
+        "shopName": "Loja Deepl",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262u-mld5a49ibgun9e",
+        "productLink": "https://shopee.com.br/product/1541645210/28642994952",
+        "offerLink": "https://s.shopee.com.br/9fNNCTuxhY"
       },
       "_last_price": null
     },
@@ -14113,6 +14668,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mrgbnogn02knc2",
         "productLink": "https://shopee.com.br/product/1009890604/52115007524",
         "offerLink": "https://s.shopee.com.br/8poGCqVgvo"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23597035403",
+      "name": "1/3/5 Pcs Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectivo Promoção",
+      "price": 9.59,
+      "original_price": 18.09,
+      "discount": 47.0,
+      "commission": 15.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98r-lmtqgs94p8vf2f",
+      "link": "https://s.shopee.com.br/60U4pfswCA",
+      "rating": "4.8",
+      "sales": 1583,
+      "shop": "BEST MO",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23597035403,
+        "productName": "1/3/5 Pcs Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectivo Promoção",
+        "price": "9.59",
+        "priceDiscountRate": 47,
+        "commissionRate": "0.15",
+        "sales": 1583,
+        "ratingStar": "4.8",
+        "shopName": "BEST MO",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98r-lmtqgs94p8vf2f",
+        "productLink": "https://shopee.com.br/product/569114904/23597035403",
+        "offerLink": "https://s.shopee.com.br/60U4pfswCA"
       },
       "_last_price": null
     },
@@ -16002,6 +16586,35 @@
       "_last_price": null
     },
     {
+      "id": "58205469373",
+      "name": "Moedor Manual de Café Temperos Inox Portátil Cerâmica",
+      "price": 42.49,
+      "original_price": 75.88,
+      "discount": 44.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8262f-mkwr7zjyesxu26",
+      "link": "https://s.shopee.com.br/4qI7RWxNZ5",
+      "rating": "4.9",
+      "sales": 1153,
+      "shop": "Novus up",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58205469373,
+        "productName": "Moedor Manual de Café Temperos Inox Portátil Cerâmica",
+        "price": "42.49",
+        "priceDiscountRate": 44,
+        "commissionRate": "0.03",
+        "sales": 1153,
+        "ratingStar": "4.9",
+        "shopName": "Novus up",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262f-mkwr7zjyesxu26",
+        "productLink": "https://shopee.com.br/product/1658949277/58205469373",
+        "offerLink": "https://s.shopee.com.br/4qI7RWxNZ5"
+      },
+      "_last_price": null
+    },
+    {
       "id": "24581104780",
       "name": "1pcs Linha De Pesca Tesoura Dobrável Sub-Pequena Principal Grande A Cavalo",
       "price": 6.16,
@@ -16321,6 +16934,35 @@
       "_last_price": null
     },
     {
+      "id": "54557028525",
+      "name": "Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra Cafeteira Elétrica Aquece Água Rápido",
+      "price": 45.03,
+      "original_price": 79.0,
+      "discount": 43.0,
+      "commission": 9.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mreq8encuolh62",
+      "link": "https://s.shopee.com.br/7Ag2DooUpJ",
+      "rating": "4.9",
+      "sales": 2041,
+      "shop": "Pratitudo Essencial",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 54557028525,
+        "productName": "Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra Cafeteira Elétrica Aquece Água Rápido",
+        "price": "45.03",
+        "priceDiscountRate": 43,
+        "commissionRate": "0.09",
+        "sales": 2041,
+        "ratingStar": "4.9",
+        "shopName": "Pratitudo Essencial",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mreq8encuolh62",
+        "productLink": "https://shopee.com.br/product/332059670/54557028525",
+        "offerLink": "https://s.shopee.com.br/7Ag2DooUpJ"
+      },
+      "_last_price": null
+    },
+    {
       "id": "22399208671",
       "name": "Liquidificador Oster 15 Velocidades + Pulsar Preto 3,2 Litros Preto",
       "price": 187.99,
@@ -16433,6 +17075,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfjd6qm9cu10ff",
         "productLink": "https://shopee.com.br/product/1267134569/19698133912",
         "offerLink": "https://s.shopee.com.br/7fcIotmx8v"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "22092833789",
+      "name": "Molinete Carretilha Pesca Carretel Longo 6000 ou 7000 13 Rolamentos 5.2:1",
+      "price": 39.99,
+      "original_price": 70.16,
+      "discount": 43.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820le-mv66gnkodl378d",
+      "link": "https://s.shopee.com.br/1LiFHAQgbj",
+      "rating": "4.8",
+      "sales": 141,
+      "shop": "Ideal.mix",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22092833789,
+        "productName": "Molinete Carretilha Pesca Carretel Longo 6000 ou 7000 13 Rolamentos 5.2:1",
+        "price": "39.99",
+        "priceDiscountRate": 43,
+        "commissionRate": "0.03",
+        "sales": 141,
+        "ratingStar": "4.8",
+        "shopName": "Ideal.mix",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mv66gnkodl378d",
+        "productLink": "https://shopee.com.br/product/858096792/22092833789",
+        "offerLink": "https://s.shopee.com.br/1LiFHAQgbj"
       },
       "_last_price": null
     },
@@ -18090,6 +18761,35 @@
       "_last_price": null
     },
     {
+      "id": "23193478084",
+      "name": "Kit Pesca JOYFOX Vara 1,80m Fibra de Vidro 2 Partes com Carretilha 7.2:1 Esquerda ou Direita",
+      "price": 179.0,
+      "original_price": 298.33,
+      "discount": 40.0,
+      "commission": 8.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mma1oopty2vb75",
+      "link": "https://s.shopee.com.br/115OsYRxHZ",
+      "rating": "4.9",
+      "sales": 182,
+      "shop": "GYO COMERCIO LTDA",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23193478084,
+        "productName": "Kit Pesca JOYFOX Vara 1,80m Fibra de Vidro 2 Partes com Carretilha 7.2:1 Esquerda ou Direita",
+        "price": "179",
+        "priceDiscountRate": 40,
+        "commissionRate": "0.08",
+        "sales": 182,
+        "ratingStar": "4.9",
+        "shopName": "GYO COMERCIO LTDA",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mma1oopty2vb75",
+        "productLink": "https://shopee.com.br/product/1045152671/23193478084",
+        "offerLink": "https://s.shopee.com.br/115OsYRxHZ"
+      },
+      "_last_price": null
+    },
+    {
       "id": "20552135222",
       "name": "Colete Salva Vidas Flutuador Infantil AcquaFun My Little Crab 100% Bóia Fabricado no Brasil",
       "price": 44.9,
@@ -19018,6 +19718,35 @@
       "_last_price": null
     },
     {
+      "id": "23897325411",
+      "name": "Carretilha Carretel Pesca Direito ou Esquerdo 19+1 Rolamentos 7.2:1",
+      "price": 39.99,
+      "original_price": 64.5,
+      "discount": 38.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m62mppxu09z95f",
+      "link": "https://s.shopee.com.br/8Krzc202PA",
+      "rating": "4.8",
+      "sales": 57,
+      "shop": "Ideal.mix",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23897325411,
+        "productName": "Carretilha Carretel Pesca Direito ou Esquerdo 19+1 Rolamentos 7.2:1",
+        "price": "39.99",
+        "priceDiscountRate": 38,
+        "commissionRate": "0.03",
+        "sales": 57,
+        "ratingStar": "4.8",
+        "shopName": "Ideal.mix",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m62mppxu09z95f",
+        "productLink": "https://shopee.com.br/product/858096792/23897325411",
+        "offerLink": "https://s.shopee.com.br/8Krzc202PA"
+      },
+      "_last_price": null
+    },
+    {
       "id": "18798998311",
       "name": "Isca Artificial Sapo Frog Anti Enrosco Superfície Pesca Esportiva Traíra Tucunaré Black Bass Robalo Dourado Silicone",
       "price": 14.97,
@@ -19739,7 +20468,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdeq1dgsz93l52",
         "productLink": "https://shopee.com.br/product/1594633180/22994315476",
         "offerLink": "https://s.shopee.com.br/8fUq0kHrWX"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "58264009898",
@@ -20115,6 +20845,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mqkmjs64l9mpf6",
         "productLink": "https://shopee.com.br/product/1050905888/22492622493",
         "offerLink": "https://s.shopee.com.br/9fNNCOfNrF"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58209955451",
+      "name": "Descalcificante Limpa Cafeteira Expresso Maquina Nespresso Dolce Gusto 3 Corações Café Dentro Limpez",
+      "price": 17.87,
+      "original_price": 27.49,
+      "discount": 35.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mnp4nu9pryf625",
+      "link": "https://s.shopee.com.br/4LLqqbzHa0",
+      "rating": "4.9",
+      "sales": 613,
+      "shop": "Oferta Day",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58209955451,
+        "productName": "Descalcificante Limpa Cafeteira Expresso Maquina Nespresso Dolce Gusto 3 Corações Café Dentro Limpez",
+        "price": "17.87",
+        "priceDiscountRate": 35,
+        "commissionRate": "0.03",
+        "sales": 613,
+        "ratingStar": "4.9",
+        "shopName": "Oferta Day",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mnp4nu9pryf625",
+        "productLink": "https://shopee.com.br/product/1552460828/58209955451",
+        "offerLink": "https://s.shopee.com.br/4LLqqbzHa0"
       },
       "_last_price": null
     },
@@ -20757,6 +21516,35 @@
       "_last_price": null
     },
     {
+      "id": "58215949856",
+      "name": "Kit Cafeteira Dolce Gusto Mini Me 2.0 Cinza Chumbo + 30 cápsulas",
+      "price": 442.0,
+      "original_price": 669.7,
+      "discount": 34.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8258g-mrrdpcso9seed3",
+      "link": "https://s.shopee.com.br/2gDcrY5cxq",
+      "rating": "5",
+      "sales": 434,
+      "shop": "Nescafé Dolce Gusto",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58215949856,
+        "productName": "Kit Cafeteira Dolce Gusto Mini Me 2.0 Cinza Chumbo + 30 cápsulas",
+        "price": "442",
+        "priceDiscountRate": 34,
+        "commissionRate": "0.03",
+        "sales": 434,
+        "ratingStar": "5",
+        "shopName": "Nescafé Dolce Gusto",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258g-mrrdpcso9seed3",
+        "productLink": "https://shopee.com.br/product/1531827759/58215949856",
+        "offerLink": "https://s.shopee.com.br/2gDcrY5cxq"
+      },
+      "_last_price": null
+    },
+    {
       "id": "12081376172",
       "name": "Panela De Pressão Elétrica Inox - 4 Litros - Multifuncional Digital - In Brasil",
       "price": 294.63,
@@ -21366,6 +22154,35 @@
       "_last_price": null
     },
     {
+      "id": "56018568715",
+      "name": "Cafeteira Elétrica Com Jarra Moderna 600ML15 Xícaras 550w",
+      "price": 79.99,
+      "original_price": 119.39,
+      "discount": 33.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259z-mtpl4r9sw9hm36",
+      "link": "https://s.shopee.com.br/6L6vEHrfWC",
+      "rating": "4.9",
+      "sales": 1051,
+      "shop": "COSITAS FESTA",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 56018568715,
+        "productName": "Cafeteira Elétrica Com Jarra Moderna 600ML15 Xícaras 550w",
+        "price": "79.99",
+        "priceDiscountRate": 33,
+        "commissionRate": "0.03",
+        "sales": 1051,
+        "ratingStar": "4.9",
+        "shopName": "COSITAS FESTA",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259z-mtpl4r9sw9hm36",
+        "productLink": "https://shopee.com.br/product/1542724420/56018568715",
+        "offerLink": "https://s.shopee.com.br/6L6vEHrfWC"
+      },
+      "_last_price": null
+    },
+    {
       "id": "23898936026",
       "name": "Panela de Pressão Elétrica Mecânica 4L 800W PPM101 - Kian",
       "price": 289.9,
@@ -21971,6 +22788,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825av-mw76wvnuu6tc87",
         "productLink": "https://shopee.com.br/product/659727139/21898130192",
         "offerLink": "https://s.shopee.com.br/6VQLQblkZZ"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23198075346",
+      "name": "Carretilha de Pesca Black Tamba BG 11 Rolamentos - Maruri",
+      "price": 449.9,
+      "original_price": 661.62,
+      "discount": 32.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7rffz-m3l30igeyx0d0f",
+      "link": "https://s.shopee.com.br/80F9DQ1J58",
+      "rating": "5",
+      "sales": 39,
+      "shop": "Tubarão Max",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23198075346,
+        "productName": "Carretilha de Pesca Black Tamba BG 11 Rolamentos - Maruri",
+        "price": "449.9",
+        "priceDiscountRate": 32,
+        "commissionRate": "0.03",
+        "sales": 39,
+        "ratingStar": "5",
+        "shopName": "Tubarão Max",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rffz-m3l30igeyx0d0f",
+        "productLink": "https://shopee.com.br/product/1314243679/23198075346",
+        "offerLink": "https://s.shopee.com.br/80F9DQ1J58"
       },
       "_last_price": null
     },
@@ -22990,6 +23836,64 @@
       "_last_price": null
     },
     {
+      "id": "20599359513",
+      "name": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
+      "price": 29.99,
+      "original_price": 42.84,
+      "discount": 30.0,
+      "commission": 13.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
+      "link": "https://s.shopee.com.br/5VXoEkuqD9",
+      "rating": "4.7",
+      "sales": 1698,
+      "shop": "Amoritta Kids",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 20599359513,
+        "productName": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
+        "price": "29.99",
+        "priceDiscountRate": 30,
+        "commissionRate": "0.13",
+        "sales": 1698,
+        "ratingStar": "4.7",
+        "shopName": "Amoritta Kids",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
+        "productLink": "https://shopee.com.br/product/417728659/20599359513",
+        "offerLink": "https://s.shopee.com.br/5VXoEkuqD9"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58213895899",
+      "name": "Cafeteira Nescafé Dolce Gusto Mini Me 2.0 Cinza Chumbo",
+      "price": 420.94,
+      "original_price": 601.34,
+      "discount": 30.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82596-mv3gpnjjbi8677",
+      "link": "https://s.shopee.com.br/40j0S00YFy",
+      "rating": "4.9",
+      "sales": 1300,
+      "shop": "Nescafé Dolce Gusto",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58213895899,
+        "productName": "Cafeteira Nescafé Dolce Gusto Mini Me 2.0 Cinza Chumbo",
+        "price": "420.94",
+        "priceDiscountRate": 30,
+        "commissionRate": "0.03",
+        "sales": 1300,
+        "ratingStar": "4.9",
+        "shopName": "Nescafé Dolce Gusto",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82596-mv3gpnjjbi8677",
+        "productLink": "https://shopee.com.br/product/1531827759/58213895899",
+        "offerLink": "https://s.shopee.com.br/40j0S00YFy"
+      },
+      "_last_price": null
+    },
+    {
       "id": "23494453580",
       "name": "Espremedor Chef Gourmet De Limão Aço Inox Maciço Super Forte",
       "price": 17.5,
@@ -23160,6 +24064,64 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mki859j1y9z585",
         "productLink": "https://shopee.com.br/product/544625199/47956018833",
         "offerLink": "https://s.shopee.com.br/qlygKiAZ6"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58217952210",
+      "name": "Vara de Pesca Fibra de Vidro Maciça Enjoylure Extra Pesada 2 Partes Rosca Molinete Carretilha Até 100lbs",
+      "price": 70.0,
+      "original_price": 100.0,
+      "discount": 30.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mszyvhmckgef7b",
+      "link": "https://s.shopee.com.br/2BHMGhNVuw",
+      "rating": "4.8",
+      "sales": 191,
+      "shop": "Fisgada Artigos de Pesca",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58217952210,
+        "productName": "Vara de Pesca Fibra de Vidro Maciça Enjoylure Extra Pesada 2 Partes Rosca Molinete Carretilha Até 100lbs",
+        "price": "70",
+        "priceDiscountRate": 30,
+        "commissionRate": "0.03",
+        "sales": 191,
+        "ratingStar": "4.8",
+        "shopName": "Fisgada Artigos de Pesca",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mszyvhmckgef7b",
+        "productLink": "https://shopee.com.br/product/1823117510/58217952210",
+        "offerLink": "https://s.shopee.com.br/2BHMGhNVuw"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "22694310117",
+      "name": "VARA REDFOX  100% MACIÇA 2 PARTES 8 a 17 lb (CARRETILHA OU MOLINETE ) (1,50 OU 1,65M OU 1,80M)",
+      "price": 75.0,
+      "original_price": 107.14,
+      "discount": 30.0,
+      "commission": 11.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820la-mt83ekzf7lkx80",
+      "link": "https://s.shopee.com.br/8fUq0dyljK",
+      "rating": "4.7",
+      "sales": 110,
+      "shop": "REDFOX PESCA",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22694310117,
+        "productName": "VARA REDFOX  100% MACIÇA 2 PARTES 8 a 17 lb (CARRETILHA OU MOLINETE ) (1,50 OU 1,65M OU 1,80M)",
+        "price": "75",
+        "priceDiscountRate": 30,
+        "commissionRate": "0.11",
+        "sales": 110,
+        "ratingStar": "4.7",
+        "shopName": "REDFOX PESCA",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mt83ekzf7lkx80",
+        "productLink": "https://shopee.com.br/product/594036051/22694310117",
+        "offerLink": "https://s.shopee.com.br/8fUq0dyljK"
       },
       "_last_price": null
     },
@@ -24326,8 +25288,8 @@
     {
       "id": "20799325352",
       "name": "Shampoo Clorexidina Sabonete Clorexidina ou Shampoo Antiparasitario 500mL world para Cães e Gatos",
-      "price": 10.99,
-      "original_price": 15.05,
+      "price": 9.99,
+      "original_price": 13.68,
       "discount": 27.0,
       "commission": 11.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwo-lxlkc48y5z0qbe",
@@ -24340,7 +25302,7 @@
       "_item": {
         "itemId": 20799325352,
         "productName": "Shampoo Clorexidina Sabonete Clorexidina ou Shampoo Antiparasitario 500mL world para Cães e Gatos",
-        "price": "10.99",
+        "price": "9.99",
         "priceDiscountRate": 27,
         "commissionRate": "0.11",
         "sales": 5883,
@@ -26325,6 +27287,64 @@
       "_last_price": null
     },
     {
+      "id": "58200980920",
+      "name": "Cafeteira Rosa Britânia 15 Xícaras 550W Inox BCF15",
+      "price": 99.9,
+      "original_price": 129.74,
+      "discount": 23.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhgryvngnkli92",
+      "link": "https://s.shopee.com.br/5frER3uCs8",
+      "rating": "4.9",
+      "sales": 1759,
+      "shop": "Britânia Oficial",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58200980920,
+        "productName": "Cafeteira Rosa Britânia 15 Xícaras 550W Inox BCF15",
+        "price": "99.9",
+        "priceDiscountRate": 23,
+        "commissionRate": "0.03",
+        "sales": 1759,
+        "ratingStar": "4.9",
+        "shopName": "Britânia Oficial",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhgryvngnkli92",
+        "productLink": "https://shopee.com.br/product/811879342/58200980920",
+        "offerLink": "https://s.shopee.com.br/5frER3uCs8"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58261884456",
+      "name": "Cafeteira Elétrica Cadence Single Up",
+      "price": 99.9,
+      "original_price": 129.74,
+      "discount": 23.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259z-mszk9xo9vthl4a",
+      "link": "https://s.shopee.com.br/5Auxq8w6t7",
+      "rating": "4.9",
+      "sales": 1799,
+      "shop": "Cadence Oficial",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58261884456,
+        "productName": "Cafeteira Elétrica Cadence Single Up",
+        "price": "99.9",
+        "priceDiscountRate": 23,
+        "commissionRate": "0.03",
+        "sales": 1799,
+        "ratingStar": "4.9",
+        "shopName": "Cadence Oficial",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259z-mszk9xo9vthl4a",
+        "productLink": "https://shopee.com.br/product/1608214292/58261884456",
+        "offerLink": "https://s.shopee.com.br/5Auxq8w6t7"
+      },
+      "_last_price": null
+    },
+    {
       "id": "23099169510",
       "name": "Kit Liquidificador 550W Turbo Power L-99-FB + Batedeira 400W Prática - B-44-B Mondial",
       "price": 239.9,
@@ -27485,6 +28505,35 @@
       "_last_price": null
     },
     {
+      "id": "51007468236",
+      "name": "Garrafa Térmica Café Berlim 1L Luxo Dourada Cabo de Madeira Cafeteira Chá Água Decorativo Mesa Posta",
+      "price": 59.99,
+      "original_price": 75.94,
+      "discount": 21.0,
+      "commission": 7.000000000000001,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8260t-mm21ntv48iko9c",
+      "link": "https://s.shopee.com.br/20xw4K8AJm",
+      "rating": "4.8",
+      "sales": 644,
+      "shop": "Roc & Rod Megashop",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 51007468236,
+        "productName": "Garrafa Térmica Café Berlim 1L Luxo Dourada Cabo de Madeira Cafeteira Chá Água Decorativo Mesa Posta",
+        "price": "59.99",
+        "priceDiscountRate": 21,
+        "commissionRate": "0.07",
+        "sales": 644,
+        "ratingStar": "4.8",
+        "shopName": "Roc & Rod Megashop",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260t-mm21ntv48iko9c",
+        "productLink": "https://shopee.com.br/product/1386797050/51007468236",
+        "offerLink": "https://s.shopee.com.br/20xw4K8AJm"
+      },
+      "_last_price": null
+    },
+    {
       "id": "22493344923",
       "name": "Necessaire Feminina Personalizada com Inicial Box com Alça Porta Maquiagem Bolsa Viagem",
       "price": 19.68,
@@ -28525,6 +29574,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-molm14xtl9fk0d",
         "productLink": "https://shopee.com.br/product/1359702491/58206605624",
         "offerLink": "https://s.shopee.com.br/8KrzbwkSYr"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "48664980451",
+      "name": "Vara Carretilha JP PRO 10-20lbs/12-25lbs - Jaú Pesca",
+      "price": 54.99,
+      "original_price": 67.89,
+      "discount": 19.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mr6oytywjdok61",
+      "link": "https://s.shopee.com.br/8AYZPj0fkB",
+      "rating": "4.8",
+      "sales": 95,
+      "shop": "JAUPESCA",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 48664980451,
+        "productName": "Vara Carretilha JP PRO 10-20lbs/12-25lbs - Jaú Pesca",
+        "price": "54.99",
+        "priceDiscountRate": 19,
+        "commissionRate": "0.03",
+        "sales": 95,
+        "ratingStar": "4.8",
+        "shopName": "JAUPESCA",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mr6oytywjdok61",
+        "productLink": "https://shopee.com.br/product/954428278/48664980451",
+        "offerLink": "https://s.shopee.com.br/8AYZPj0fkB"
       },
       "_last_price": null
     },
@@ -30062,6 +31140,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
         "productLink": "https://shopee.com.br/product/811034337/58204705757",
         "offerLink": "https://s.shopee.com.br/50bXdpVrfh"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "22794275350",
+      "name": "Adaptador Cápsulas Três Corações Para Dolce Gusto",
+      "price": 10.22,
+      "original_price": 12.02,
+      "discount": 15.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdz6bf1lrd3668",
+      "link": "https://s.shopee.com.br/5qAedMtZXB",
+      "rating": "4.7",
+      "sales": 1910,
+      "shop": "Ketau",
+      "category": "cafeteira",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22794275350,
+        "productName": "Adaptador Cápsulas Três Corações Para Dolce Gusto",
+        "price": "10.22",
+        "priceDiscountRate": 15,
+        "commissionRate": "0.03",
+        "sales": 1910,
+        "ratingStar": "4.7",
+        "shopName": "Ketau",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdz6bf1lrd3668",
+        "productLink": "https://shopee.com.br/product/893325189/22794275350",
+        "offerLink": "https://s.shopee.com.br/5qAedMtZXB"
       },
       "_last_price": null
     },
