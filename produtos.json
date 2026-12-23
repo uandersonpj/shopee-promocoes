@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T03:33:21.954982+00:00",
-  "total": 1050,
+  "updated_at": "2026-12-23T03:55:28.374555+00:00",
+  "total": 1054,
   "products": [
     {
       "id": "21099546181",
@@ -130,7 +130,7 @@
       "rating": "4.7",
       "sales": 8393,
       "shop": "Modvida Cosmeticos",
-      "category": "shampoo",
+      "category": "condicionador",
       "source": "shopee",
       "_item": {
         "itemId": 58218141043,
@@ -493,35 +493,6 @@
       }
     },
     {
-      "id": "55508691646",
-      "name": "Shampoo Tonalizante Escurecedor S/ Amônia 100% Natural Lindacolor",
-      "price": 14.98,
-      "original_price": 88.12,
-      "discount": 83.0,
-      "commission": 18.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mb-mv5jsoyyfy0wa9",
-      "link": "https://s.shopee.com.br/3B9yEzhOQl",
-      "rating": "4.6",
-      "sales": 2949,
-      "shop": "lindaleycosmeticos",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 55508691646,
-        "productName": "Shampoo Tonalizante Escurecedor S/ Amônia 100% Natural Lindacolor",
-        "price": "14.98",
-        "priceDiscountRate": 83,
-        "commissionRate": "0.18",
-        "sales": 2949,
-        "ratingStar": "4.6",
-        "shopName": "lindaleycosmeticos",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mv5jsoyyfy0wa9",
-        "productLink": "https://shopee.com.br/product/1467162087/55508691646",
-        "offerLink": "https://s.shopee.com.br/3B9yEzhOQl"
-      },
-      "_last_price": null
-    },
-    {
       "id": "21997150349",
       "name": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
       "price": 12.49,
@@ -586,7 +557,7 @@
       "discount": 81.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820m3-mmgdbanf22gw2b",
-      "link": "https://s.shopee.com.br/4fyhI7HxpI",
+      "link": "https://s.shopee.com.br/2VuHUpdZo0",
       "rating": "4.6",
       "sales": 2095,
       "shop": "VidaBem",
@@ -603,7 +574,7 @@
         "shopName": "VidaBem",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-mmgdbanf22gw2b",
         "productLink": "https://shopee.com.br/product/1647418767/58207521088",
-        "offerLink": "https://s.shopee.com.br/4fyhI7HxpI"
+        "offerLink": "https://s.shopee.com.br/2VuHUpdZo0"
       },
       "_last_price": null
     },
@@ -619,7 +590,7 @@
       "rating": "4.7",
       "sales": 5685,
       "shop": "Koryanna Professional",
-      "category": "shampoo",
+      "category": "condicionador",
       "source": "shopee",
       "_item": {
         "itemId": 22699874858,
@@ -633,6 +604,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mwq2grfuqghu6b",
         "productLink": "https://shopee.com.br/product/1909198824/22699874858",
         "offerLink": "https://s.shopee.com.br/9fNRywnn2x"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58218879571",
+      "name": "Kit Pesca Carretilha JOYFOX Vara + Molinete Baitcasting + Linha + Bolsa",
+      "price": 115.0,
+      "original_price": 605.26,
+      "discount": 81.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259g-mti3d8e2xqtgd1",
+      "link": "https://s.shopee.com.br/6AnZoj0GNS",
+      "rating": "4.9",
+      "sales": 70,
+      "shop": "JOYFOX Loja Oficial",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58218879571,
+        "productName": "Kit Pesca Carretilha JOYFOX Vara + Molinete Baitcasting + Linha + Bolsa",
+        "price": "115",
+        "priceDiscountRate": 81,
+        "commissionRate": "0.03",
+        "sales": 70,
+        "ratingStar": "4.9",
+        "shopName": "JOYFOX Loja Oficial",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259g-mti3d8e2xqtgd1",
+        "productLink": "https://shopee.com.br/product/1932427736/58218879571",
+        "offerLink": "https://s.shopee.com.br/6AnZoj0GNS"
       },
       "_last_price": null
     },
@@ -662,64 +662,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mubsbck78ttxc0",
         "productLink": "https://shopee.com.br/product/1489642227/55519277349",
         "offerLink": "https://s.shopee.com.br/AAJiaETS6n"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "23394267693",
-      "name": "Shampoo Escurecedor Cabelos Brancos Tonalizante Colored 300ml Efeito 100% Natural Super Resultado",
-      "price": 13.99,
-      "original_price": 69.95,
-      "discount": 80.0,
-      "commission": 18.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mmajzmcmll3a15",
-      "link": "https://s.shopee.com.br/LpmrmsBAw",
-      "rating": "4.6",
-      "sales": 6058,
-      "shop": "mentraxcosmeticos",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 23394267693,
-        "productName": "Shampoo Escurecedor Cabelos Brancos Tonalizante Colored 300ml Efeito 100% Natural Super Resultado",
-        "price": "13.99",
-        "priceDiscountRate": 80,
-        "commissionRate": "0.18",
-        "sales": 6058,
-        "ratingStar": "4.6",
-        "shopName": "mentraxcosmeticos",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mmajzmcmll3a15",
-        "productLink": "https://shopee.com.br/product/1553099932/23394267693",
-        "offerLink": "https://s.shopee.com.br/LpmrmsBAw"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "47509060943",
-      "name": "Shampoo Tonalizante Sem Amônia 300ml Cobre Brancos Hidrata e Dá Brilho Escurecedor Cabelos brancos",
-      "price": 13.98,
-      "original_price": 69.9,
-      "discount": 80.0,
-      "commission": 11.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mn6acnbp14w113",
-      "link": "https://s.shopee.com.br/4LLvd8cx46",
-      "rating": "4.7",
-      "sales": 3141,
-      "shop": "lindaleycosmeticos",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 47509060943,
-        "productName": "Shampoo Tonalizante Sem Amônia 300ml Cobre Brancos Hidrata e Dá Brilho Escurecedor Cabelos brancos",
-        "price": "13.98",
-        "priceDiscountRate": 80,
-        "commissionRate": "0.11",
-        "sales": 3141,
-        "ratingStar": "4.7",
-        "shopName": "lindaleycosmeticos",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mn6acnbp14w113",
-        "productLink": "https://shopee.com.br/product/1467162087/47509060943",
-        "offerLink": "https://s.shopee.com.br/4LLvd8cx46"
       },
       "_last_price": null
     },
@@ -932,7 +874,7 @@
       "discount": 77.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-maq97rewsscva5",
-      "link": "https://s.shopee.com.br/5Auxt2G3oR",
+      "link": "https://s.shopee.com.br/20y0tufTox",
       "rating": "4.9",
       "sales": 1332,
       "shop": "Top Vida America",
@@ -949,7 +891,7 @@
         "shopName": "Top Vida America",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-maq97rewsscva5",
         "productLink": "https://shopee.com.br/product/1283879487/19498208842",
-        "offerLink": "https://s.shopee.com.br/5Auxt2G3oR"
+        "offerLink": "https://s.shopee.com.br/20y0tufTox"
       },
       "_last_price": null
     },
@@ -1095,7 +1037,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aa-mg53ylukwwejfc",
         "productLink": "https://shopee.com.br/product/1488233882/29293277544",
         "offerLink": "https://s.shopee.com.br/4LLvdWKwHj"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "43683691432",
@@ -1180,6 +1123,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-meegorbhdgxu80",
         "productLink": "https://shopee.com.br/product/532546866/42068096428",
         "offerLink": "https://s.shopee.com.br/60U9drHsbZ"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23218022612",
+      "name": "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB",
+      "price": 24.49,
+      "original_price": 102.04,
+      "discount": 76.0,
+      "commission": 10.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lihnnsnqd8dscc",
+      "link": "https://s.shopee.com.br/3LTOSyn934",
+      "rating": "4.6",
+      "sales": 3389,
+      "shop": "ZSZ_Official Store",
+      "category": "liquidificador",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23218022612,
+        "productName": "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB",
+        "price": "24.49",
+        "priceDiscountRate": 76,
+        "commissionRate": "0.1",
+        "sales": 3389,
+        "ratingStar": "4.6",
+        "shopName": "ZSZ_Official Store",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7qukw-lihnnsnqd8dscc",
+        "productLink": "https://shopee.com.br/product/291174073/23218022612",
+        "offerLink": "https://s.shopee.com.br/3LTOSyn934"
       },
       "_last_price": null
     },
@@ -1423,7 +1395,7 @@
       "discount": 74.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcw6gui5vk1e01",
-      "link": "https://s.shopee.com.br/AKd8ncwwxl",
+      "link": "https://s.shopee.com.br/7pvnp2g0ai",
       "rating": "4.8",
       "sales": 657,
       "shop": "yiyiyi",
@@ -1440,7 +1412,7 @@
         "shopName": "yiyiyi",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcw6gui5vk1e01",
         "productLink": "https://shopee.com.br/product/883941882/22498781114",
-        "offerLink": "https://s.shopee.com.br/AKd8ncwwxl"
+        "offerLink": "https://s.shopee.com.br/7pvnp2g0ai"
       },
       "_last_price": null
     },
@@ -1557,35 +1529,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259z-mtr7k3mxi96w4b",
         "productLink": "https://shopee.com.br/product/666400036/47018656419",
         "offerLink": "https://s.shopee.com.br/5VXt2wJmcW"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "23218022612",
-      "name": "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB",
-      "price": 26.49,
-      "original_price": 101.88,
-      "discount": 74.0,
-      "commission": 10.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lihnnsnqd8dscc",
-      "link": "https://s.shopee.com.br/3LTOSyn934",
-      "rating": "4.6",
-      "sales": 3389,
-      "shop": "ZSZ_Official Store",
-      "category": "liquidificador",
-      "source": "shopee",
-      "_item": {
-        "itemId": 23218022612,
-        "productName": "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB",
-        "price": "26.49",
-        "priceDiscountRate": 74,
-        "commissionRate": "0.1",
-        "sales": 3389,
-        "ratingStar": "4.6",
-        "shopName": "ZSZ_Official Store",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7qukw-lihnnsnqd8dscc",
-        "productLink": "https://shopee.com.br/product/291174073/23218022612",
-        "offerLink": "https://s.shopee.com.br/3LTOSyn934"
       },
       "_last_price": null
     },
@@ -2049,7 +1992,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262a-mlx5pxmaeio4eb",
         "productLink": "https://shopee.com.br/product/235321669/52557307480",
         "offerLink": "https://s.shopee.com.br/2VuHTEQlrU"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "22993575936",
@@ -2192,6 +2136,64 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-ms4ydyx58xdy23",
         "productLink": "https://shopee.com.br/product/1734810849/58208872077",
         "offerLink": "https://s.shopee.com.br/2VuHTBx7mE"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "48818102587",
+      "name": "Gabinete SSD De Protocolo Duplo M . 2 NVMe NGFF SATA Type C Caixa De Disco Rígido Externo De Alta Velocidade 10 Gbps Por",
+      "price": 20.88,
+      "original_price": 69.6,
+      "discount": 70.0,
+      "commission": 7.000000000000001,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8258t-mtc4pm45ngg4ac",
+      "link": "https://s.shopee.com.br/80FE2qUCoP",
+      "rating": "4.7",
+      "sales": 87,
+      "shop": "COCOPARK",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 48818102587,
+        "productName": "Gabinete SSD De Protocolo Duplo M . 2 NVMe NGFF SATA Type C Caixa De Disco Rígido Externo De Alta Velocidade 10 Gbps Por",
+        "price": "20.88",
+        "priceDiscountRate": 70,
+        "commissionRate": "0.07",
+        "sales": 87,
+        "ratingStar": "4.7",
+        "shopName": "COCOPARK",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258t-mtc4pm45ngg4ac",
+        "productLink": "https://shopee.com.br/product/1291191443/48818102587",
+        "offerLink": "https://s.shopee.com.br/80FE2qUCoP"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "45968107630",
+      "name": "M . 2 Protocolo Duplo NVMe NGFF SATA SSD Gabinete Type C Unidade De Estado Sólido Externa Caso Adaptador M2 Portátil Cai",
+      "price": 22.19,
+      "original_price": 73.97,
+      "discount": 70.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825bd-mtc4dj7s4vexb2",
+      "link": "https://s.shopee.com.br/BWMiRy1iB",
+      "rating": "4.8",
+      "sales": 24,
+      "shop": "wlkgyl.br",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 45968107630,
+        "productName": "M . 2 Protocolo Duplo NVMe NGFF SATA SSD Gabinete Type C Unidade De Estado Sólido Externa Caso Adaptador M2 Portátil Cai",
+        "price": "22.19",
+        "priceDiscountRate": 70,
+        "commissionRate": "0.03",
+        "sales": 24,
+        "ratingStar": "4.8",
+        "shopName": "wlkgyl.br",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825bd-mtc4dj7s4vexb2",
+        "productLink": "https://shopee.com.br/product/1395968197/45968107630",
+        "offerLink": "https://s.shopee.com.br/BWMiRy1iB"
       },
       "_last_price": null
     },
@@ -2428,6 +2430,35 @@
       "_last_price": null
     },
     {
+      "id": "58268559860",
+      "name": "Vara de Pesca 1,80m Carbono Leve e Resistente Para Carretilha 2 Partes 20-50lb JOYFOX",
+      "price": 59.0,
+      "original_price": 196.67,
+      "discount": 70.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mtdinsxoh91e6d",
+      "link": "https://s.shopee.com.br/7Ag70YwSLQ",
+      "rating": "4.9",
+      "sales": 43,
+      "shop": "JOYFOX FIT ",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58268559860,
+        "productName": "Vara de Pesca 1,80m Carbono Leve e Resistente Para Carretilha 2 Partes 20-50lb JOYFOX",
+        "price": "59",
+        "priceDiscountRate": 70,
+        "commissionRate": "0.03",
+        "sales": 43,
+        "ratingStar": "4.9",
+        "shopName": "JOYFOX FIT ",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mtdinsxoh91e6d",
+        "productLink": "https://shopee.com.br/product/1702440321/58268559860",
+        "offerLink": "https://s.shopee.com.br/7Ag70YwSLQ"
+      },
+      "_last_price": null
+    },
+    {
       "id": "58217124419",
       "name": "Kit 136 Iscas Artificiais para Pesca - Estojo Completo com Iscas para Tucunaré, Truta, Robalo e Black Bass - Anzol Refor",
       "price": 29.99,
@@ -2540,6 +2571,64 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262c-mjdfru8xdds140",
         "productLink": "https://shopee.com.br/product/919532827/22594793578",
         "offerLink": "https://s.shopee.com.br/8VBUbB54p8"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "54261362044",
+      "name": "Dissipador SSD M.2 2280 NVMe Delta-CN510 ARGB 5V 3 Pinos Aura Sync",
+      "price": 40.99,
+      "original_price": 132.23,
+      "discount": 69.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mou0986n2qyt11",
+      "link": "https://s.shopee.com.br/7Ag73JXNV8",
+      "rating": "4.9",
+      "sales": 361,
+      "shop": "Belin Life ",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 54261362044,
+        "productName": "Dissipador SSD M.2 2280 NVMe Delta-CN510 ARGB 5V 3 Pinos Aura Sync",
+        "price": "40.99",
+        "priceDiscountRate": 69,
+        "commissionRate": "0.03",
+        "sales": 361,
+        "ratingStar": "4.9",
+        "shopName": "Belin Life ",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mou0986n2qyt11",
+        "productLink": "https://shopee.com.br/product/1232299933/54261362044",
+        "offerLink": "https://s.shopee.com.br/7Ag73JXNV8"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23199472544",
+      "name": "Dissipador para SSD M.2 2280 NVMe Gamer RGB Delta-CN510 5V Aura Sync",
+      "price": 41.88,
+      "original_price": 135.1,
+      "discount": 69.0,
+      "commission": 11.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-823rc-motzoux469zge5",
+      "link": "https://s.shopee.com.br/9fNS1uNrQt",
+      "rating": "5",
+      "sales": 12,
+      "shop": "Banana.Store_",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23199472544,
+        "productName": "Dissipador para SSD M.2 2280 NVMe Gamer RGB Delta-CN510 5V Aura Sync",
+        "price": "41.88",
+        "priceDiscountRate": 69,
+        "commissionRate": "0.11",
+        "sales": 12,
+        "ratingStar": "5",
+        "shopName": "Banana.Store_",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823rc-motzoux469zge5",
+        "productLink": "https://shopee.com.br/product/1397809275/23199472544",
+        "offerLink": "https://s.shopee.com.br/9fNS1uNrQt"
       },
       "_last_price": null
     },
@@ -3160,7 +3249,7 @@
       "discount": 67.0,
       "commission": 5.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820l4-moe79ldiw16r9c",
-      "link": "https://s.shopee.com.br/8VBPrA3N2k",
+      "link": "https://s.shopee.com.br/5VXt4LS9iI",
       "rating": "4.8",
       "sales": 3571,
       "shop": "CARPEI ACESSORIO LTDA",
@@ -3177,7 +3266,7 @@
         "shopName": "CARPEI ACESSORIO LTDA",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-moe79ldiw16r9c",
         "productLink": "https://shopee.com.br/product/1177319319/23598083863",
-        "offerLink": "https://s.shopee.com.br/8VBPrA3N2k"
+        "offerLink": "https://s.shopee.com.br/5VXt4LS9iI"
       },
       "_last_price": null
     },
@@ -3189,7 +3278,7 @@
       "discount": 67.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-7rblp-lmkqj16uwzfd84",
-      "link": "https://s.shopee.com.br/70Mc4P955b",
+      "link": "https://s.shopee.com.br/9KkbdODYwB",
       "rating": "4.9",
       "sales": 2659,
       "shop": "UTIL DEMAIS",
@@ -3206,36 +3295,7 @@
         "shopName": "UTIL DEMAIS",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblp-lmkqj16uwzfd84",
         "productLink": "https://shopee.com.br/product/1034291231/23891732730",
-        "offerLink": "https://s.shopee.com.br/70Mc4P955b"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "18856357121",
-      "name": "Kit 2 Prateleiras Suporte Com Alto Adesivos Para Parede Banheiro Cozinha lavanderia Shampoo",
-      "price": 19.98,
-      "original_price": 60.55,
-      "discount": 67.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4et0gt4mdklca",
-      "link": "https://s.shopee.com.br/2LarFSkZ7W",
-      "rating": "4.8",
-      "sales": 2891,
-      "shop": "bo.store",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 18856357121,
-        "productName": "Kit 2 Prateleiras Suporte Com Alto Adesivos Para Parede Banheiro Cozinha lavanderia Shampoo",
-        "price": "19.98",
-        "priceDiscountRate": 67,
-        "commissionRate": "0.03",
-        "sales": 2891,
-        "ratingStar": "4.8",
-        "shopName": "bo.store",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4et0gt4mdklca",
-        "productLink": "https://shopee.com.br/product/406098813/18856357121",
-        "offerLink": "https://s.shopee.com.br/2LarFSkZ7W"
+        "offerLink": "https://s.shopee.com.br/9KkbdODYwB"
       },
       "_last_price": null
     },
@@ -3617,35 +3677,6 @@
       "_last_price": null
     },
     {
-      "id": "22994820028",
-      "name": "Suporte Organizador de Parede Adesivo Alta Resistência para Shampoo Banheiro e Cozinha",
-      "price": 11.98,
-      "original_price": 35.24,
-      "discount": 66.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mju1knjp0ykh49",
-      "link": "https://s.shopee.com.br/3g6EpufUPu",
-      "rating": "4.8",
-      "sales": 3496,
-      "shop": "hogarutilidades",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 22994820028,
-        "productName": "Suporte Organizador de Parede Adesivo Alta Resistência para Shampoo Banheiro e Cozinha",
-        "price": "11.98",
-        "priceDiscountRate": 66,
-        "commissionRate": "0.03",
-        "sales": 3496,
-        "ratingStar": "4.8",
-        "shopName": "hogarutilidades",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mju1knjp0ykh49",
-        "productLink": "https://shopee.com.br/product/1553175352/22994820028",
-        "offerLink": "https://s.shopee.com.br/3g6EpufUPu"
-      },
-      "_last_price": null
-    },
-    {
       "id": "54311772339",
       "name": "2D Plana Acrílico Muscular Fitness Menina Chaveiro Forte Levantamento Haltere Saco Charme Esportes Musculação Acessório",
       "price": 12.0,
@@ -3787,6 +3818,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyk-mch7z6c4ouee89",
         "productLink": "https://shopee.com.br/product/1489659102/42806494664",
         "offerLink": "https://s.shopee.com.br/9fNS0g1Q7q"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "43156498472",
+      "name": "Carretilha Moinho de Pesca HE 1000-7000 Metal EVA 10kg Máximo Água Salada Oceano Carretel Metálico",
+      "price": 26.97,
+      "original_price": 79.32,
+      "discount": 66.0,
+      "commission": 9.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7ra2c-mbjbdak57b6edb",
+      "link": "https://s.shopee.com.br/9ARBOEoqHk",
+      "rating": "4.7",
+      "sales": 201,
+      "shop": "Luxo Acessível Shop",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 43156498472,
+        "productName": "Carretilha Moinho de Pesca HE 1000-7000 Metal EVA 10kg Máximo Água Salada Oceano Carretel Metálico",
+        "price": "26.97",
+        "priceDiscountRate": 66,
+        "commissionRate": "0.09",
+        "sales": 201,
+        "ratingStar": "4.7",
+        "shopName": "Luxo Acessível Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra2c-mbjbdak57b6edb",
+        "productLink": "https://shopee.com.br/product/1259156762/43156498472",
+        "offerLink": "https://s.shopee.com.br/9ARBOEoqHk"
       },
       "_last_price": null
     },
@@ -4081,6 +4141,35 @@
       "_last_price": null
     },
     {
+      "id": "29789318659",
+      "name": "100kg Max Metal Carretilha De Pesca Com 5.2 : 1 HK1000-7000 Alta 10kg Max Molinete De Pesca Molinete Sports Pitching Pes",
+      "price": 21.89,
+      "original_price": 62.54,
+      "discount": 65.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mcsy0v96251c40",
+      "link": "https://s.shopee.com.br/70MgoFx5gP",
+      "rating": "4.8",
+      "sales": 402,
+      "shop": "YJ Fishing Tackle Shop",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 29789318659,
+        "productName": "100kg Max Metal Carretilha De Pesca Com 5.2 : 1 HK1000-7000 Alta 10kg Max Molinete De Pesca Molinete Sports Pitching Pes",
+        "price": "21.89",
+        "priceDiscountRate": 65,
+        "commissionRate": "0.03",
+        "sales": 402,
+        "ratingStar": "4.8",
+        "shopName": "YJ Fishing Tackle Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mcsy0v96251c40",
+        "productLink": "https://shopee.com.br/product/1550289846/29789318659",
+        "offerLink": "https://s.shopee.com.br/70MgoFx5gP"
+      },
+      "_last_price": null
+    },
+    {
       "id": "17570976729",
       "name": "Iscas De Pesca Artificiais Com Superfície Popper De 9,5cm/12g",
       "price": 5.6,
@@ -4110,64 +4199,6 @@
       "_last_price": null
     },
     {
-      "id": "19397504534",
-      "name": "Kit 2 Maleta Caixa de Ferramentas Plástica Grande Completa Organizadora Resistente Eletricista Pesca",
-      "price": 21.9,
-      "original_price": 62.57,
-      "discount": 65.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpeqenr9v2ol5b",
-      "link": "https://s.shopee.com.br/Lpms5gW7S",
-      "rating": "4.7",
-      "sales": 414,
-      "shop": "MvM Lojas",
-      "category": "caixa de pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 19397504534,
-        "productName": "Kit 2 Maleta Caixa de Ferramentas Plástica Grande Completa Organizadora Resistente Eletricista Pesca",
-        "price": "21.9",
-        "priceDiscountRate": 65,
-        "commissionRate": "0.03",
-        "sales": 414,
-        "ratingStar": "4.7",
-        "shopName": "MvM Lojas",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpeqenr9v2ol5b",
-        "productLink": "https://shopee.com.br/product/392271277/19397504534",
-        "offerLink": "https://s.shopee.com.br/Lpms5gW7S"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "22691886601",
-      "name": "Maleta Caixa de Ferramentas Plástica Grande Completa Alta Organizadora Resistente Eletricistas Pesca Durável",
-      "price": 22.9,
-      "original_price": 65.43,
-      "discount": 65.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljm6gl8zhmw6e8",
-      "link": "https://s.shopee.com.br/2gDheNXdO8",
-      "rating": "4.8",
-      "sales": 337,
-      "shop": "MvM Lojas",
-      "category": "caixa de pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 22691886601,
-        "productName": "Maleta Caixa de Ferramentas Plástica Grande Completa Alta Organizadora Resistente Eletricistas Pesca Durável",
-        "price": "22.9",
-        "priceDiscountRate": 65,
-        "commissionRate": "0.03",
-        "sales": 337,
-        "ratingStar": "4.8",
-        "shopName": "MvM Lojas",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljm6gl8zhmw6e8",
-        "productLink": "https://shopee.com.br/product/392271277/22691886601",
-        "offerLink": "https://s.shopee.com.br/2gDheNXdO8"
-      },
-      "_last_price": null
-    },
-    {
       "id": "58219906551",
       "name": "Decoração Rede de Pesca Conchas Aniversário Mar Rede Decorativa Rústica 1m*2m",
       "price": 32.49,
@@ -4193,6 +4224,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258d-mu04umrnr76214",
         "productLink": "https://shopee.com.br/product/1885387446/58219906551",
         "offerLink": "https://s.shopee.com.br/A00INtZdgL"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58216558488",
+      "name": "Dissipador de Calor de COBRE Para SSD NVME 2280 e Vídeo Game com Thermal Pad para SOBREAQUECIMENTO",
+      "price": 17.9,
+      "original_price": 49.72,
+      "discount": 64.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820md-ms3gjadagw0637",
+      "link": "https://s.shopee.com.br/1BOtuHuDgH",
+      "rating": "5",
+      "sales": 41,
+      "shop": "yukshopbr",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58216558488,
+        "productName": "Dissipador de Calor de COBRE Para SSD NVME 2280 e Vídeo Game com Thermal Pad para SOBREAQUECIMENTO",
+        "price": "17.9",
+        "priceDiscountRate": 64,
+        "commissionRate": "0.03",
+        "sales": 41,
+        "ratingStar": "5",
+        "shopName": "yukshopbr",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-ms3gjadagw0637",
+        "productLink": "https://shopee.com.br/product/388491501/58216558488",
+        "offerLink": "https://s.shopee.com.br/1BOtuHuDgH"
       },
       "_last_price": null
     },
@@ -4787,7 +4847,7 @@
       "rating": "4.9",
       "sales": 7397,
       "shop": "Evas ",
-      "category": "shampoo",
+      "category": "condicionador",
       "source": "shopee",
       "_item": {
         "itemId": 21499499348,
@@ -4888,35 +4948,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-muf11hlp6c5eb6",
         "productLink": "https://shopee.com.br/product/427457955/40584981252",
         "offerLink": "https://s.shopee.com.br/30qY4LthRc"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "47855423393",
-      "name": "Tênis Feminino Esportivo  Lançamento Caminha Academia Corrida Trabalho Dia a dia",
-      "price": 36.9,
-      "original_price": 99.73,
-      "discount": 63.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzjnsk0uhhf61",
-      "link": "https://s.shopee.com.br/60U9dtqCXl",
-      "rating": "4.7",
-      "sales": 328,
-      "shop": "ESSER CALÇADOS",
-      "category": "tenis feminino",
-      "source": "shopee",
-      "_item": {
-        "itemId": 47855423393,
-        "productName": "Tênis Feminino Esportivo  Lançamento Caminha Academia Corrida Trabalho Dia a dia",
-        "price": "36.9",
-        "priceDiscountRate": 63,
-        "commissionRate": "0.03",
-        "sales": 328,
-        "ratingStar": "4.7",
-        "shopName": "ESSER CALÇADOS",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzjnsk0uhhf61",
-        "productLink": "https://shopee.com.br/product/464824627/47855423393",
-        "offerLink": "https://s.shopee.com.br/60U9dtqCXl"
       },
       "_last_price": null
     },
@@ -5644,6 +5675,35 @@
       "_last_price": null
     },
     {
+      "id": "58216643949",
+      "name": "HANVIK Carretilha de Pesca 240Kg com Relação de Engrenagem 7.2:1",
+      "price": 45.99,
+      "original_price": 117.92,
+      "discount": 61.0,
+      "commission": 7.000000000000001,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82586-ms503v52p2pwda",
+      "link": "https://s.shopee.com.br/8Ks4Ohs0yX",
+      "rating": "4.7",
+      "sales": 23,
+      "shop": "Bebeseg",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58216643949,
+        "productName": "HANVIK Carretilha de Pesca 240Kg com Relação de Engrenagem 7.2:1",
+        "price": "45.99",
+        "priceDiscountRate": 61,
+        "commissionRate": "0.07",
+        "sales": 23,
+        "ratingStar": "4.7",
+        "shopName": "Bebeseg",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82586-ms503v52p2pwda",
+        "productLink": "https://shopee.com.br/product/1871034381/58216643949",
+        "offerLink": "https://s.shopee.com.br/8Ks4Ohs0yX"
+      },
+      "_last_price": null
+    },
+    {
       "id": "58203113742",
       "name": "Rede De Pesca Gaiola De Camarão Dobrável Nylon Automático Guarda-chuva Forma Armadilha com 6/10/16 entradas",
       "price": 21.9,
@@ -5698,6 +5758,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbofl4hbm2ef45",
         "productLink": "https://shopee.com.br/product/1331886707/23898664618",
         "offerLink": "https://s.shopee.com.br/2LarGsxl7D"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23998935659",
+      "name": "Dissipador de Calor SSD M.2 NVMe 2280 com Thermal Pad",
+      "price": 17.99,
+      "original_price": 44.97,
+      "discount": 60.0,
+      "commission": 9.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mvq78h9ycd8id5",
+      "link": "https://s.shopee.com.br/AUwZ1RKgjy",
+      "rating": "5",
+      "sales": 70,
+      "shop": "LexRocks Infinity",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23998935659,
+        "productName": "Dissipador de Calor SSD M.2 NVMe 2280 com Thermal Pad",
+        "price": "17.99",
+        "priceDiscountRate": 60,
+        "commissionRate": "0.09",
+        "sales": 70,
+        "ratingStar": "5",
+        "shopName": "LexRocks Infinity",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mvq78h9ycd8id5",
+        "productLink": "https://shopee.com.br/product/1145739576/23998935659",
+        "offerLink": "https://s.shopee.com.br/AUwZ1RKgjy"
       },
       "_last_price": null
     },
@@ -5854,7 +5943,7 @@
       "discount": 60.0,
       "commission": 9.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwn-lyguv6wkcd2k8f",
-      "link": "https://s.shopee.com.br/7fcIrd6Xjf",
+      "link": "https://s.shopee.com.br/A00IQcB1aF",
       "rating": "4.6",
       "sales": 3514,
       "shop": "ZSZ_SHOP",
@@ -5871,7 +5960,7 @@
         "shopName": "ZSZ_SHOP",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdwn-lyguv6wkcd2k8f",
         "productLink": "https://shopee.com.br/product/987393610/22693205281",
-        "offerLink": "https://s.shopee.com.br/7fcIrd6Xjf"
+        "offerLink": "https://s.shopee.com.br/A00IQcB1aF"
       },
       "_last_price": null
     },
@@ -6393,35 +6482,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mwf78cngkav76d",
         "productLink": "https://shopee.com.br/product/1842551792/58263021202",
         "offerLink": "https://s.shopee.com.br/6L702JgeLU"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "23498554140",
-      "name": "Kit De 2/3/4/5 Suportes Porta Shampoo Organizador De Metal Para Banheiro Cozinha Prateleira Com Adesivos",
-      "price": 14.27,
-      "original_price": 34.8,
-      "discount": 59.0,
-      "commission": 4.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825zp-mk8gfy21tssg7b",
-      "link": "https://s.shopee.com.br/4VfLpRcJj9",
-      "rating": "4.8",
-      "sales": 3627,
-      "shop": "Zhua Shop",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 23498554140,
-        "productName": "Kit De 2/3/4/5 Suportes Porta Shampoo Organizador De Metal Para Banheiro Cozinha Prateleira Com Adesivos",
-        "price": "14.27",
-        "priceDiscountRate": 59,
-        "commissionRate": "0.04",
-        "sales": 3627,
-        "ratingStar": "4.8",
-        "shopName": "Zhua Shop",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zp-mk8gfy21tssg7b",
-        "productLink": "https://shopee.com.br/product/1547416433/23498554140",
-        "offerLink": "https://s.shopee.com.br/4VfLpRcJj9"
       },
       "_last_price": null
     },
@@ -7796,7 +7856,7 @@
       "discount": 56.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8257y-msxuxj6gc5q903",
-      "link": "https://s.shopee.com.br/6VQLTUAz6Y",
+      "link": "https://s.shopee.com.br/8poL2TFSx8",
       "rating": "4.8",
       "sales": 4354,
       "shop": "Marca Linda",
@@ -7813,7 +7873,7 @@
         "shopName": "Marca Linda",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257y-msxuxj6gc5q903",
         "productLink": "https://shopee.com.br/product/1809651102/58217860510",
-        "offerLink": "https://s.shopee.com.br/6VQLTUAz6Y"
+        "offerLink": "https://s.shopee.com.br/8poL2TFSx8"
       },
       "_last_price": null
     },
@@ -7825,7 +7885,7 @@
       "discount": 56.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-824i4-mfa77ftqwufi2f",
-      "link": "https://s.shopee.com.br/5frETxE9nT",
+      "link": "https://s.shopee.com.br/80FE2wIde3",
       "rating": "4.7",
       "sales": 3494,
       "shop": "Good Vibes Moment Variedade Mochila",
@@ -7842,7 +7902,7 @@
         "shopName": "Good Vibes Moment Variedade Mochila",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824i4-mfa77ftqwufi2f",
         "productLink": "https://shopee.com.br/product/392260640/23198947232",
-        "offerLink": "https://s.shopee.com.br/5frETxE9nT"
+        "offerLink": "https://s.shopee.com.br/80FE2wIde3"
       },
       "_last_price": null
     },
@@ -7992,6 +8052,35 @@
       "_last_price": null
     },
     {
+      "id": "22797770364",
+      "name": "Vara de Pesca Telescópica 1,8-3,6m, Suave e Durável, Cabo Antiderrapante, Praia, Mar, Rio e Lago, Molinete",
+      "price": 31.9,
+      "original_price": 72.5,
+      "discount": 56.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvyfm8j10bnk8c",
+      "link": "https://s.shopee.com.br/7pvnnmtuzc",
+      "rating": "4.9",
+      "sales": 76,
+      "shop": "warm11.br",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22797770364,
+        "productName": "Vara de Pesca Telescópica 1,8-3,6m, Suave e Durável, Cabo Antiderrapante, Praia, Mar, Rio e Lago, Molinete",
+        "price": "31.9",
+        "priceDiscountRate": 56,
+        "commissionRate": "0.03",
+        "sales": 76,
+        "ratingStar": "4.9",
+        "shopName": "warm11.br",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvyfm8j10bnk8c",
+        "productLink": "https://shopee.com.br/product/1171921876/22797770364",
+        "offerLink": "https://s.shopee.com.br/7pvnnmtuzc"
+      },
+      "_last_price": null
+    },
+    {
       "id": "19894088143",
       "name": "1PC Vib Lure 6 Cores Iscas De Pesca Em Metal Rotativo 3D Olhos Crankbait Sequin Isca Dura Biônica Afundando Giratório Com Anzol Triplo",
       "price": 6.79,
@@ -8057,7 +8146,7 @@
       "discount": 56.0,
       "commission": 11.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820li-ms4ypnsd8q9yad",
-      "link": "https://s.shopee.com.br/115TfJdylW",
+      "link": "https://s.shopee.com.br/7VIxQoc7Wa",
       "rating": "4.9",
       "sales": 402,
       "shop": "MagiLeaf Wild",
@@ -8074,7 +8163,7 @@
         "shopName": "MagiLeaf Wild",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-ms4ypnsd8q9yad",
         "productLink": "https://shopee.com.br/product/1600162028/58258714531",
-        "offerLink": "https://s.shopee.com.br/115TfJdylW"
+        "offerLink": "https://s.shopee.com.br/7VIxQoc7Wa"
       },
       "_last_price": null
     },
@@ -8195,35 +8284,6 @@
       "_last_price": null
     },
     {
-      "id": "20299321793",
-      "name": "1/2/3 Suporte De Shampoo Preto Organizador Alta qualidade Prateleira De Banheiro Sem Furo Premium-Space Alumínio ES",
-      "price": 15.8,
-      "original_price": 35.11,
-      "discount": 55.0,
-      "commission": 13.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mrxudl0bhlvoe7",
-      "link": "https://s.shopee.com.br/2gDhe4jIRc",
-      "rating": "4.8",
-      "sales": 5551,
-      "shop": "ES Official Shop",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 20299321793,
-        "productName": "1/2/3 Suporte De Shampoo Preto Organizador Alta qualidade Prateleira De Banheiro Sem Furo Premium-Space Alumínio ES",
-        "price": "15.8",
-        "priceDiscountRate": 55,
-        "commissionRate": "0.13",
-        "sales": 5551,
-        "ratingStar": "4.8",
-        "shopName": "ES Official Shop",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mrxudl0bhlvoe7",
-        "productLink": "https://shopee.com.br/product/988030305/20299321793",
-        "offerLink": "https://s.shopee.com.br/2gDhe4jIRc"
-      },
-      "_last_price": null
-    },
-    {
       "id": "22499197888",
       "name": "KIT CAPILAR MIX DE SILICONE SOUL 3 itens - SHAMPOO TURBO - CONDICIONADOR TURBO E MÁSCARA CAPILAR",
       "price": 26.96,
@@ -8235,7 +8295,7 @@
       "rating": "4.8",
       "sales": 2946,
       "shop": "TOCCHIOCOSMETICOS",
-      "category": "shampoo",
+      "category": "condicionador",
       "source": "shopee",
       "_item": {
         "itemId": 22499197888,
@@ -8409,7 +8469,7 @@
       "rating": "4.8",
       "sales": 81,
       "shop": "GYO COMERCIO LTDA",
-      "category": "linha de pesca",
+      "category": "carretilha pesca",
       "source": "shopee",
       "_item": {
         "itemId": 20797619594,
@@ -8481,6 +8541,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mpyjwlq73pqa16",
         "productLink": "https://shopee.com.br/product/940287081/58263298680",
         "offerLink": "https://s.shopee.com.br/3Vmodyspdt"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58261918789",
+      "name": "Dissipador de Calor Para SSD NVME e Vídeo Game com Thermal Pad",
+      "price": 17.99,
+      "original_price": 39.11,
+      "discount": 54.0,
+      "commission": 9.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mwbqavjv9pfk12",
+      "link": "https://s.shopee.com.br/9KkbdIP86n",
+      "rating": "4.9",
+      "sales": 20,
+      "shop": "LexRocks Infinity",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58261918789,
+        "productName": "Dissipador de Calor Para SSD NVME e Vídeo Game com Thermal Pad",
+        "price": "17.99",
+        "priceDiscountRate": 54,
+        "commissionRate": "0.09",
+        "sales": 20,
+        "ratingStar": "4.9",
+        "shopName": "LexRocks Infinity",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mwbqavjv9pfk12",
+        "productLink": "https://shopee.com.br/product/1145739576/58261918789",
+        "offerLink": "https://s.shopee.com.br/9KkbdIP86n"
       },
       "_last_price": null
     },
@@ -8659,35 +8748,6 @@
       "_last_price": null
     },
     {
-      "id": "58210202967",
-      "name": "Kit 2 Prateleiras de Canto Sem Furo Porta Shampoo E Sabonete Banheiro Adesivo Reforçado",
-      "price": 19.69,
-      "original_price": 42.8,
-      "discount": 54.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mnwxkg9plt6qf0",
-      "link": "https://s.shopee.com.br/qm3ShqHA5",
-      "rating": "4.9",
-      "sales": 6373,
-      "shop": "BOMM FAMILIA",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 58210202967,
-        "productName": "Kit 2 Prateleiras de Canto Sem Furo Porta Shampoo E Sabonete Banheiro Adesivo Reforçado",
-        "price": "19.69",
-        "priceDiscountRate": 54,
-        "commissionRate": "0.03",
-        "sales": 6373,
-        "ratingStar": "4.9",
-        "shopName": "BOMM FAMILIA",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-mnwxkg9plt6qf0",
-        "productLink": "https://shopee.com.br/product/979724994/58210202967",
-        "offerLink": "https://s.shopee.com.br/qm3ShqHA5"
-      },
-      "_last_price": null
-    },
-    {
       "id": "58206612939",
       "name": "Kit 2 Body Splash Ameixa Negra, Maracujá, ou Uva Merlot Cereja 200ml BELKIT Alta Projeção e Fixação",
       "price": 36.9,
@@ -8782,7 +8842,7 @@
       "discount": 54.0,
       "commission": 10.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mm043a3rnif8e7",
-      "link": "https://s.shopee.com.br/60U9dpnLem",
+      "link": "https://s.shopee.com.br/9ARBPf65iE",
       "rating": "4.9",
       "sales": 990,
       "shop": "SOVA.br",
@@ -8799,7 +8859,7 @@
         "shopName": "SOVA.br",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-mm043a3rnif8e7",
         "productLink": "https://shopee.com.br/product/1754107366/58207201783",
-        "offerLink": "https://s.shopee.com.br/60U9dpnLem"
+        "offerLink": "https://s.shopee.com.br/9ARBPf65iE"
       },
       "_last_price": null
     },
@@ -8887,6 +8947,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mpnppwqseqypd8",
         "productLink": "https://shopee.com.br/product/1556592577/52607420187",
         "offerLink": "https://s.shopee.com.br/3qPf3tlF29"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "47855423393",
+      "name": "Tênis Feminino Esportivo  Lançamento Caminha Academia Corrida Trabalho Dia a dia",
+      "price": 45.9,
+      "original_price": 99.78,
+      "discount": 54.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzjnsk0uhhf61",
+      "link": "https://s.shopee.com.br/60U9dtqCXl",
+      "rating": "4.7",
+      "sales": 328,
+      "shop": "ESSER CALÇADOS",
+      "category": "tenis feminino",
+      "source": "shopee",
+      "_item": {
+        "itemId": 47855423393,
+        "productName": "Tênis Feminino Esportivo  Lançamento Caminha Academia Corrida Trabalho Dia a dia",
+        "price": "45.9",
+        "priceDiscountRate": 54,
+        "commissionRate": "0.03",
+        "sales": 328,
+        "ratingStar": "4.7",
+        "shopName": "ESSER CALÇADOS",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzjnsk0uhhf61",
+        "productLink": "https://shopee.com.br/product/464824627/47855423393",
+        "offerLink": "https://s.shopee.com.br/60U9dtqCXl"
       },
       "_last_price": null
     },
@@ -9014,7 +9103,7 @@
       "discount": 54.0,
       "commission": 7.000000000000001,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mtpn8wol4tmob2",
-      "link": "https://s.shopee.com.br/qm3UW2iAe",
+      "link": "https://s.shopee.com.br/50bcSBDBAo",
       "rating": "4.9",
       "sales": 622,
       "shop": "chetsvests",
@@ -9031,7 +9120,7 @@
         "shopName": "chetsvests",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtpn8wol4tmob2",
         "productLink": "https://shopee.com.br/product/1791706043/58258189007",
-        "offerLink": "https://s.shopee.com.br/qm3UW2iAe"
+        "offerLink": "https://s.shopee.com.br/50bcSBDBAo"
       },
       "_last_price": null
     },
@@ -9420,7 +9509,7 @@
       "discount": 53.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820le-mozqryfhjfuod2",
-      "link": "https://s.shopee.com.br/5qAegGDWSU",
+      "link": "https://s.shopee.com.br/8AYeFFI0J4",
       "rating": "4.9",
       "sales": 2967,
       "shop": "CASA-IDEAL",
@@ -9437,7 +9526,7 @@
         "shopName": "CASA-IDEAL",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mozqryfhjfuod2",
         "productLink": "https://shopee.com.br/product/1726489543/23899479691",
-        "offerLink": "https://s.shopee.com.br/5qAegGDWSU"
+        "offerLink": "https://s.shopee.com.br/8AYeFFI0J4"
       },
       "_last_price": null
     },
@@ -9942,7 +10031,7 @@
       "discount": 52.0,
       "commission": 12.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mosc7lrooo3n52",
-      "link": "https://s.shopee.com.br/20y0sKx4IK",
+      "link": "https://s.shopee.com.br/4fym3FI7wz",
       "rating": "4.8",
       "sales": 979,
       "shop": "CampvendasMulticoisas",
@@ -9959,7 +10048,7 @@
         "shopName": "CampvendasMulticoisas",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mosc7lrooo3n52",
         "productLink": "https://shopee.com.br/product/1627792845/56511310186",
-        "offerLink": "https://s.shopee.com.br/20y0sKx4IK"
+        "offerLink": "https://s.shopee.com.br/4fym3FI7wz"
       },
       "_last_price": null
     },
@@ -10029,7 +10118,7 @@
       "discount": 52.0,
       "commission": 10.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mvgfs30d0wzl81",
-      "link": "https://s.shopee.com.br/60U4sZCt7R",
+      "link": "https://s.shopee.com.br/907lEmEpc9",
       "rating": "4.9",
       "sales": 615,
       "shop": "Bonami&Lar",
@@ -10046,7 +10135,7 @@
         "shopName": "Bonami&Lar",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mvgfs30d0wzl81",
         "productLink": "https://shopee.com.br/product/1110789614/22297157910",
-        "offerLink": "https://s.shopee.com.br/60U4sZCt7R"
+        "offerLink": "https://s.shopee.com.br/907lEmEpc9"
       },
       "_last_price": null
     },
@@ -10279,6 +10368,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rasz-malhwjljk9cy5f",
         "productLink": "https://shopee.com.br/product/1550915634/23494069000",
         "offerLink": "https://s.shopee.com.br/2VuHTUtVPX"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "42105987016",
+      "name": "Carretilha De Pesca Com Marine Sports Pitching 7.2 : 1 Alta 10kg Max Molinete De Pesca Molinete Pesca Mulinete",
+      "price": 45.7,
+      "original_price": 95.21,
+      "discount": 52.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mbevxeo3rlq134",
+      "link": "https://s.shopee.com.br/907lBvpTcj",
+      "rating": "4.8",
+      "sales": 155,
+      "shop": "YJ Fishing Tackle Shop",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 42105987016,
+        "productName": "Carretilha De Pesca Com Marine Sports Pitching 7.2 : 1 Alta 10kg Max Molinete De Pesca Molinete Pesca Mulinete",
+        "price": "45.7",
+        "priceDiscountRate": 52,
+        "commissionRate": "0.03",
+        "sales": 155,
+        "ratingStar": "4.8",
+        "shopName": "YJ Fishing Tackle Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mbevxeo3rlq134",
+        "productLink": "https://shopee.com.br/product/1550289846/42105987016",
+        "offerLink": "https://s.shopee.com.br/907lBvpTcj"
       },
       "_last_price": null
     },
@@ -10609,7 +10727,7 @@
       "discount": 51.0,
       "commission": 31.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9",
-      "link": "https://s.shopee.com.br/8AYdBU6Y1n",
+      "link": "https://s.shopee.com.br/AAJibSptQQ",
       "rating": "4.9",
       "sales": 3402,
       "shop": "Dark Lab Oficial",
@@ -10626,7 +10744,7 @@
         "shopName": "Dark Lab Oficial",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9",
         "productLink": "https://shopee.com.br/product/1242044379/22392993399",
-        "offerLink": "https://s.shopee.com.br/8AYdBU6Y1n"
+        "offerLink": "https://s.shopee.com.br/AAJibSptQQ"
       },
       "_last_price": null
     },
@@ -10638,7 +10756,7 @@
       "discount": 51.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mvq4yrs9v85dc8",
-      "link": "https://s.shopee.com.br/AKd7obpvSc",
+      "link": "https://s.shopee.com.br/7VIxQZ02qA",
       "rating": "4.8",
       "sales": 891,
       "shop": "Monarka Strong Body",
@@ -10655,7 +10773,7 @@
         "shopName": "Monarka Strong Body",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mvq4yrs9v85dc8",
         "productLink": "https://shopee.com.br/product/747746791/19428227444",
-        "offerLink": "https://s.shopee.com.br/AKd7obpvSc"
+        "offerLink": "https://s.shopee.com.br/7VIxQZ02qA"
       },
       "_last_price": null
     },
@@ -11066,35 +11184,6 @@
       "_last_price": null
     },
     {
-      "id": "18554808191",
-      "name": "Caixa de Ferramentas 18.3\" Reforçada Tática Fecho Metal Maleta Organizadora para Ferramentas e Pesca",
-      "price": 21.99,
-      "original_price": 44.88,
-      "discount": 51.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mqxnch3hzkli5c",
-      "link": "https://s.shopee.com.br/4qICEMPNzN",
-      "rating": "4.9",
-      "sales": 418,
-      "shop": "MPATACADISTA",
-      "category": "caixa de pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 18554808191,
-        "productName": "Caixa de Ferramentas 18.3\" Reforçada Tática Fecho Metal Maleta Organizadora para Ferramentas e Pesca",
-        "price": "21.99",
-        "priceDiscountRate": 51,
-        "commissionRate": "0.03",
-        "sales": 418,
-        "ratingStar": "4.9",
-        "shopName": "MPATACADISTA",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-mqxnch3hzkli5c",
-        "productLink": "https://shopee.com.br/product/882785833/18554808191",
-        "offerLink": "https://s.shopee.com.br/4qICEMPNzN"
-      },
-      "_last_price": null
-    },
-    {
       "id": "46801277977",
       "name": "Novo Carretel De Pesca De Arrasto Máximo De 200kg AK2000 , 7.2 : 1 Arremesso De Alta Velocidade Com Freio Magnético~",
       "price": 53.0,
@@ -11178,6 +11267,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdvs-md7i52pbyqt8c2",
         "productLink": "https://shopee.com.br/product/960960972/23594304295",
         "offerLink": "https://s.shopee.com.br/BWMgu60Vw"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23693480962",
+      "name": "Placa adaptadora FENVI M.2 NVME SSD para PCIE X1, placa de expansão SSD PCIe 3.0 4.0 para PC",
+      "price": 29.99,
+      "original_price": 59.98,
+      "discount": 50.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1j18cq91c081d",
+      "link": "https://s.shopee.com.br/1CwW8yf38",
+      "rating": "4.9",
+      "sales": 29,
+      "shop": "E-AOS",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23693480962,
+        "productName": "Placa adaptadora FENVI M.2 NVME SSD para PCIE X1, placa de expansão SSD PCIe 3.0 4.0 para PC",
+        "price": "29.99",
+        "priceDiscountRate": 50,
+        "commissionRate": "0.03",
+        "sales": 29,
+        "ratingStar": "4.9",
+        "shopName": "E-AOS",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1j18cq91c081d",
+        "productLink": "https://shopee.com.br/product/576268811/23693480962",
+        "offerLink": "https://s.shopee.com.br/1CwW8yf38"
       },
       "_last_price": null
     },
@@ -11392,7 +11510,7 @@
       "discount": 50.0,
       "commission": 18.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-81zts-mkmmy34hv08yed",
-      "link": "https://s.shopee.com.br/2BHR4dwQxN",
+      "link": "https://s.shopee.com.br/3g6ErPLvyx",
       "rating": "4.9",
       "sales": 1274,
       "shop": "COMPRE TUDO_JA",
@@ -11409,7 +11527,7 @@
         "shopName": "COMPRE TUDO_JA",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zts-mkmmy34hv08yed",
         "productLink": "https://shopee.com.br/product/368487299/18298028063",
-        "offerLink": "https://s.shopee.com.br/2BHR4dwQxN"
+        "offerLink": "https://s.shopee.com.br/3g6ErPLvyx"
       },
       "_last_price": null
     },
@@ -12407,7 +12525,7 @@
       "discount": 50.0,
       "commission": 7.000000000000001,
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m41pjicftjcl4d",
-      "link": "https://s.shopee.com.br/Lpmtb4cBX",
+      "link": "https://s.shopee.com.br/1LiK5RR8bs",
       "rating": "4.9",
       "sales": 698,
       "shop": "Chest Vests",
@@ -12424,7 +12542,7 @@
         "shopName": "Chest Vests",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m41pjicftjcl4d",
         "productLink": "https://shopee.com.br/product/472673093/21097992401",
-        "offerLink": "https://s.shopee.com.br/Lpmtb4cBX"
+        "offerLink": "https://s.shopee.com.br/1LiK5RR8bs"
       },
       "_last_price": null
     },
@@ -12719,6 +12837,35 @@
       "_last_price": null
     },
     {
+      "id": "43150138443",
+      "name": "Estação De Acoplamento UGREEN USB HUB Para Mac Mini M4 M4 Pro M . 2 NVMe SSD 8 Tb Max 10 Gbps Portas-A E C SD TF 170 Mb/",
+      "price": 362.9,
+      "original_price": 711.57,
+      "discount": 49.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m9fq67u6pdzxd0",
+      "link": "https://s.shopee.com.br/2BHR67qPed",
+      "rating": "4.9",
+      "sales": 15,
+      "shop": "Ugreen Official Shop",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 43150138443,
+        "productName": "Estação De Acoplamento UGREEN USB HUB Para Mac Mini M4 M4 Pro M . 2 NVMe SSD 8 Tb Max 10 Gbps Portas-A E C SD TF 170 Mb/",
+        "price": "362.9",
+        "priceDiscountRate": 49,
+        "commissionRate": "0.03",
+        "sales": 15,
+        "ratingStar": "4.9",
+        "shopName": "Ugreen Official Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m9fq67u6pdzxd0",
+        "productLink": "https://shopee.com.br/product/218996205/43150138443",
+        "offerLink": "https://s.shopee.com.br/2BHR67qPed"
+      },
+      "_last_price": null
+    },
+    {
       "id": "22997611303",
       "name": "Teclado Mecanico Gamer TGT Sherman Compacto, Rainbow, ABNT2, Switch Azul, Preto, TGT-SHTKL-RBW01",
       "price": 111.9,
@@ -12726,7 +12873,7 @@
       "discount": 49.0,
       "commission": 4.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb84nf9v9xu73e",
-      "link": "https://s.shopee.com.br/A00IP0yDdj",
+      "link": "https://s.shopee.com.br/5LESqRpWfL",
       "rating": "4.9",
       "sales": 293,
       "shop": "Pichau",
@@ -12743,7 +12890,7 @@
         "shopName": "Pichau",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb84nf9v9xu73e",
         "productLink": "https://shopee.com.br/product/627750190/22997611303",
-        "offerLink": "https://s.shopee.com.br/A00IP0yDdj"
+        "offerLink": "https://s.shopee.com.br/5LESqRpWfL"
       },
       "_last_price": null
     },
@@ -12871,7 +13018,7 @@
       "discount": 49.0,
       "commission": 8.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
-      "link": "https://s.shopee.com.br/6q3Bs69iQW",
+      "link": "https://s.shopee.com.br/9pgsEJBevE",
       "rating": "4.8",
       "sales": 453,
       "shop": "Shopping.de.maquiagem.barato",
@@ -12888,7 +13035,7 @@
         "shopName": "Shopping.de.maquiagem.barato",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwzpui21ai9s36",
         "productLink": "https://shopee.com.br/product/305234794/20499092615",
-        "offerLink": "https://s.shopee.com.br/6q3Bs69iQW"
+        "offerLink": "https://s.shopee.com.br/9pgsEJBevE"
       },
       "_last_price": null
     },
@@ -12918,35 +13065,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mt893i7isjk3e2",
         "productLink": "https://shopee.com.br/product/1448498368/58268303881",
         "offerLink": "https://s.shopee.com.br/7Ag71sC8LK"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "58205223096",
-      "name": "Kit com 2 Suportes para Shampoo Adesivo Para Parede Cozinha e Banheiro",
-      "price": 19.98,
-      "original_price": 39.18,
-      "discount": 49.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztd-mko7wuy13u2q40",
-      "link": "https://s.shopee.com.br/115Tf0pdp8",
-      "rating": "4.7",
-      "sales": 6202,
-      "shop": "BOMM FAMILIA",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 58205223096,
-        "productName": "Kit com 2 Suportes para Shampoo Adesivo Para Parede Cozinha e Banheiro",
-        "price": "19.98",
-        "priceDiscountRate": 49,
-        "commissionRate": "0.03",
-        "sales": 6202,
-        "ratingStar": "4.7",
-        "shopName": "BOMM FAMILIA",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztd-mko7wuy13u2q40",
-        "productLink": "https://shopee.com.br/product/979724994/58205223096",
-        "offerLink": "https://s.shopee.com.br/115Tf0pdp8"
       },
       "_last_price": null
     },
@@ -13074,7 +13192,7 @@
       "discount": 49.0,
       "commission": 11.0,
       "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mlsuws7bcgznad",
-      "link": "https://s.shopee.com.br/5VXt1are9k",
+      "link": "https://s.shopee.com.br/BWMhL42Oq",
       "rating": "4.8",
       "sales": 1352,
       "shop": "BD Boutique De Lustres",
@@ -13091,7 +13209,7 @@
         "shopName": "BD Boutique De Lustres",
         "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mlsuws7bcgznad",
         "productLink": "https://shopee.com.br/product/1489642227/48857230908",
-        "offerLink": "https://s.shopee.com.br/5VXt1are9k"
+        "offerLink": "https://s.shopee.com.br/BWMhL42Oq"
       },
       "_last_price": null
     },
@@ -13103,7 +13221,7 @@
       "discount": 49.0,
       "commission": 16.0,
       "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mqh19cm5143k1f",
-      "link": "https://s.shopee.com.br/1qeagHVF15",
+      "link": "https://s.shopee.com.br/9pgsD6TEms",
       "rating": "4.8",
       "sales": 470,
       "shop": "VaradaDouradaaa.br",
@@ -13120,7 +13238,36 @@
         "shopName": "VaradaDouradaaa.br",
         "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mqh19cm5143k1f",
         "productLink": "https://shopee.com.br/product/1594828185/41912366108",
-        "offerLink": "https://s.shopee.com.br/1qeagHVF15"
+        "offerLink": "https://s.shopee.com.br/9pgsD6TEms"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "43961714345",
+      "name": "Vara de pesca com carretilha 1.8M Vara De Pesca Carretel Kit Completo Com Alta Velocidade Max Drag 30KG",
+      "price": 79.63,
+      "original_price": 156.14,
+      "discount": 49.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md2wloua845nb8",
+      "link": "https://s.shopee.com.br/7VIxPAvBfa",
+      "rating": "4.8",
+      "sales": 164,
+      "shop": "YJ Fishing Tackle Shop",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 43961714345,
+        "productName": "Vara de pesca com carretilha 1.8M Vara De Pesca Carretel Kit Completo Com Alta Velocidade Max Drag 30KG",
+        "price": "79.63",
+        "priceDiscountRate": 49,
+        "commissionRate": "0.03",
+        "sales": 164,
+        "ratingStar": "4.8",
+        "shopName": "YJ Fishing Tackle Shop",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md2wloua845nb8",
+        "productLink": "https://shopee.com.br/product/1550289846/43961714345",
+        "offerLink": "https://s.shopee.com.br/7VIxPAvBfa"
       },
       "_last_price": null
     },
@@ -13444,6 +13591,35 @@
       "_last_price": null
     },
     {
+      "id": "28642994952",
+      "name": "KIT 2 Carretel Molinete Dc 7000/4000/2000 Pesca Pesada 10kg Grande 5.2:1 carretilha de pesca.",
+      "price": 93.8,
+      "original_price": 180.38,
+      "discount": 48.0,
+      "commission": 8.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8262u-mld5a49ibgun9e",
+      "link": "https://s.shopee.com.br/40j5Ek8Vm6",
+      "rating": "4.9",
+      "sales": 49,
+      "shop": "Loja Deepl",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 28642994952,
+        "productName": "KIT 2 Carretel Molinete Dc 7000/4000/2000 Pesca Pesada 10kg Grande 5.2:1 carretilha de pesca.",
+        "price": "93.8",
+        "priceDiscountRate": 48,
+        "commissionRate": "0.08",
+        "sales": 49,
+        "ratingStar": "4.9",
+        "shopName": "Loja Deepl",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262u-mld5a49ibgun9e",
+        "productLink": "https://shopee.com.br/product/1541645210/28642994952",
+        "offerLink": "https://s.shopee.com.br/40j5Ek8Vm6"
+      },
+      "_last_price": null
+    },
+    {
       "id": "22794276330",
       "name": "Kit Anzol de Pesca Mata Kail Pancing Automático Anti-Running com Barba Dupla e Aço Manganês",
       "price": 15.49,
@@ -13705,35 +13881,6 @@
       "_last_price": null
     },
     {
-      "id": "58265081114",
-      "name": "1, 2 ou 4 Capa De Pano Para Vassoura E Rodo Reutilizável De Microfibra Original Limpeza",
-      "price": 10.49,
-      "original_price": 19.79,
-      "discount": 47.0,
-      "commission": 13.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mr67sde7xh5362",
-      "link": "https://s.shopee.com.br/AAJibOVeDa",
-      "rating": "4.7",
-      "sales": 4506,
-      "shop": "VC5 GLOBAL",
-      "category": "pano microfibra",
-      "source": "shopee",
-      "_item": {
-        "itemId": 58265081114,
-        "productName": "1, 2 ou 4 Capa De Pano Para Vassoura E Rodo Reutilizável De Microfibra Original Limpeza",
-        "price": "10.49",
-        "priceDiscountRate": 47,
-        "commissionRate": "0.13",
-        "sales": 4506,
-        "ratingStar": "4.7",
-        "shopName": "VC5 GLOBAL",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mr67sde7xh5362",
-        "productLink": "https://shopee.com.br/product/1625666693/58265081114",
-        "offerLink": "https://s.shopee.com.br/AAJibOVeDa"
-      },
-      "_last_price": null
-    },
-    {
       "id": "58259769758",
       "name": "kit Panos Microfibra Multiuso Alta Absorção Limpeza Alta Qualidade Cores Diversas",
       "price": 16.0,
@@ -13759,35 +13906,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mnlpinn1qadge9",
         "productLink": "https://shopee.com.br/product/1665304899/58259769758",
         "offerLink": "https://s.shopee.com.br/A00IP5WHYZ"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "18098210626",
-      "name": "Shampoo Clorexidina ou Shampoo Antiparasitário 500mL ou Sabonete World para Cães e Gatos",
-      "price": 11.65,
-      "original_price": 21.98,
-      "discount": 47.0,
-      "commission": 11.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8257v-msyqkx7dbmkof9",
-      "link": "https://s.shopee.com.br/2BHR39lCST",
-      "rating": "4.9",
-      "sales": 8034,
-      "shop": "mypetone",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 18098210626,
-        "productName": "Shampoo Clorexidina ou Shampoo Antiparasitário 500mL ou Sabonete World para Cães e Gatos",
-        "price": "11.65",
-        "priceDiscountRate": 47,
-        "commissionRate": "0.11",
-        "sales": 8034,
-        "ratingStar": "4.9",
-        "shopName": "mypetone",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257v-msyqkx7dbmkof9",
-        "productLink": "https://shopee.com.br/product/290073877/18098210626",
-        "offerLink": "https://s.shopee.com.br/2BHR39lCST"
       },
       "_last_price": null
     },
@@ -14524,7 +14642,7 @@
       "discount": 46.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mvg4tv37rdhf65",
-      "link": "https://s.shopee.com.br/2LarGwvncQ",
+      "link": "https://s.shopee.com.br/1W1kHQUBNY",
       "rating": "4.8",
       "sales": 1197,
       "shop": "Mecon.Com",
@@ -14541,7 +14659,7 @@
         "shopName": "Mecon.Com",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mvg4tv37rdhf65",
         "productLink": "https://shopee.com.br/product/1613378439/46264258913",
-        "offerLink": "https://s.shopee.com.br/2LarGwvncQ"
+        "offerLink": "https://s.shopee.com.br/1W1kHQUBNY"
       },
       "_last_price": null
     },
@@ -14582,7 +14700,7 @@
       "discount": 46.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-7ra22-m548txnswufrbc",
-      "link": "https://s.shopee.com.br/8poGFm26Mi",
+      "link": "https://s.shopee.com.br/6VQQGBOLgO",
       "rating": "4.7",
       "sales": 13721,
       "shop": "Luxor Comercial",
@@ -14599,7 +14717,7 @@
         "shopName": "Luxor Comercial",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra22-m548txnswufrbc",
         "productLink": "https://shopee.com.br/product/222975446/21998001825",
-        "offerLink": "https://s.shopee.com.br/8poGFm26Mi"
+        "offerLink": "https://s.shopee.com.br/6VQQGBOLgO"
       },
       "_last_price": null
     },
@@ -14611,7 +14729,7 @@
       "discount": 46.0,
       "commission": 4.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-7ratf-mak7fwnovjps6f",
-      "link": "https://s.shopee.com.br/7VIsfK7B4a",
+      "link": "https://s.shopee.com.br/AUwZ1X97ZI",
       "rating": "4.9",
       "sales": 7333,
       "shop": "TOP&CASA",
@@ -14628,7 +14746,7 @@
         "shopName": "TOP&CASA",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ratf-mak7fwnovjps6f",
         "productLink": "https://shopee.com.br/product/1397076460/18499795897",
-        "offerLink": "https://s.shopee.com.br/7VIsfK7B4a"
+        "offerLink": "https://s.shopee.com.br/AUwZ1X97ZI"
       },
       "_last_price": null
     },
@@ -15336,7 +15454,7 @@
       "discount": 45.0,
       "commission": 13.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-7rcf2-lt49sbjuwpg373",
-      "link": "https://s.shopee.com.br/6L6vHBBcRX",
+      "link": "https://s.shopee.com.br/8fUuqAG6I7",
       "rating": "4.9",
       "sales": 1776,
       "shop": "My Panda",
@@ -15353,7 +15471,7 @@
         "shopName": "My Panda",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcf2-lt49sbjuwpg373",
         "productLink": "https://shopee.com.br/product/432843460/23092914472",
-        "offerLink": "https://s.shopee.com.br/6L6vHBBcRX"
+        "offerLink": "https://s.shopee.com.br/8fUuqAG6I7"
       },
       "_last_price": null
     },
@@ -15851,35 +15969,6 @@
       "_last_price": null
     },
     {
-      "id": "23694145234",
-      "name": "Suporte De Shampoo Organizador Metal Prateleiras De Banheiro Cozinha NA PAREDE",
-      "price": 16.88,
-      "original_price": 30.14,
-      "discount": 44.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rauu-mawskugsfvjqc2",
-      "link": "https://s.shopee.com.br/1qeaeXmT8N",
-      "rating": "4.8",
-      "sales": 5608,
-      "shop": "Topbuy store",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 23694145234,
-        "productName": "Suporte De Shampoo Organizador Metal Prateleiras De Banheiro Cozinha NA PAREDE",
-        "price": "16.88",
-        "priceDiscountRate": 44,
-        "commissionRate": "0.03",
-        "sales": 5608,
-        "ratingStar": "4.8",
-        "shopName": "Topbuy store",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rauu-mawskugsfvjqc2",
-        "productLink": "https://shopee.com.br/product/962458284/23694145234",
-        "offerLink": "https://s.shopee.com.br/1qeaeXmT8N"
-      },
-      "_last_price": null
-    },
-    {
       "id": "58206936831",
       "name": "Perfume 100 Ml Men Masculino 100ml Aroma Amadeirado Sofisticado Longa Duração",
       "price": 27.99,
@@ -15945,7 +16034,7 @@
       "discount": 44.0,
       "commission": 28.000000000000004,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mwkhrlic41dv44",
-      "link": "https://s.shopee.com.br/9fNR1NsSoY",
+      "link": "https://s.shopee.com.br/6fjqR23DX5",
       "rating": "4.9",
       "sales": 1467,
       "shop": "Dark Lab Oficial",
@@ -15962,7 +16051,7 @@
         "shopName": "Dark Lab Oficial",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mwkhrlic41dv44",
         "productLink": "https://shopee.com.br/product/1242044379/58221221900",
-        "offerLink": "https://s.shopee.com.br/9fNR1NsSoY"
+        "offerLink": "https://s.shopee.com.br/6fjqR23DX5"
       },
       "_last_price": null
     },
@@ -16228,35 +16317,6 @@
       "_last_price": null
     },
     {
-      "id": "23492924070",
-      "name": "Suporte de Banheiro Shampoo Para Box 3 Andares Sem Furo e Não Enferruja",
-      "price": 39.9,
-      "original_price": 70.0,
-      "discount": 43.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mr1lwv154lqd01",
-      "link": "https://s.shopee.com.br/1W1kFvnjoH",
-      "rating": "4.8",
-      "sales": 5894,
-      "shop": "MAGAZINE K80",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 23492924070,
-        "productName": "Suporte de Banheiro Shampoo Para Box 3 Andares Sem Furo e Não Enferruja",
-        "price": "39.9",
-        "priceDiscountRate": 43,
-        "commissionRate": "0.03",
-        "sales": 5894,
-        "ratingStar": "4.8",
-        "shopName": "MAGAZINE K80",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mr1lwv154lqd01",
-        "productLink": "https://shopee.com.br/product/1203404824/23492924070",
-        "offerLink": "https://s.shopee.com.br/1W1kFvnjoH"
-      },
-      "_last_price": null
-    },
-    {
       "id": "23498386191",
       "name": "Jip Jipe Infantil Maral Vários Modelos Carrinho de Passeio Empurrador Dia Das Crianças Presente",
       "price": 169.9,
@@ -16460,6 +16520,35 @@
       "_last_price": null
     },
     {
+      "id": "22092833789",
+      "name": "Molinete Carretilha Pesca Carretel Longo 6000 ou 7000 13 Rolamentos 5.2:1",
+      "price": 39.99,
+      "original_price": 70.16,
+      "discount": 43.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820le-mv66gnkodl378d",
+      "link": "https://s.shopee.com.br/7fcNbTuYKb",
+      "rating": "4.8",
+      "sales": 138,
+      "shop": "Ideal.mix",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22092833789,
+        "productName": "Molinete Carretilha Pesca Carretel Longo 6000 ou 7000 13 Rolamentos 5.2:1",
+        "price": "39.99",
+        "priceDiscountRate": 43,
+        "commissionRate": "0.03",
+        "sales": 138,
+        "ratingStar": "4.8",
+        "shopName": "Ideal.mix",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mv66gnkodl378d",
+        "productLink": "https://shopee.com.br/product/858096792/22092833789",
+        "offerLink": "https://s.shopee.com.br/7fcNbTuYKb"
+      },
+      "_last_price": null
+    },
+    {
       "id": "58220190956",
       "name": "Kit 300-1000 Anzóis de Pesca Aço Carbono #3 a #12 com Farpa, Caixa Compartimentada, para Água Doce e Água Salgada",
       "price": 23.89,
@@ -16467,7 +16556,7 @@
       "discount": 43.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mu4dh09rqps1f3",
-      "link": "https://s.shopee.com.br/8fUuosZDYI",
+      "link": "https://s.shopee.com.br/Lpmte3P3v",
       "rating": "4.8",
       "sales": 680,
       "shop": "HK  STORE",
@@ -16484,7 +16573,7 @@
         "shopName": "HK  STORE",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mu4dh09rqps1f3",
         "productLink": "https://shopee.com.br/product/1267134569/58220190956",
-        "offerLink": "https://s.shopee.com.br/8fUuosZDYI"
+        "offerLink": "https://s.shopee.com.br/Lpmte3P3v"
       },
       "_last_price": null
     },
@@ -17098,6 +17187,35 @@
       "_last_price": null
     },
     {
+      "id": "41165421078",
+      "name": "ACASIS Estação de Conectividade com Bloco para SSD 10Gbps USB-C Magnético com Ventilador de Arrefecimento para Série",
+      "price": 235.0,
+      "original_price": 398.31,
+      "discount": 41.0,
+      "commission": 8.0,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mst8d0jzsw09e4",
+      "link": "https://s.shopee.com.br/A00IQWMakr",
+      "rating": "4.9",
+      "sales": 33,
+      "shop": "ACASIS Store",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 41165421078,
+        "productName": "ACASIS Estação de Conectividade com Bloco para SSD 10Gbps USB-C Magnético com Ventilador de Arrefecimento para Série",
+        "price": "235",
+        "priceDiscountRate": 41,
+        "commissionRate": "0.08",
+        "sales": 33,
+        "ratingStar": "4.9",
+        "shopName": "ACASIS Store",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mst8d0jzsw09e4",
+        "productLink": "https://shopee.com.br/product/992814391/41165421078",
+        "offerLink": "https://s.shopee.com.br/A00IQWMakr"
+      },
+      "_last_price": null
+    },
+    {
       "id": "23898672363",
       "name": "Mousepad Ergonômico Confort Desk Pad Grande Apoio Pulso Antiderrapante Escritório Gamer Confortavel",
       "price": 9.97,
@@ -17366,7 +17484,7 @@
       "discount": 41.0,
       "commission": 12.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mtsmpj3pp6v424",
-      "link": "https://s.shopee.com.br/8fUuoq5E9g",
+      "link": "https://s.shopee.com.br/6q3GdVgCH9",
       "rating": "4.7",
       "sales": 195,
       "shop": "Sao Miguel Multicoisas",
@@ -17383,7 +17501,7 @@
         "shopName": "Sao Miguel Multicoisas",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mtsmpj3pp6v424",
         "productLink": "https://shopee.com.br/product/375688601/42620071435",
-        "offerLink": "https://s.shopee.com.br/8fUuoq5E9g"
+        "offerLink": "https://s.shopee.com.br/6q3GdVgCH9"
       },
       "_last_price": null
     },
@@ -17685,7 +17803,7 @@
       "discount": 40.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8260d-mlsgxx5mc5c509",
-      "link": "https://s.shopee.com.br/80F9GF5H3d",
+      "link": "https://s.shopee.com.br/5frJGeRWNJ",
       "rating": "4.9",
       "sales": 2973,
       "shop": "Ame a Beleza LTDA",
@@ -17702,7 +17820,7 @@
         "shopName": "Ame a Beleza LTDA",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260d-mlsgxx5mc5c509",
         "productLink": "https://shopee.com.br/product/1767805538/58206922861",
-        "offerLink": "https://s.shopee.com.br/80F9GF5H3d"
+        "offerLink": "https://s.shopee.com.br/5frJGeRWNJ"
       },
       "_last_price": null
     },
@@ -17714,7 +17832,7 @@
       "discount": 40.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8257z-mqg9c2lomz9caa",
-      "link": "https://s.shopee.com.br/7pvj3w5uOg",
+      "link": "https://s.shopee.com.br/AAJicvAOFG",
       "rating": "4.9",
       "sales": 6084,
       "shop": "SORTESHOP_BR",
@@ -17731,7 +17849,7 @@
         "shopName": "SORTESHOP_BR",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257z-mqg9c2lomz9caa",
         "productLink": "https://shopee.com.br/product/1562166796/58263954987",
-        "offerLink": "https://s.shopee.com.br/7pvj3w5uOg"
+        "offerLink": "https://s.shopee.com.br/AAJicvAOFG"
       },
       "_last_price": null
     },
@@ -17761,6 +17879,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mu2yvx94gqv54f",
         "productLink": "https://shopee.com.br/product/1468361340/58270103647",
         "offerLink": "https://s.shopee.com.br/9KkbbrYouV"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "58218437814",
+      "name": "Panos de Chão 60x80 Gigante Microfibra Multiuso para Limpeza Alta Absorção Resistente Envio Full Imedito",
+      "price": 26.99,
+      "original_price": 44.98,
+      "discount": 40.0,
+      "commission": 13.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820me-mwvuhdzth9mo17",
+      "link": "https://s.shopee.com.br/7VIuDb2Jfk",
+      "rating": "4.8",
+      "sales": 557,
+      "shop": "GUELF MIX",
+      "category": "pano microfibra",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58218437814,
+        "productName": "Panos de Chão 60x80 Gigante Microfibra Multiuso para Limpeza Alta Absorção Resistente Envio Full Imedito",
+        "price": "26.99",
+        "priceDiscountRate": 40,
+        "commissionRate": "0.13",
+        "sales": 557,
+        "ratingStar": "4.8",
+        "shopName": "GUELF MIX",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mwvuhdzth9mo17",
+        "productLink": "https://shopee.com.br/product/1931697420/58218437814",
+        "offerLink": "https://s.shopee.com.br/7VIuDb2Jfk"
       },
       "_last_price": null
     },
@@ -18084,6 +18231,35 @@
       "_last_price": null
     },
     {
+      "id": "23193478084",
+      "name": "Kit Pesca JOYFOX Vara 1,80m Fibra de Vidro 2 Partes com Carretilha 7.2:1 Esquerda ou Direita",
+      "price": 179.0,
+      "original_price": 298.33,
+      "discount": 40.0,
+      "commission": 8.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mma1oopty2vb75",
+      "link": "https://s.shopee.com.br/8fUunJqkIh",
+      "rating": "4.9",
+      "sales": 181,
+      "shop": "GYO COMERCIO LTDA",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23193478084,
+        "productName": "Kit Pesca JOYFOX Vara 1,80m Fibra de Vidro 2 Partes com Carretilha 7.2:1 Esquerda ou Direita",
+        "price": "179",
+        "priceDiscountRate": 40,
+        "commissionRate": "0.08",
+        "sales": 181,
+        "ratingStar": "4.9",
+        "shopName": "GYO COMERCIO LTDA",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mma1oopty2vb75",
+        "productLink": "https://shopee.com.br/product/1045152671/23193478084",
+        "offerLink": "https://s.shopee.com.br/8fUunJqkIh"
+      },
+      "_last_price": null
+    },
+    {
       "id": "58209650237",
       "name": "Maçarico Isqueiro Canivete Multifuncional Recarregável Sobrevivência Camping Tático Militar Churrasqueira Pesca Caça",
       "price": 29.94,
@@ -18294,7 +18470,7 @@
       "discount": 39.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-824gs-mf325zrxkfew1f",
-      "link": "https://s.shopee.com.br/9AR6eO0pgo",
+      "link": "https://s.shopee.com.br/6AnZrZPcMM",
       "rating": "4.7",
       "sales": 11001,
       "shop": "Luxor Comercial",
@@ -18311,7 +18487,7 @@
         "shopName": "Luxor Comercial",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gs-mf325zrxkfew1f",
         "productLink": "https://shopee.com.br/product/222975446/22594448627",
-        "offerLink": "https://s.shopee.com.br/9AR6eO0pgo"
+        "offerLink": "https://s.shopee.com.br/6AnZrZPcMM"
       },
       "_last_price": null
     },
@@ -18729,7 +18905,7 @@
       "discount": 38.0,
       "commission": 4.0,
       "image": "https://cf.shopee.com.br/file/br-11134201-820ll-mqy6qxh6dr0m63",
-      "link": "https://s.shopee.com.br/6VQQEcB9EE",
+      "link": "https://s.shopee.com.br/2qX7rstyS4",
       "rating": "4.9",
       "sales": 1324,
       "shop": "GP HOME",
@@ -18746,7 +18922,7 @@
         "shopName": "GP HOME",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ll-mqy6qxh6dr0m63",
         "productLink": "https://shopee.com.br/product/1270189717/29343102973",
-        "offerLink": "https://s.shopee.com.br/6VQQEcB9EE"
+        "offerLink": "https://s.shopee.com.br/2qX7rstyS4"
       },
       "_last_price": null
     },
@@ -18834,35 +19010,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82608-ml189kg4oydgba",
         "productLink": "https://shopee.com.br/product/335170333/22294340320",
         "offerLink": "https://s.shopee.com.br/W9D5d6Rq8"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "23798836546",
-      "name": "Suporte Prateleira Porta Shampoo Organizador De Canto Com Adesivo",
-      "price": 30.98,
-      "original_price": 49.97,
-      "discount": 38.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lg-mo8a0oxibbb83d",
-      "link": "https://s.shopee.com.br/4B2VQpdaP3",
-      "rating": "4.8",
-      "sales": 3161,
-      "shop": "HEXUN SHOP",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 23798836546,
-        "productName": "Suporte Prateleira Porta Shampoo Organizador De Canto Com Adesivo",
-        "price": "30.98",
-        "priceDiscountRate": 38,
-        "commissionRate": "0.03",
-        "sales": 3161,
-        "ratingStar": "4.8",
-        "shopName": "HEXUN SHOP",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mo8a0oxibbb83d",
-        "productLink": "https://shopee.com.br/product/1515741369/23798836546",
-        "offerLink": "https://s.shopee.com.br/4B2VQpdaP3"
       },
       "_last_price": null
     },
@@ -19077,7 +19224,7 @@
       "discount": 38.0,
       "commission": 8.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfjd6qm9cu10ff",
-      "link": "https://s.shopee.com.br/1LiK5MX91w",
+      "link": "https://s.shopee.com.br/W9D5x2liw",
       "rating": "4.8",
       "sales": 365,
       "shop": "HK  STORE",
@@ -19094,7 +19241,7 @@
         "shopName": "HK  STORE",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfjd6qm9cu10ff",
         "productLink": "https://shopee.com.br/product/1267134569/19698133912",
-        "offerLink": "https://s.shopee.com.br/1LiK5MX91w"
+        "offerLink": "https://s.shopee.com.br/W9D5x2liw"
       },
       "_last_price": null
     },
@@ -19124,6 +19271,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfjdj6rz280792",
         "productLink": "https://shopee.com.br/product/1267134569/23198460867",
         "offerLink": "https://s.shopee.com.br/8VBUcX5rUl"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23897325411",
+      "name": "Carretilha Carretel Pesca Direito ou Esquerdo 19+1 Rolamentos 7.2:1",
+      "price": 39.99,
+      "original_price": 64.5,
+      "discount": 38.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m62mppxu09z95f",
+      "link": "https://s.shopee.com.br/5VXt1V2njG",
+      "rating": "4.8",
+      "sales": 57,
+      "shop": "Ideal.mix",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23897325411,
+        "productName": "Carretilha Carretel Pesca Direito ou Esquerdo 19+1 Rolamentos 7.2:1",
+        "price": "39.99",
+        "priceDiscountRate": 38,
+        "commissionRate": "0.03",
+        "sales": 57,
+        "ratingStar": "4.8",
+        "shopName": "Ideal.mix",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m62mppxu09z95f",
+        "productLink": "https://shopee.com.br/product/858096792/23897325411",
+        "offerLink": "https://s.shopee.com.br/5VXt1V2njG"
       },
       "_last_price": null
     },
@@ -21310,7 +21486,7 @@
       "discount": 33.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mitoejy7cuf53b",
-      "link": "https://s.shopee.com.br/7pvnp4awIv",
+      "link": "https://s.shopee.com.br/7pvnp5ET2d",
       "rating": "4.9",
       "sales": 2881,
       "shop": "Lume & Lume",
@@ -21327,7 +21503,7 @@
         "shopName": "Lume & Lume",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mitoejy7cuf53b",
         "productLink": "https://shopee.com.br/product/1547852317/58202494237",
-        "offerLink": "https://s.shopee.com.br/7pvnp4awIv"
+        "offerLink": "https://s.shopee.com.br/7pvnp5ET2d"
       },
       "_last_price": null
     },
@@ -21368,7 +21544,7 @@
       "discount": 33.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-825b7-mqyt28n3n1ty7a",
-      "link": "https://s.shopee.com.br/7Ag2Gi8Rkc",
+      "link": "https://s.shopee.com.br/9V41phCvbC",
       "rating": "4.9",
       "sales": 593,
       "shop": "Eegal beleza e casa",
@@ -21385,7 +21561,7 @@
         "shopName": "Eegal beleza e casa",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b7-mqyt28n3n1ty7a",
         "productLink": "https://shopee.com.br/product/1054519320/58264754299",
-        "offerLink": "https://s.shopee.com.br/7Ag2Gi8Rkc"
+        "offerLink": "https://s.shopee.com.br/9V41phCvbC"
       },
       "_last_price": null
     },
@@ -21401,7 +21577,7 @@
       "rating": "4.9",
       "sales": 5105,
       "shop": "Salon Line",
-      "category": "shampoo",
+      "category": "condicionador",
       "source": "shopee",
       "_item": {
         "itemId": 12782096688,
@@ -21680,35 +21856,6 @@
       "_last_price": null
     },
     {
-      "id": "22793568601",
-      "name": "Maleta Organizadora com 2 Bandejas – Pesca e Ferramentas Multiuso tampa preta ou verde",
-      "price": 34.9,
-      "original_price": 52.09,
-      "discount": 33.0,
-      "commission": 8.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3c625hxlv0860",
-      "link": "https://s.shopee.com.br/7KzXCxFrv6",
-      "rating": "4.9",
-      "sales": 316,
-      "shop": "UP Decor Outlet",
-      "category": "caixa de pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 22793568601,
-        "productName": "Maleta Organizadora com 2 Bandejas – Pesca e Ferramentas Multiuso tampa preta ou verde",
-        "price": "34.9",
-        "priceDiscountRate": 33,
-        "commissionRate": "0.08",
-        "sales": 316,
-        "ratingStar": "4.9",
-        "shopName": "UP Decor Outlet",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3c625hxlv0860",
-        "productLink": "https://shopee.com.br/product/1311909681/22793568601",
-        "offerLink": "https://s.shopee.com.br/7KzXCxFrv6"
-      },
-      "_last_price": null
-    },
-    {
       "id": "58217001674",
       "name": "KIT COM 02 VARAS TELESCÓPICAS REDFOX NEW FUJIAMA",
       "price": 38.2,
@@ -21890,7 +22037,7 @@
       "discount": 32.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mtpaeegmrgu8c7",
-      "link": "https://s.shopee.com.br/1CwUf4gLs",
+      "link": "https://s.shopee.com.br/6q3GdEekKh",
       "rating": "4.9",
       "sales": 1939,
       "shop": "BRMAX OFICIAL",
@@ -21907,7 +22054,7 @@
         "shopName": "BRMAX OFICIAL",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mtpaeegmrgu8c7",
         "productLink": "https://shopee.com.br/product/399029882/58252379772",
-        "offerLink": "https://s.shopee.com.br/1CwUf4gLs"
+        "offerLink": "https://s.shopee.com.br/6q3GdEekKh"
       },
       "_last_price": null
     },
@@ -22180,7 +22327,7 @@
       "discount": 32.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820ls-mqni5t3phaf47c",
-      "link": "https://s.shopee.com.br/5qAjRWnyzj",
+      "link": "https://s.shopee.com.br/9fNS0a4BhH",
       "rating": "4.8",
       "sales": 3296,
       "shop": "AQUARELA DECORAÇÕES",
@@ -22197,7 +22344,7 @@
         "shopName": "AQUARELA DECORAÇÕES",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mqni5t3phaf47c",
         "productLink": "https://shopee.com.br/product/597391186/19899866990",
-        "offerLink": "https://s.shopee.com.br/5qAjRWnyzj"
+        "offerLink": "https://s.shopee.com.br/9fNS0a4BhH"
       },
       "_last_price": null
     },
@@ -22227,6 +22374,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825av-mw76wvnuu6tc87",
         "productLink": "https://shopee.com.br/product/659727139/21898130192",
         "offerLink": "https://s.shopee.com.br/7KzXCob6VX"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23198075346",
+      "name": "Carretilha de Pesca Black Tamba BG 11 Rolamentos - Maruri",
+      "price": 449.9,
+      "original_price": 661.62,
+      "discount": 32.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7rffz-m3l30igeyx0d0f",
+      "link": "https://s.shopee.com.br/6VQQDKyzhU",
+      "rating": "5",
+      "sales": 37,
+      "shop": "Tubarão Max",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23198075346,
+        "productName": "Carretilha de Pesca Black Tamba BG 11 Rolamentos - Maruri",
+        "price": "449.9",
+        "priceDiscountRate": 32,
+        "commissionRate": "0.03",
+        "sales": 37,
+        "ratingStar": "5",
+        "shopName": "Tubarão Max",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rffz-m3l30igeyx0d0f",
+        "productLink": "https://shopee.com.br/product/1314243679/23198075346",
+        "offerLink": "https://s.shopee.com.br/6VQQDKyzhU"
       },
       "_last_price": null
     },
@@ -22267,7 +22443,7 @@
       "discount": 31.0,
       "commission": 8.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8258f-msql22msj7d2e7",
-      "link": "https://s.shopee.com.br/9pgnQ0lcrC",
+      "link": "https://s.shopee.com.br/7Ag71nE9Xj",
       "rating": "4.7",
       "sales": 11091,
       "shop": "MimallCenter",
@@ -22284,7 +22460,7 @@
         "shopName": "MimallCenter",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258f-msql22msj7d2e7",
         "productLink": "https://shopee.com.br/product/302326977/55667464609",
-        "offerLink": "https://s.shopee.com.br/9pgnQ0lcrC"
+        "offerLink": "https://s.shopee.com.br/7Ag71nE9Xj"
       },
       "_last_price": null
     },
@@ -22412,7 +22588,7 @@
       "discount": 31.0,
       "commission": 23.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mli7ak1thedga0",
-      "link": "https://s.shopee.com.br/9KkbbsykIn",
+      "link": "https://s.shopee.com.br/70MgpbgpHC",
       "rating": "4.9",
       "sales": 2099,
       "shop": "Principia Skincare",
@@ -22429,7 +22605,7 @@
         "shopName": "Principia Skincare",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mli7ak1thedga0",
         "productLink": "https://shopee.com.br/product/373261329/58205979239",
-        "offerLink": "https://s.shopee.com.br/9KkbbsykIn"
+        "offerLink": "https://s.shopee.com.br/70MgpbgpHC"
       },
       "_last_price": null
     },
@@ -22753,6 +22929,35 @@
       "_last_price": null
     },
     {
+      "id": "58266818977",
+      "name": "SSD Lexar NM790, 1TB, M.2 2280, PCIe NVMe, Leitura 7400MB/s, Gravacao 6500MB/s, LNM790X001T-RNNNG",
+      "price": 1955.9,
+      "original_price": 2794.14,
+      "discount": 30.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825aq-msaa0hs7dhc54f",
+      "link": "https://s.shopee.com.br/2VuHUjp8yf",
+      "rating": "5",
+      "sales": 16,
+      "shop": "Pichau",
+      "category": "ssd nvme",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58266818977,
+        "productName": "SSD Lexar NM790, 1TB, M.2 2280, PCIe NVMe, Leitura 7400MB/s, Gravacao 6500MB/s, LNM790X001T-RNNNG",
+        "price": "1955.9",
+        "priceDiscountRate": 30,
+        "commissionRate": "0.03",
+        "sales": 16,
+        "ratingStar": "5",
+        "shopName": "Pichau",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-msaa0hs7dhc54f",
+        "productLink": "https://shopee.com.br/product/627750190/58266818977",
+        "offerLink": "https://s.shopee.com.br/2VuHUjp8yf"
+      },
+      "_last_price": null
+    },
+    {
       "id": "23798390434",
       "name": "Pasta Térmica TS Cold PC Gamer PS3 PS4 Xbox CPU GPU Placa de Video Processador Notebook Kit Implastec",
       "price": 52.48,
@@ -22840,35 +23045,6 @@
       "_last_price": null
     },
     {
-      "id": "19097634729",
-      "name": "Kit 2 Shampoo World Veterinária Dug's Clorexidina Cães & Gatos - 500 mL",
-      "price": 31.57,
-      "original_price": 45.1,
-      "discount": 30.0,
-      "commission": 11.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi014tk7j0n3d",
-      "link": "https://s.shopee.com.br/3Vmodbg7kr",
-      "rating": "4.9",
-      "sales": 1732,
-      "shop": "mypetone",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 19097634729,
-        "productName": "Kit 2 Shampoo World Veterinária Dug's Clorexidina Cães & Gatos - 500 mL",
-        "price": "31.57",
-        "priceDiscountRate": 30,
-        "commissionRate": "0.11",
-        "sales": 1732,
-        "ratingStar": "4.9",
-        "shopName": "mypetone",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi014tk7j0n3d",
-        "productLink": "https://shopee.com.br/product/290073877/19097634729",
-        "offerLink": "https://s.shopee.com.br/3Vmodbg7kr"
-      },
-      "_last_price": null
-    },
-    {
       "id": "58254138962",
       "name": "Kit Shampoo + Condicionador + Máscara + Ativador de Cachos + Creme de Pentear SOS Cachos Kids Hidratação",
       "price": 77.6,
@@ -22880,7 +23056,7 @@
       "rating": "4.9",
       "sales": 1700,
       "shop": "Salon Line",
-      "category": "shampoo",
+      "category": "condicionador",
       "source": "shopee",
       "_item": {
         "itemId": 58254138962,
@@ -22963,7 +23139,7 @@
       "discount": 30.0,
       "commission": 17.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mctps2qs53cib8",
-      "link": "https://s.shopee.com.br/9pgsCnwqHu",
+      "link": "https://s.shopee.com.br/6VQQEgijIB",
       "rating": "5",
       "sales": 2193,
       "shop": "Principia Skincare",
@@ -22980,7 +23156,7 @@
         "shopName": "Principia Skincare",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mctps2qs53cib8",
         "productLink": "https://shopee.com.br/product/373261329/27189338384",
-        "offerLink": "https://s.shopee.com.br/9pgsCnwqHu"
+        "offerLink": "https://s.shopee.com.br/6VQQEgijIB"
       },
       "_last_price": null
     },
@@ -22992,7 +23168,7 @@
       "discount": 30.0,
       "commission": 23.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9d339f89af1c",
-      "link": "https://s.shopee.com.br/8fUuof1Hej",
+      "link": "https://s.shopee.com.br/5frJF9ltz4",
       "rating": "4.9",
       "sales": 4439,
       "shop": "Principia Skincare",
@@ -23009,7 +23185,7 @@
         "shopName": "Principia Skincare",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9d339f89af1c",
         "productLink": "https://shopee.com.br/product/373261329/23394690451",
-        "offerLink": "https://s.shopee.com.br/8fUuof1Hej"
+        "offerLink": "https://s.shopee.com.br/5frJF9ltz4"
       },
       "_last_price": null
     },
@@ -23478,6 +23654,64 @@
       "_last_price": null
     },
     {
+      "id": "58217952210",
+      "name": "Vara de Pesca Fibra de Vidro Maciça Enjoylure Extra Pesada 2 Partes Rosca Molinete Carretilha Até 100lbs",
+      "price": 70.0,
+      "original_price": 100.0,
+      "discount": 30.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mszyvhmckgef7b",
+      "link": "https://s.shopee.com.br/5qAjQ71X3I",
+      "rating": "4.8",
+      "sales": 195,
+      "shop": "Fisgada Artigos de Pesca",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 58217952210,
+        "productName": "Vara de Pesca Fibra de Vidro Maciça Enjoylure Extra Pesada 2 Partes Rosca Molinete Carretilha Até 100lbs",
+        "price": "70",
+        "priceDiscountRate": 30,
+        "commissionRate": "0.03",
+        "sales": 195,
+        "ratingStar": "4.8",
+        "shopName": "Fisgada Artigos de Pesca",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mszyvhmckgef7b",
+        "productLink": "https://shopee.com.br/product/1823117510/58217952210",
+        "offerLink": "https://s.shopee.com.br/5qAjQ71X3I"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "22694310117",
+      "name": "VARA REDFOX  100% MACIÇA 2 PARTES 8 a 17 lb (CARRETILHA OU MOLINETE ) (1,50 OU 1,65M OU 1,80M)",
+      "price": 75.0,
+      "original_price": 107.14,
+      "discount": 30.0,
+      "commission": 11.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820la-mt83ekzf7lkx80",
+      "link": "https://s.shopee.com.br/4LLvdM7F68",
+      "rating": "4.7",
+      "sales": 113,
+      "shop": "REDFOX PESCA",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 22694310117,
+        "productName": "VARA REDFOX  100% MACIÇA 2 PARTES 8 a 17 lb (CARRETILHA OU MOLINETE ) (1,50 OU 1,65M OU 1,80M)",
+        "price": "75",
+        "priceDiscountRate": 30,
+        "commissionRate": "0.11",
+        "sales": 113,
+        "ratingStar": "4.7",
+        "shopName": "REDFOX PESCA",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mt83ekzf7lkx80",
+        "productLink": "https://shopee.com.br/product/594036051/22694310117",
+        "offerLink": "https://s.shopee.com.br/4LLvdM7F68"
+      },
+      "_last_price": null
+    },
+    {
       "id": "23658642494",
       "name": "Anzóis De Pesca Pretos Auxiliares Anzó",
       "price": 1.35,
@@ -23590,35 +23824,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdadlj8req6986",
         "productLink": "https://shopee.com.br/product/893340339/22219940997",
         "offerLink": "https://s.shopee.com.br/2VuHTaMhF5"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "58212113005",
-      "name": "Caixa de pesca, uma caixa econômica e prática com vários compartimentos para guardar ferramentas de pesca e multiuso.",
-      "price": 19.99,
-      "original_price": 28.56,
-      "discount": 30.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-823r2-mp7mdleq5s7472",
-      "link": "https://s.shopee.com.br/3LTORbV62C",
-      "rating": "4.5",
-      "sales": 376,
-      "shop": "LIFEECOMERCIO",
-      "category": "caixa de pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 58212113005,
-        "productName": "Caixa de pesca, uma caixa econômica e prática com vários compartimentos para guardar ferramentas de pesca e multiuso.",
-        "price": "19.99",
-        "priceDiscountRate": 30,
-        "commissionRate": "0.03",
-        "sales": 376,
-        "ratingStar": "4.5",
-        "shopName": "LIFEECOMERCIO",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823r2-mp7mdleq5s7472",
-        "productLink": "https://shopee.com.br/product/1483446294/58212113005",
-        "offerLink": "https://s.shopee.com.br/3LTORbV62C"
       },
       "_last_price": null
     },
@@ -24087,35 +24292,6 @@
       "_last_price": null
     },
     {
-      "id": "58266030785",
-      "name": "Caixa Organizadora Azul Plástica Multiuso com Tampa Transparente e Divisórias I Ferramentas Parafusos Pesca Artesanato",
-      "price": 14.39,
-      "original_price": 20.27,
-      "discount": 29.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mrss6zbff8jq72",
-      "link": "https://s.shopee.com.br/W9D4OfsmV",
-      "rating": "4.8",
-      "sales": 279,
-      "shop": "GLOBAL PLASTIC",
-      "category": "caixa de pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 58266030785,
-        "productName": "Caixa Organizadora Azul Plástica Multiuso com Tampa Transparente e Divisórias I Ferramentas Parafusos Pesca Artesanato",
-        "price": "14.39",
-        "priceDiscountRate": 29,
-        "commissionRate": "0.03",
-        "sales": 279,
-        "ratingStar": "4.8",
-        "shopName": "GLOBAL PLASTIC",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mrss6zbff8jq72",
-        "productLink": "https://shopee.com.br/product/1842497057/58266030785",
-        "offerLink": "https://s.shopee.com.br/W9D4OfsmV"
-      },
-      "_last_price": null
-    },
-    {
       "id": "22491151815",
       "name": "Kit De Pesca Completa 2 Varas Telescópica 2 Molinete E Itens",
       "price": 149.0,
@@ -24210,7 +24386,7 @@
       "discount": 28.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-81zuk-mn8m3fd6pmgwfa",
-      "link": "https://s.shopee.com.br/6AnV4sCFmS",
+      "link": "https://s.shopee.com.br/9ARBR5ECHA",
       "rating": "4.9",
       "sales": 6114,
       "shop": "Beleza888 LTDA",
@@ -24227,7 +24403,7 @@
         "shopName": "Beleza888 LTDA",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuk-mn8m3fd6pmgwfa",
         "productLink": "https://shopee.com.br/product/1772972240/58209183523",
-        "offerLink": "https://s.shopee.com.br/6AnV4sCFmS"
+        "offerLink": "https://s.shopee.com.br/9ARBR5ECHA"
       },
       "_last_price": null
     },
@@ -24580,35 +24756,6 @@
       "_last_price": null
     },
     {
-      "id": "20799325352",
-      "name": "Shampoo Clorexidina Sabonete Clorexidina ou Shampoo Antiparasitario 500mL world para Cães e Gatos",
-      "price": 10.99,
-      "original_price": 15.05,
-      "discount": 27.0,
-      "commission": 11.0,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwo-lxlkc48y5z0qbe",
-      "link": "https://s.shopee.com.br/20y0qqlpnQ",
-      "rating": "4.9",
-      "sales": 5981,
-      "shop": "mypetone",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 20799325352,
-        "productName": "Shampoo Clorexidina Sabonete Clorexidina ou Shampoo Antiparasitario 500mL world para Cães e Gatos",
-        "price": "10.99",
-        "priceDiscountRate": 27,
-        "commissionRate": "0.11",
-        "sales": 5981,
-        "ratingStar": "4.9",
-        "shopName": "mypetone",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdwo-lxlkc48y5z0qbe",
-        "productLink": "https://shopee.com.br/product/290073877/20799325352",
-        "offerLink": "https://s.shopee.com.br/20y0qqlpnQ"
-      },
-      "_last_price": null
-    },
-    {
       "id": "58267429541",
       "name": "Kit 7 Peças Maternidade – 5 Saquinhos Organizadores Com Tags + 2 Porta Fralda/Remédio Necessaire",
       "price": 36.5,
@@ -24939,7 +25086,7 @@
       "rating": "4.9",
       "sales": 4133,
       "shop": "Salon Line",
-      "category": "shampoo",
+      "category": "condicionador",
       "source": "shopee",
       "_item": {
         "itemId": 14494160625,
@@ -24953,35 +25100,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259g-msbwy1o9n30qbe",
         "productLink": "https://shopee.com.br/product/616222685/14494160625",
         "offerLink": "https://s.shopee.com.br/6L700p0ToF"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "22599386895",
-      "name": "Shampoo com Cera de carnaúba pH Neutro para Lavagem de Carro e Moto Xampu Automotivo",
-      "price": 14.99,
-      "original_price": 20.26,
-      "discount": 26.0,
-      "commission": 14.000000000000002,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ouxstala8273",
-      "link": "https://s.shopee.com.br/50bcQMaPiI",
-      "rating": "4.6",
-      "sales": 3714,
-      "shop": "Autrax CarCare",
-      "category": "shampoo",
-      "source": "shopee",
-      "_item": {
-        "itemId": 22599386895,
-        "productName": "Shampoo com Cera de carnaúba pH Neutro para Lavagem de Carro e Moto Xampu Automotivo",
-        "price": "14.99",
-        "priceDiscountRate": 26,
-        "commissionRate": "0.14",
-        "sales": 3714,
-        "ratingStar": "4.6",
-        "shopName": "Autrax CarCare",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ouxstala8273",
-        "productLink": "https://shopee.com.br/product/1210555122/22599386895",
-        "offerLink": "https://s.shopee.com.br/50bcQMaPiI"
       },
       "_last_price": null
     },
@@ -25515,7 +25633,7 @@
       "discount": 25.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134201-23010-ukscdhw5iomv2d",
-      "link": "https://s.shopee.com.br/BWMhDbaOr",
+      "link": "https://s.shopee.com.br/7pvnpQaqqg",
       "rating": "4.9",
       "sales": 433,
       "shop": "PescaShop",
@@ -25532,7 +25650,7 @@
         "shopName": "PescaShop",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134201-23010-ukscdhw5iomv2d",
         "productLink": "https://shopee.com.br/product/361954967/21771687059",
-        "offerLink": "https://s.shopee.com.br/BWMhDbaOr"
+        "offerLink": "https://s.shopee.com.br/7pvnpQaqqg"
       },
       "_last_price": null
     },
@@ -26501,7 +26619,7 @@
       "discount": 23.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mp18dhjxhy4l91",
-      "link": "https://s.shopee.com.br/6L702Rm4ys",
+      "link": "https://s.shopee.com.br/7fcNcuBnl5",
       "rating": "4.9",
       "sales": 1519,
       "shop": "Casa Ilume",
@@ -26518,7 +26636,7 @@
         "shopName": "Casa Ilume",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mp18dhjxhy4l91",
         "productLink": "https://shopee.com.br/product/987020544/58261911959",
-        "offerLink": "https://s.shopee.com.br/6L702Rm4ys"
+        "offerLink": "https://s.shopee.com.br/7fcNcuBnl5"
       },
       "_last_price": null
     },
@@ -26795,7 +26913,7 @@
       "rating": "4.9",
       "sales": 244,
       "shop": "Benevi Store",
-      "category": "caixa de pesca",
+      "category": "estojo pesca",
       "source": "shopee",
       "_item": {
         "itemId": 20099892643,
@@ -26936,7 +27054,7 @@
       "discount": 22.0,
       "commission": 8.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jvmgodmffube",
-      "link": "https://s.shopee.com.br/9pgnRbyIKs",
+      "link": "https://s.shopee.com.br/6q3GenN50Q",
       "rating": "4.9",
       "sales": 28488,
       "shop": "AMOR SHANG MEI LTDA",
@@ -26953,7 +27071,7 @@
         "shopName": "AMOR SHANG MEI LTDA",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jvmgodmffube",
         "productLink": "https://shopee.com.br/product/1347491961/23993471317",
-        "offerLink": "https://s.shopee.com.br/9pgnRbyIKs"
+        "offerLink": "https://s.shopee.com.br/6q3GenN50Q"
       },
       "_last_price": null
     },
@@ -27023,7 +27141,7 @@
       "discount": 22.0,
       "commission": 17.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259d-msrbp8fv4gli85",
-      "link": "https://s.shopee.com.br/4LLvelth2Z",
+      "link": "https://s.shopee.com.br/6VQQElGF7y",
       "rating": "4.9",
       "sales": 401,
       "shop": "Pet Charm",
@@ -27040,7 +27158,7 @@
         "shopName": "Pet Charm",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259d-msrbp8fv4gli85",
         "productLink": "https://shopee.com.br/product/908280603/40278657861",
-        "offerLink": "https://s.shopee.com.br/4LLvelth2Z"
+        "offerLink": "https://s.shopee.com.br/6VQQElGF7y"
       },
       "_last_price": null
     },
@@ -27516,7 +27634,7 @@
       "discount": 21.0,
       "commission": 3.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-824iv-mfl788vvwjyle9",
-      "link": "https://s.shopee.com.br/6fjlfnALlV",
+      "link": "https://s.shopee.com.br/9fNS20CIGD",
       "rating": "4.7",
       "sales": 3099,
       "shop": "MAKE UP CITY",
@@ -27533,7 +27651,7 @@
         "shopName": "MAKE UP CITY",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824iv-mfl788vvwjyle9",
         "productLink": "https://shopee.com.br/product/346352973/18898329001",
-        "offerLink": "https://s.shopee.com.br/6fjlfnALlV"
+        "offerLink": "https://s.shopee.com.br/9fNS20CIGD"
       },
       "_last_price": null
     },
@@ -27951,7 +28069,7 @@
       "discount": 20.0,
       "commission": 13.0,
       "image": "https://cf.shopee.com.br/file/sg-11134201-820on-mnekgkzm0ow47b",
-      "link": "https://s.shopee.com.br/8AYZSY4die",
+      "link": "https://s.shopee.com.br/5qAjSxQt2K",
       "rating": "4.8",
       "sales": 22423,
       "shop": "Vencedora ",
@@ -27968,7 +28086,7 @@
         "shopName": "Vencedora ",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-820on-mnekgkzm0ow47b",
         "productLink": "https://shopee.com.br/product/395174202/23794938691",
-        "offerLink": "https://s.shopee.com.br/8AYZSY4die"
+        "offerLink": "https://s.shopee.com.br/5qAjSxQt2K"
       },
       "_last_price": null
     },
@@ -27984,7 +28102,7 @@
       "rating": "4.9",
       "sales": 4743,
       "shop": "Salon Line",
-      "category": "shampoo",
+      "category": "condicionador",
       "source": "shopee",
       "_item": {
         "itemId": 16324454755,
@@ -28212,7 +28330,7 @@
       "discount": 20.0,
       "commission": 13.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke6w3lmx2bk67",
-      "link": "https://s.shopee.com.br/907kE9v0AE",
+      "link": "https://s.shopee.com.br/6AnZq757Xm",
       "rating": "4.8",
       "sales": 770,
       "shop": "Loja do Suplemento Oficial",
@@ -28229,7 +28347,7 @@
         "shopName": "Loja do Suplemento Oficial",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke6w3lmx2bk67",
         "productLink": "https://shopee.com.br/product/446247790/58254796458",
-        "offerLink": "https://s.shopee.com.br/907kE9v0AE"
+        "offerLink": "https://s.shopee.com.br/6AnZq757Xm"
       },
       "_last_price": null
     },
@@ -28814,6 +28932,35 @@
       "_last_price": null
     },
     {
+      "id": "48664980451",
+      "name": "Vara Carretilha JP PRO 10-20lbs/12-25lbs - Jaú Pesca",
+      "price": 54.99,
+      "original_price": 67.89,
+      "discount": 19.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mr6oytywjdok61",
+      "link": "https://s.shopee.com.br/6L7011zd2T",
+      "rating": "4.8",
+      "sales": 102,
+      "shop": "JAUPESCA",
+      "category": "carretilha pesca",
+      "source": "shopee",
+      "_item": {
+        "itemId": 48664980451,
+        "productName": "Vara Carretilha JP PRO 10-20lbs/12-25lbs - Jaú Pesca",
+        "price": "54.99",
+        "priceDiscountRate": 19,
+        "commissionRate": "0.03",
+        "sales": 102,
+        "ratingStar": "4.8",
+        "shopName": "JAUPESCA",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mr6oytywjdok61",
+        "productLink": "https://shopee.com.br/product/954428278/48664980451",
+        "offerLink": "https://s.shopee.com.br/6L7011zd2T"
+      },
+      "_last_price": null
+    },
+    {
       "id": "57912372907",
       "name": "Linha Nylon Monofilamento Dourado 100m Premium Várias Bitolas Mazzaferro Pesca/Artesanato",
       "price": 9.72,
@@ -28839,35 +28986,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mpkuzmn5fgu9e3",
         "productLink": "https://shopee.com.br/product/1743232382/57912372907",
         "offerLink": "https://s.shopee.com.br/AAJia5t5QP"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "26380522462",
-      "name": "Caixa Maleta De Pesca Com Bandeja Cor Preta Arqplast 25478",
-      "price": 17.02,
-      "original_price": 21.01,
-      "discount": 19.0,
-      "commission": 7.000000000000001,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rd44-m7nppvnhfzyf3e",
-      "link": "https://s.shopee.com.br/1CwTThmnM",
-      "rating": "4.6",
-      "sales": 499,
-      "shop": "Tudo de Ferramentas",
-      "category": "caixa de pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 26380522462,
-        "productName": "Caixa Maleta De Pesca Com Bandeja Cor Preta Arqplast 25478",
-        "price": "17.02",
-        "priceDiscountRate": 19,
-        "commissionRate": "0.07",
-        "sales": 499,
-        "ratingStar": "4.6",
-        "shopName": "Tudo de Ferramentas",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd44-m7nppvnhfzyf3e",
-        "productLink": "https://shopee.com.br/product/338682375/26380522462",
-        "offerLink": "https://s.shopee.com.br/1CwTThmnM"
       },
       "_last_price": null
     },
@@ -29633,7 +29751,7 @@
       "discount": 16.0,
       "commission": 8.0,
       "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mp1n7p6463nq79",
-      "link": "https://s.shopee.com.br/AAJibJxaIk",
+      "link": "https://s.shopee.com.br/7KzXE7hubf",
       "rating": "4.9",
       "sales": 1337,
       "shop": "RAMI STORE COM",
@@ -29650,7 +29768,7 @@
         "shopName": "RAMI STORE COM",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mp1n7p6463nq79",
         "productLink": "https://shopee.com.br/product/1362302335/58254046357",
-        "offerLink": "https://s.shopee.com.br/AAJibJxaIk"
+        "offerLink": "https://s.shopee.com.br/7KzXE7hubf"
       },
       "_last_price": null
     },
