@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T05:49:35.225422+00:00",
-  "total": 1070,
+  "updated_at": "2026-12-24T06:12:32.075953+00:00",
+  "total": 1069,
   "products": [
     {
       "id": "21099546181",
@@ -6026,7 +6026,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262u-ml55346ycd8ve4",
         "productLink": "https://shopee.com.br/product/344381236/46856458828",
         "offerLink": "https://s.shopee.com.br/1Cy4INqIX"
-      }
+      },
+      "_last_price": null
     },
     {
       "id": "20798030316",
@@ -6402,35 +6403,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhd53ytwvimcd4",
         "productLink": "https://shopee.com.br/product/1086436777/58200880530",
         "offerLink": "https://s.shopee.com.br/7fcPCewaci"
-      },
-      "_last_price": null
-    },
-    {
-      "id": "19799302805",
-      "name": "Vara de pescar 1.8 metros +molinetes Ao Ar Livre Resistente E Durável",
-      "price": 39.9,
-      "original_price": 99.75,
-      "discount": 60.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m20nc3rfo0nz5f",
-      "link": "https://s.shopee.com.br/50be1n5rgY",
-      "rating": "4.7",
-      "sales": 193,
-      "shop": "Podaodao",
-      "category": "molinete pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 19799302805,
-        "productName": "Vara de pescar 1.8 metros +molinetes Ao Ar Livre Resistente E Durável",
-        "price": "39.9",
-        "priceDiscountRate": 60,
-        "commissionRate": "0.03",
-        "sales": 193,
-        "ratingStar": "4.7",
-        "shopName": "Podaodao",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m20nc3rfo0nz5f",
-        "productLink": "https://shopee.com.br/product/1167145056/19799302805",
-        "offerLink": "https://s.shopee.com.br/50be1n5rgY"
       },
       "_last_price": null
     },
@@ -13713,35 +13685,6 @@
       "_last_price": null
     },
     {
-      "id": "57960684492",
-      "name": "[PPTS] 25/28/30mm Braçadeira De Barra Clipes De Colarinho De Mola Academia Haltere De Peso Lo Kit De Levantamento Padrão",
-      "price": 10.0,
-      "original_price": 19.23,
-      "discount": 48.0,
-      "commission": 7.5,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-822xb-mod7bwkej6z04a",
-      "link": "https://s.shopee.com.br/115VGI6mkK",
-      "rating": "4.8",
-      "sales": 56,
-      "shop": "ProsPeritY Us",
-      "category": "haltere",
-      "source": "shopee",
-      "_item": {
-        "itemId": 57960684492,
-        "productName": "[PPTS] 25/28/30mm Braçadeira De Barra Clipes De Colarinho De Mola Academia Haltere De Peso Lo Kit De Levantamento Padrão",
-        "price": "10",
-        "priceDiscountRate": 48,
-        "commissionRate": "0.075",
-        "sales": 56,
-        "ratingStar": "4.8",
-        "shopName": "ProsPeritY Us",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822xb-mod7bwkej6z04a",
-        "productLink": "https://shopee.com.br/product/252308329/57960684492",
-        "offerLink": "https://s.shopee.com.br/115VGI6mkK"
-      },
-      "_last_price": null
-    },
-    {
       "id": "40130550330",
       "name": "SD413UDC 1 Par De Haste De Haltere , Biela Modeladora De Corpo De EVA , Alça De Barra De 35/40 Cm",
       "price": 73.32,
@@ -16058,6 +16001,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mrlw65ccp8n9e4",
         "productLink": "https://shopee.com.br/product/504754787/20999680446",
         "offerLink": "https://s.shopee.com.br/2LasqiKWmx"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "57960684492",
+      "name": "[PPTS] 25/28/30mm Braçadeira De Barra Clipes De Colarinho De Mola Academia Haltere De Peso Lo Kit De Levantamento Padrão",
+      "price": 10.78,
+      "original_price": 19.6,
+      "discount": 45.0,
+      "commission": 7.5,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-822xb-mod7bwkej6z04a",
+      "link": "https://s.shopee.com.br/115VGI6mkK",
+      "rating": "4.8",
+      "sales": 56,
+      "shop": "ProsPeritY Us",
+      "category": "haltere",
+      "source": "shopee",
+      "_item": {
+        "itemId": 57960684492,
+        "productName": "[PPTS] 25/28/30mm Braçadeira De Barra Clipes De Colarinho De Mola Academia Haltere De Peso Lo Kit De Levantamento Padrão",
+        "price": "10.78",
+        "priceDiscountRate": 45,
+        "commissionRate": "0.075",
+        "sales": 56,
+        "ratingStar": "4.8",
+        "shopName": "ProsPeritY Us",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822xb-mod7bwkej6z04a",
+        "productLink": "https://shopee.com.br/product/252308329/57960684492",
+        "offerLink": "https://s.shopee.com.br/115VGI6mkK"
       },
       "_last_price": null
     },
@@ -21310,35 +21282,6 @@
       "_last_price": null
     },
     {
-      "id": "23413221795",
-      "name": "Vara Telescópica Lisa 3,60M - 40% Carbono - C.W 8-18lbs - Cmik",
-      "price": 29.86,
-      "original_price": 45.94,
-      "discount": 35.0,
-      "commission": 3.0,
-      "image": "https://cf.shopee.com.br/file/br-11134201-22120-5wgswet50clv4e",
-      "link": "https://s.shopee.com.br/5VXucnEnRP",
-      "rating": "4.8",
-      "sales": 172,
-      "shop": "PescaShop",
-      "category": "molinete pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 23413221795,
-        "productName": "Vara Telescópica Lisa 3,60M - 40% Carbono - C.W 8-18lbs - Cmik",
-        "price": "29.86",
-        "priceDiscountRate": 35,
-        "commissionRate": "0.03",
-        "sales": 172,
-        "ratingStar": "4.8",
-        "shopName": "PescaShop",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134201-22120-5wgswet50clv4e",
-        "productLink": "https://shopee.com.br/product/361954967/23413221795",
-        "offerLink": "https://s.shopee.com.br/5VXucnEnRP"
-      },
-      "_last_price": null
-    },
-    {
       "id": "48514950250",
       "name": "Fio de Nylon 100mt 0,20/0,25/0,30/0,35/0,40/0,45/0,50/0,60/0,70/0,80/0,90/1,00 Linha de Pesca e Artesanato",
       "price": 9.67,
@@ -21364,6 +21307,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mrfwoqn3rqx273",
         "productLink": "https://shopee.com.br/product/1743232382/48514950250",
         "offerLink": "https://s.shopee.com.br/9pgtmgZvhw"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "23413221795",
+      "name": "Vara Telescópica Lisa 3,60M - 40% Carbono - C.W 8-18lbs - Cmik",
+      "price": 29.86,
+      "original_price": 45.94,
+      "discount": 35.0,
+      "commission": 3.0,
+      "image": "https://cf.shopee.com.br/file/br-11134201-22120-5wgswet50clv4e",
+      "link": "https://s.shopee.com.br/5VXucnEnRP",
+      "rating": "4.8",
+      "sales": 172,
+      "shop": "PescaShop",
+      "category": "vara telescopica",
+      "source": "shopee",
+      "_item": {
+        "itemId": 23413221795,
+        "productName": "Vara Telescópica Lisa 3,60M - 40% Carbono - C.W 8-18lbs - Cmik",
+        "price": "29.86",
+        "priceDiscountRate": 35,
+        "commissionRate": "0.03",
+        "sales": 172,
+        "ratingStar": "4.8",
+        "shopName": "PescaShop",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134201-22120-5wgswet50clv4e",
+        "productLink": "https://shopee.com.br/product/361954967/23413221795",
+        "offerLink": "https://s.shopee.com.br/5VXucnEnRP"
       },
       "_last_price": null
     },
@@ -29064,7 +29036,7 @@
       "rating": "4.9",
       "sales": 266,
       "shop": "ApexVendas",
-      "category": "molinete pesca",
+      "category": "linha de pesca",
       "source": "shopee",
       "_item": {
         "itemId": 23998761112,
@@ -30155,35 +30127,6 @@
       "_last_price": null
     },
     {
-      "id": "9670439728",
-      "name": "Vara de Pesca de Fibra de Vidro Telescópica",
-      "price": 19.99,
-      "original_price": 24.08,
-      "discount": 17.0,
-      "commission": 10.0,
-      "image": "https://cf.shopee.com.br/file/c54610b699f470c1fdb5813554e73e32",
-      "link": "https://s.shopee.com.br/5LEUQUFQmM",
-      "rating": "4.7",
-      "sales": 285,
-      "shop": "HUIZAI.BR",
-      "category": "molinete pesca",
-      "source": "shopee",
-      "_item": {
-        "itemId": 9670439728,
-        "productName": "Vara de Pesca de Fibra de Vidro Telescópica",
-        "price": "19.99",
-        "priceDiscountRate": 17,
-        "commissionRate": "0.1",
-        "sales": 285,
-        "ratingStar": "4.7",
-        "shopName": "HUIZAI.BR",
-        "imageUrl": "https://cf.shopee.com.br/file/c54610b699f470c1fdb5813554e73e32",
-        "productLink": "https://shopee.com.br/product/438547769/9670439728",
-        "offerLink": "https://s.shopee.com.br/5LEUQUFQmM"
-      },
-      "_last_price": null
-    },
-    {
       "id": "22899352112",
       "name": "KIT 5 Linha Elástica Elastic para Amarrar Isca Pesca 110m + Suporte de Linha Personalizado",
       "price": 25.85,
@@ -30325,6 +30268,35 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrc5kpu6ycxwb3",
         "productLink": "https://shopee.com.br/product/1416544509/58215414144",
         "offerLink": "https://s.shopee.com.br/8VBWCHzrRT"
+      },
+      "_last_price": null
+    },
+    {
+      "id": "9670439728",
+      "name": "Vara de Pesca de Fibra de Vidro Telescópica",
+      "price": 19.99,
+      "original_price": 24.08,
+      "discount": 17.0,
+      "commission": 10.0,
+      "image": "https://cf.shopee.com.br/file/c54610b699f470c1fdb5813554e73e32",
+      "link": "https://s.shopee.com.br/5LEUQUFQmM",
+      "rating": "4.7",
+      "sales": 285,
+      "shop": "HUIZAI.BR",
+      "category": "vara telescopica",
+      "source": "shopee",
+      "_item": {
+        "itemId": 9670439728,
+        "productName": "Vara de Pesca de Fibra de Vidro Telescópica",
+        "price": "19.99",
+        "priceDiscountRate": 17,
+        "commissionRate": "0.1",
+        "sales": 285,
+        "ratingStar": "4.7",
+        "shopName": "HUIZAI.BR",
+        "imageUrl": "https://cf.shopee.com.br/file/c54610b699f470c1fdb5813554e73e32",
+        "productLink": "https://shopee.com.br/product/438547769/9670439728",
+        "offerLink": "https://s.shopee.com.br/5LEUQUFQmM"
       },
       "_last_price": null
     },
